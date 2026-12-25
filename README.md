@@ -14,6 +14,29 @@ I built this Power BI portfolio project to explore how a fictional payments busi
 | Remediation | Open and overdue issues, ageing and resolution time |
 | KRI Monitoring | Chargeback threshold and other risk indicators |
 
+## Report previews
+
+Screenshots from Power BI Desktop showing the report with the page filters cleared. All figures use synthetic data.
+
+### Executive Overview
+
+![Executive Overview showing portfolio KPIs and incident trends](assets/report-previews/executive.png)
+
+### Merchant Risk Profile
+
+![Merchant Risk Profile showing risk metrics and assessment detail](assets/report-previews/merchant.png)
+
+### Incident Analysis
+
+![Incident Analysis showing financial impact and root causes](assets/report-previews/incident.png)
+
+### Remediation
+
+![Remediation showing ageing, ownership and issue detail](assets/report-previews/remediation.png)
+
+### KRI Monitoring
+
+![KRI Monitoring showing chargeback trends and high-risk merchants](assets/report-previews/kri.png)
 ## Open the report
 
 1. Download this repository and open **Merchant Risk Analytics.pbix** in Power BI Desktop.
