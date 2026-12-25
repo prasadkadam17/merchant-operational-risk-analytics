@@ -1,0 +1,51 @@
+table Calendar
+	lineageTag: 03f515df-72fe-4383-bccf-a6e031e27d94
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: a10c73d1-3855-4e33-a934-47f26d2d635f
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		lineageTag: 70899429-82b5-4c77-a698-74fae4633afe
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Month
+		dataType: string
+		lineageTag: 28c7bf44-013a-4ea1-80c6-fa42b882a85b
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	column 'Year Month'
+		dataType: string
+		lineageTag: e14ad312-d21b-42dc-9ad3-342bff0f1d3f
+		summarizeBy: none
+		sourceColumn: Year Month
+		sortByColumn: 'Month Sort'
+
+	column 'Month Sort'
+		dataType: int64
+		lineageTag: f8e9308c-be1e-46bb-ba7b-f2d3d069c7b0
+		summarizeBy: none
+		sourceColumn: Month Sort
+
+	column 'Month Number'
+		dataType: int64
+		lineageTag: fddbfba1-7d4d-4ebc-8fbe-d19363417dc9
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	partition Calendar = m
+		mode: import
+		source = let Source = Csv.Document(Binary.Decompress(Binary.FromText("ldvPalQxGIbxveA99AJSOEnO36VQXAiti65cTstghdqWcUbw7qU9503OKt/zbXSU36LmoS8x6M3hfAw/jodTuH19OT99fLxaP378eHX/ejpvH+8uvx+Op8+fUpeG6y5edzG8fwzfDi+Xw+nfxy/0m10McScTlhnLHssByxHLCcsZy4XK2GGJG0XcKOJGETeKuFHEjSJuFHGjiBsl3CjhRgk3SrhRwo0SbpRwo4QbJdwo4UYZN8qwUSqr+PX4cNrRtdz7TzuaOM2c9pwOnI6cTpzOnC6Yah4J5bU0kITyWppIQnktjSShvJZmklBeS0NJKK+lqSSU19JYEspraS4J5bU0mCbNZbNuD6fHp82th9LlkHcuQZeh66EboBuhm6CboVuY0zCZDvbQJJkO9tAYmQ720AyZDvbQAJkO9tD0mA720OiYDvbQ3JgO9tDQmA720MSYDvbQfcx0qEdfdu3L2+nX8+bWI+360O9cgi5D10M3QDdCN0E3Q7cwp10zHeyhXTMd7KFdMx3soV0zHeyhXTMd7KFdMx3soV0zHeyhXTMd7KFdMx3soV0zHeyhXWu78hfKcHvQbW09gG4Iw04lpDJSPVIDUiNSE1IzUgtR9dbVVOjs642rqdDZ19tWU6GzrzetpkJnX29ZTYXOvt6wmgqdfb1dNRU6+3qzaip09vVW1VTo7OuNqqnQ2dfbVFOBsx/rW//l5bix9U/djWHcscRYZqxnbGBsZGxibGZsQaw86BuMVShP+QZjFcojvsFYhfJ8bzBWoTzcG4xVKE/2BmMVymO9wViF8kxvMFahPNAbjFUoT/MGYxXKo3yLTbtFetZwrV9tN4VpxxJjmbGesYGxkbGJsZmxBbG6SG3GKtRFajNWoS5Sm7EKdZHajFWoi9RmrEJdpDZjFeoitRmrUBepzViFukhtxirURWozVqEuUpuRCnN9lLr8vPw5b3D9ers5zDuYKMwU9hQOFI4UThTOFC4QltcpE9Iy5X3KhLRMeaEyIS1T3qhMSMuUVyoT0jLlncqEtEx5qTIhLVPeqkxIy5TXKhPSMuW9yoS0THmxMiErs5TZuz++nY/v/5Bss+tX1C1h2dnksNlhe4cdHHZ02MlhZ4dduNUiIuvopl1E1tFN64iso5s2EllHNy0lso5u2ktkHd20msg6umk7kXV004Ii6+imHUXW0U1ratrYlZ38/nh+LXL7ho1diN2OJk4zpz2nA6cjpxOnM6cLpppHQnktjSOhvJamkVBeS8NIKK+lWSSU19IoEspraRIJ5bU0iITyWppDQnktjSGhvJamkFBaq/5XhLvXv7t93b45Ywwx7mxy2OywvcMODjs67OSws8Mu3Go9kXV0034i6+imBUXW0U0biqyjm1YUWUc37Siyjm5aUmQd3bSlyDq6aU2RdXTTniLr6KZFtW39zwk3x8e9XQvFFGLa2eSw2WF7hx0cdnTYyWFnh1241U4i6+imnUTW0U07iayjm3YSWUc37SSyjm7aSWQd3bSTyDq6aSeRdXRLjm7aSWQd3bSTxGonkQXd/gM=", BinaryEncoding.Base64), Compression.Deflate), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]), Typed = Table.TransformColumnTypes(Headers, {{"Date", type date}, {"Year", Int64.Type}, {"Month", type text}, {"Year Month", type text}, {"Month Sort", Int64.Type}, {"Month Number", Int64.Type}}, "en-US") in Typed
+
+	annotation PBI_ResultType = Table
+

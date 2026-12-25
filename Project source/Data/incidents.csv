@@ -1,0 +1,1801 @@
+incident_id,merchant_id,incident_date,incident_type,severity,root_cause,status,financial_impact_usd
+I000001,M00961,2025-09-30,Data Quality Issue,High,Process Gap,In Progress,6012.87
+I000002,M00854,2025-04-27,Service Disruption,High,Human Error,In Progress,729.01
+I000003,M00106,2025-12-12,Data Quality Issue,Medium,System Failure,Closed,31.47
+I000004,M00654,2025-10-13,Compliance Exception,Low,Data Issue,Closed,1366.01
+I000005,M00701,2025-05-17,Compliance Exception,Low,Control Weakness,In Progress,741.16
+I000006,M00406,2025-06-23,Policy Breach,High,External Threat,Closed,2123.98
+I000007,M00069,2025-02-26,Policy Breach,Low,Human Error,In Progress,186.62
+I000008,M00803,2025-06-06,Data Quality Issue,Low,Human Error,Open,331.87
+I000009,M00370,2025-05-24,Service Disruption,Low,Process Gap,In Progress,1881.39
+I000010,M00511,2025-10-18,Fraud Alert,High,System Failure,In Progress,355.31
+I000011,M00062,2025-10-28,Fraud Alert,Medium,Control Weakness,Open,136.86
+I000012,M00919,2025-04-27,Service Disruption,Medium,Data Issue,Closed,9.04
+I000013,M00734,2025-01-28,Data Quality Issue,High,Control Weakness,Closed,59.45
+I000014,M00506,2025-06-13,Fraud Alert,High,System Failure,Closed,322.87
+I000015,M00852,2025-03-23,Fraud Alert,Low,Data Issue,Open,202.93
+I000016,M00590,2025-07-08,Service Disruption,High,Human Error,Closed,392.7
+I000017,M00593,2025-12-16,Policy Breach,High,Data Issue,Closed,201.64
+I000018,M00902,2025-10-11,Service Disruption,Low,Human Error,In Progress,1018.3
+I000019,M00804,2025-11-09,Policy Breach,High,Process Gap,Closed,674.96
+I000020,M00343,2025-06-10,Compliance Exception,High,Data Issue,Open,327.62
+I000021,M00742,2025-04-28,Service Disruption,Medium,Human Error,Closed,1959.62
+I000022,M00553,2025-09-08,Fraud Alert,High,Control Weakness,Closed,242.22
+I000023,M00453,2025-09-09,Compliance Exception,Medium,Data Issue,Closed,1056.89
+I000024,M00210,2025-08-29,Service Disruption,Medium,Human Error,In Progress,972.33
+I000025,M00636,2025-09-14,Transaction Processing Failure,Low,Human Error,Closed,323.64
+I000026,M00672,2025-05-16,Transaction Processing Failure,Critical,External Threat,Closed,243.63
+I000027,M00221,2025-03-19,Transaction Processing Failure,Medium,Control Weakness,Open,105.67
+I000028,M00205,2025-10-25,Service Disruption,Medium,Process Gap,In Progress,36.97
+I000029,M00273,2025-09-14,Fraud Alert,Medium,Control Weakness,Closed,579.03
+I000030,M00670,2025-11-02,Compliance Exception,Medium,Control Weakness,Closed,1818.2
+I000031,M00679,2025-09-06,Data Quality Issue,High,Human Error,Closed,119.28
+I000032,M00013,2025-05-14,Compliance Exception,Critical,Control Weakness,Closed,668.92
+I000033,M00588,2025-04-25,Compliance Exception,High,Human Error,Closed,2050.55
+I000034,M00656,2025-09-05,Data Quality Issue,Low,Data Issue,In Progress,227.04
+I000035,M00664,2025-04-06,Compliance Exception,Medium,Human Error,Open,553.55
+I000036,M00224,2025-09-08,Data Quality Issue,High,Data Issue,In Progress,926.09
+I000037,M00976,2025-02-27,Policy Breach,Low,Process Gap,In Progress,1254.69
+I000038,M00901,2025-09-08,Data Quality Issue,Medium,Human Error,Closed,937.1
+I000039,M00117,2025-06-29,Policy Breach,Medium,Process Gap,In Progress,2500.73
+I000040,M00927,2025-03-13,Fraud Alert,Low,Process Gap,In Progress,228.77
+I000041,M00942,2025-11-22,Transaction Processing Failure,High,Process Gap,Open,279.22
+I000042,M00156,2025-07-28,Fraud Alert,Medium,Human Error,Closed,65.8
+I000043,M00261,2025-11-23,Fraud Alert,Low,System Failure,Open,1218.32
+I000044,M00950,2025-10-19,Service Disruption,Medium,External Threat,In Progress,122.17
+I000045,M00018,2025-06-02,Compliance Exception,Critical,Control Weakness,Closed,97.67
+I000046,M00415,2025-09-27,Compliance Exception,Medium,External Threat,In Progress,266.9
+I000047,M00811,2025-04-07,Policy Breach,Low,Control Weakness,In Progress,227.21
+I000048,M00273,2025-01-31,Policy Breach,Medium,Control Weakness,In Progress,210.08
+I000049,M00527,2025-02-24,Compliance Exception,Medium,Control Weakness,Open,545.33
+I000050,M00375,2025-08-27,Transaction Processing Failure,Low,Data Issue,Closed,181.98
+I000051,M00260,2025-03-25,Data Quality Issue,Medium,Data Issue,Closed,1074.93
+I000052,M00899,2025-11-15,Service Disruption,Medium,External Threat,Closed,1462.29
+I000053,M00758,2025-05-16,Fraud Alert,Medium,Data Issue,Closed,555.32
+I000054,M00659,2025-08-30,Compliance Exception,Critical,External Threat,In Progress,2421.58
+I000055,M00218,2025-12-26,Fraud Alert,High,External Threat,In Progress,2672.7
+I000056,M00863,2025-04-02,Data Quality Issue,Medium,System Failure,Closed,679.52
+I000057,M00316,2025-06-26,Transaction Processing Failure,Medium,Human Error,Closed,24.51
+I000058,M00289,2025-05-16,Policy Breach,High,External Threat,Open,112.21
+I000059,M00856,2025-03-20,Service Disruption,Medium,External Threat,Closed,290.13
+I000060,M00915,2025-09-19,Compliance Exception,Low,Human Error,In Progress,1509.22
+I000061,M00398,2025-12-17,Service Disruption,High,Process Gap,In Progress,192.18
+I000062,M00306,2025-12-24,Transaction Processing Failure,Medium,Data Issue,Closed,274.5
+I000063,M00952,2025-09-14,Transaction Processing Failure,Low,External Threat,Closed,96.46
+I000064,M00348,2025-11-15,Service Disruption,Medium,System Failure,Closed,1618.93
+I000065,M00429,2025-09-07,Fraud Alert,High,System Failure,Closed,471.58
+I000066,M00107,2025-07-22,Transaction Processing Failure,Low,Human Error,In Progress,1356.62
+I000067,M00970,2025-12-10,Data Quality Issue,High,External Threat,In Progress,767.21
+I000068,M00251,2025-01-30,Service Disruption,Medium,Data Issue,Closed,234.06
+I000069,M00802,2025-08-05,Compliance Exception,Medium,Control Weakness,Closed,513.48
+I000070,M00338,2025-11-01,Service Disruption,Medium,Human Error,Closed,398.98
+I000071,M00183,2025-10-29,Policy Breach,Critical,Data Issue,Closed,1436.85
+I000072,M00031,2025-04-16,Compliance Exception,High,Control Weakness,Closed,480.2
+I000073,M00440,2025-03-01,Service Disruption,Low,System Failure,Open,1270.32
+I000074,M00369,2025-03-13,Service Disruption,Medium,External Threat,Closed,1358.97
+I000075,M00286,2025-12-12,Transaction Processing Failure,Medium,Data Issue,Open,192.26
+I000076,M00117,2025-07-21,Fraud Alert,Medium,Control Weakness,Closed,821.11
+I000077,M00647,2025-08-11,Fraud Alert,Medium,Control Weakness,In Progress,1804.14
+I000078,M00023,2025-05-21,Compliance Exception,High,System Failure,Open,599.85
+I000079,M00837,2025-07-16,Service Disruption,High,Data Issue,In Progress,1820.19
+I000080,M00365,2025-08-07,Transaction Processing Failure,Medium,Data Issue,Closed,25.81
+I000081,M00628,2025-05-13,Fraud Alert,Low,Data Issue,Closed,99.17
+I000082,M00800,2025-02-16,Policy Breach,Critical,Process Gap,Closed,1006.23
+I000083,M00412,2025-03-22,Policy Breach,Medium,Data Issue,Open,357.06
+I000084,M00552,2025-11-24,Policy Breach,Medium,System Failure,Closed,610.19
+I000085,M00168,2025-07-15,Transaction Processing Failure,Low,External Threat,In Progress,596.31
+I000086,M00937,2025-09-04,Transaction Processing Failure,Low,Process Gap,Closed,1050.56
+I000087,M00308,2025-06-26,Service Disruption,High,Control Weakness,Closed,892.32
+I000088,M00632,2025-06-22,Data Quality Issue,Medium,Human Error,Open,701.12
+I000089,M00059,2025-01-04,Service Disruption,Low,Human Error,Closed,522.63
+I000090,M00394,2025-01-17,Service Disruption,Medium,System Failure,Closed,459.78
+I000091,M00845,2025-02-22,Transaction Processing Failure,Medium,External Threat,Open,74.71
+I000092,M00765,2025-12-06,Policy Breach,Critical,Process Gap,Open,107.08
+I000093,M00454,2025-04-14,Fraud Alert,Low,External Threat,Closed,85.14
+I000094,M00037,2025-06-02,Policy Breach,High,External Threat,Closed,896.72
+I000095,M00734,2025-08-31,Data Quality Issue,Medium,System Failure,Closed,123.45
+I000096,M00184,2025-06-06,Transaction Processing Failure,High,Process Gap,Closed,182.76
+I000097,M00284,2025-09-16,Service Disruption,Low,System Failure,Closed,536.37
+I000098,M00496,2025-04-21,Policy Breach,High,Control Weakness,Closed,395.54
+I000099,M00112,2025-08-13,Data Quality Issue,Low,Data Issue,In Progress,523.26
+I000100,M00370,2025-12-28,Fraud Alert,Medium,Process Gap,Open,57.29
+I000101,M00045,2025-12-02,Fraud Alert,High,Human Error,Open,104.75
+I000102,M00998,2025-03-25,Compliance Exception,Medium,Process Gap,Open,133.36
+I000103,M00875,2025-02-28,Data Quality Issue,High,System Failure,In Progress,1044.26
+I000104,M00992,2025-12-12,Fraud Alert,High,Data Issue,Closed,862.43
+I000105,M00831,2025-08-04,Service Disruption,Low,External Threat,Open,126.79
+I000106,M00006,2025-11-26,Compliance Exception,High,System Failure,Closed,619.93
+I000107,M00128,2025-04-27,Transaction Processing Failure,Low,Process Gap,In Progress,84.71
+I000108,M00772,2025-08-21,Fraud Alert,High,Human Error,In Progress,1207.17
+I000109,M00442,2025-02-18,Policy Breach,High,External Threat,Closed,475.28
+I000110,M00112,2025-05-20,Service Disruption,Medium,Process Gap,Closed,2170.79
+I000111,M00974,2025-11-24,Fraud Alert,Medium,Process Gap,Open,2046.07
+I000112,M00386,2025-12-28,Fraud Alert,Medium,Control Weakness,Closed,181.34
+I000113,M00360,2025-07-31,Compliance Exception,High,Control Weakness,Closed,691.99
+I000114,M00326,2025-10-25,Policy Breach,High,Control Weakness,In Progress,403.04
+I000115,M00448,2025-12-23,Policy Breach,Low,System Failure,Closed,6462.52
+I000116,M00317,2025-06-20,Compliance Exception,Medium,Process Gap,Closed,882.71
+I000117,M00228,2025-08-09,Fraud Alert,Medium,Control Weakness,In Progress,615.04
+I000118,M00659,2025-09-05,Fraud Alert,Low,Process Gap,Closed,1082.53
+I000119,M00970,2025-05-22,Service Disruption,High,System Failure,Closed,97.89
+I000120,M00685,2025-10-11,Compliance Exception,Low,Data Issue,Closed,514.14
+I000121,M00645,2025-09-09,Compliance Exception,Low,Control Weakness,Closed,148.21
+I000122,M00603,2025-10-14,Policy Breach,High,External Threat,Open,154.55
+I000123,M00944,2025-12-14,Policy Breach,Low,Process Gap,Closed,953.83
+I000124,M00608,2025-05-27,Compliance Exception,Low,Human Error,Closed,777.42
+I000125,M00789,2025-06-11,Compliance Exception,High,Data Issue,Open,130.79
+I000126,M00427,2025-03-23,Policy Breach,High,Data Issue,In Progress,398.1
+I000127,M00024,2025-02-07,Fraud Alert,Low,External Threat,Closed,1065.02
+I000128,M00198,2025-11-16,Policy Breach,High,Control Weakness,Closed,285.21
+I000129,M00290,2025-03-12,Policy Breach,Medium,Control Weakness,Closed,207.62
+I000130,M00739,2025-12-30,Policy Breach,Medium,Data Issue,Open,151.66
+I000131,M00150,2025-02-08,Policy Breach,Medium,Data Issue,Open,1469.64
+I000132,M00915,2025-04-29,Service Disruption,Low,External Threat,In Progress,868.74
+I000133,M00621,2025-08-13,Fraud Alert,Medium,Control Weakness,In Progress,2382.93
+I000134,M00029,2025-02-22,Service Disruption,Critical,Control Weakness,Closed,326.95
+I000135,M00550,2025-07-26,Compliance Exception,Medium,Control Weakness,Open,2256.7
+I000136,M00982,2025-10-03,Transaction Processing Failure,Low,External Threat,Open,725.67
+I000137,M00222,2025-08-16,Fraud Alert,Low,Control Weakness,In Progress,75.1
+I000138,M00095,2025-01-03,Fraud Alert,Medium,System Failure,In Progress,263.2
+I000139,M00579,2025-07-17,Compliance Exception,Low,Process Gap,Closed,908.08
+I000140,M00527,2025-11-21,Policy Breach,High,Process Gap,Closed,275.57
+I000141,M00066,2025-08-17,Policy Breach,Medium,External Threat,Open,200.02
+I000142,M00237,2025-11-15,Data Quality Issue,High,Data Issue,Closed,567.27
+I000143,M00018,2025-07-15,Fraud Alert,Critical,Control Weakness,Open,83.98
+I000144,M00214,2025-08-31,Fraud Alert,Medium,Process Gap,Closed,131.84
+I000145,M00819,2025-11-04,Compliance Exception,High,External Threat,Closed,1321.78
+I000146,M00081,2025-02-06,Policy Breach,Low,Control Weakness,Closed,16561.01
+I000147,M00514,2025-02-10,Policy Breach,Low,Human Error,In Progress,1138.75
+I000148,M00767,2025-04-27,Transaction Processing Failure,Critical,Human Error,Closed,648.96
+I000149,M00156,2025-05-30,Service Disruption,High,Data Issue,In Progress,229.92
+I000150,M00368,2025-05-30,Compliance Exception,High,Data Issue,Closed,1010.04
+I000151,M00132,2025-12-31,Fraud Alert,Medium,System Failure,Open,781.23
+I000152,M00644,2025-08-18,Transaction Processing Failure,High,Human Error,Closed,548.49
+I000153,M00895,2025-01-27,Policy Breach,Low,System Failure,In Progress,326.99
+I000154,M00226,2025-01-15,Fraud Alert,Medium,Process Gap,In Progress,2085.81
+I000155,M00818,2025-06-29,Compliance Exception,Medium,Human Error,In Progress,1067.82
+I000156,M00092,2025-11-15,Service Disruption,High,Process Gap,Open,618.39
+I000157,M00988,2025-10-22,Data Quality Issue,Medium,External Threat,In Progress,1434.01
+I000158,M00767,2025-08-22,Policy Breach,High,Process Gap,In Progress,179.74
+I000159,M00630,2025-06-21,Service Disruption,Low,Data Issue,Closed,456.27
+I000160,M00678,2025-03-23,Fraud Alert,Critical,External Threat,Open,2394.91
+I000161,M00284,2025-08-10,Service Disruption,High,Control Weakness,In Progress,1513.84
+I000162,M00727,2025-09-28,Compliance Exception,Critical,Human Error,Closed,84.03
+I000163,M00909,2025-10-20,Compliance Exception,Low,Human Error,Closed,567.61
+I000164,M00112,2025-10-18,Policy Breach,Medium,External Threat,Open,347.25
+I000165,M00102,2025-09-17,Data Quality Issue,Medium,Control Weakness,Closed,533.84
+I000166,M00172,2025-04-04,Fraud Alert,High,External Threat,In Progress,2578.72
+I000167,M00055,2025-04-19,Compliance Exception,Medium,Process Gap,Closed,1034.82
+I000168,M00546,2025-01-01,Policy Breach,Critical,System Failure,Open,49.93
+I000169,M00919,2025-06-19,Transaction Processing Failure,Low,Process Gap,In Progress,2140.79
+I000170,M00229,2025-01-28,Service Disruption,Low,Human Error,Closed,500.83
+I000171,M00839,2025-03-27,Transaction Processing Failure,Medium,Control Weakness,Open,363.92
+I000172,M00240,2025-06-16,Compliance Exception,Medium,External Threat,In Progress,1417.61
+I000173,M00657,2025-05-03,Service Disruption,High,Data Issue,In Progress,1065.11
+I000174,M00132,2025-08-05,Fraud Alert,High,System Failure,Closed,1018.96
+I000175,M00939,2025-09-17,Service Disruption,Critical,System Failure,Open,2484.96
+I000176,M00332,2025-11-25,Compliance Exception,High,Control Weakness,Closed,215.47
+I000177,M00632,2025-08-12,Transaction Processing Failure,Low,Data Issue,Closed,291.5
+I000178,M00840,2025-03-27,Policy Breach,Medium,Process Gap,Open,1259.6
+I000179,M00991,2025-07-10,Fraud Alert,Critical,External Threat,Open,373.29
+I000180,M00050,2025-11-28,Compliance Exception,High,Data Issue,Closed,2167.09
+I000181,M00472,2025-07-08,Policy Breach,Medium,Data Issue,In Progress,135.19
+I000182,M00242,2025-05-21,Compliance Exception,Low,Process Gap,Closed,636.47
+I000183,M00260,2025-06-30,Transaction Processing Failure,Medium,External Threat,Closed,139.3
+I000184,M00389,2025-04-18,Service Disruption,Medium,Human Error,Closed,2850.21
+I000185,M00403,2025-02-17,Compliance Exception,Medium,System Failure,Closed,2259.8
+I000186,M00549,2025-09-15,Fraud Alert,Medium,External Threat,In Progress,565.43
+I000187,M00128,2025-12-06,Service Disruption,Low,Human Error,Open,200.66
+I000188,M00557,2025-11-03,Compliance Exception,Medium,System Failure,In Progress,545.83
+I000189,M00257,2025-10-13,Data Quality Issue,Medium,Human Error,In Progress,1671.03
+I000190,M00338,2025-12-12,Compliance Exception,High,Data Issue,Closed,956.8
+I000191,M00195,2025-03-31,Transaction Processing Failure,Medium,Control Weakness,Open,11316.9
+I000192,M00245,2025-07-22,Data Quality Issue,Medium,Control Weakness,Closed,299.2
+I000193,M00915,2025-01-29,Data Quality Issue,Low,System Failure,In Progress,173.97
+I000194,M00612,2025-04-20,Data Quality Issue,High,Process Gap,Closed,239.97
+I000195,M00676,2025-03-17,Data Quality Issue,Medium,Control Weakness,Closed,326.41
+I000196,M00226,2025-05-04,Transaction Processing Failure,High,System Failure,Closed,429.06
+I000197,M00822,2025-10-24,Data Quality Issue,High,Process Gap,In Progress,764.98
+I000198,M00904,2025-01-17,Fraud Alert,Low,Data Issue,Closed,619.85
+I000199,M00983,2025-11-11,Fraud Alert,Low,External Threat,Closed,636.31
+I000200,M00388,2025-10-28,Fraud Alert,Medium,External Threat,Closed,288.23
+I000201,M00280,2025-06-06,Fraud Alert,Medium,System Failure,In Progress,2819.91
+I000202,M00849,2025-08-14,Fraud Alert,Medium,System Failure,Closed,5658.49
+I000203,M00777,2025-01-06,Policy Breach,Medium,Data Issue,Closed,3887.63
+I000204,M00545,2025-12-24,Compliance Exception,Medium,System Failure,Closed,873.59
+I000205,M00058,2025-02-27,Service Disruption,Low,Process Gap,Closed,499.0
+I000206,M00229,2025-11-19,Transaction Processing Failure,Medium,Data Issue,Closed,282.37
+I000207,M00468,2025-02-05,Policy Breach,Medium,System Failure,Closed,299.77
+I000208,M00909,2025-07-23,Compliance Exception,Low,External Threat,In Progress,265.71
+I000209,M00226,2025-01-17,Transaction Processing Failure,Medium,External Threat,Closed,412.37
+I000210,M00464,2025-05-18,Transaction Processing Failure,Medium,External Threat,Closed,618.19
+I000211,M00481,2025-10-16,Compliance Exception,Low,Human Error,Closed,27.47
+I000212,M00756,2025-02-06,Fraud Alert,High,Control Weakness,Open,238.2
+I000213,M00152,2025-08-11,Data Quality Issue,Medium,System Failure,Closed,8857.08
+I000214,M00101,2025-01-12,Compliance Exception,High,External Threat,Closed,423.23
+I000215,M00033,2025-07-26,Data Quality Issue,Medium,Process Gap,Closed,1243.94
+I000216,M00538,2025-06-27,Fraud Alert,Medium,External Threat,In Progress,394.7
+I000217,M00478,2025-06-19,Policy Breach,Low,System Failure,Closed,169.71
+I000218,M00520,2025-05-31,Fraud Alert,Critical,Control Weakness,Open,153.06
+I000219,M00190,2025-01-08,Data Quality Issue,Critical,External Threat,Closed,46.38
+I000220,M00793,2025-08-24,Data Quality Issue,Medium,Process Gap,In Progress,298.29
+I000221,M00294,2025-07-09,Data Quality Issue,Low,Human Error,Closed,285.34
+I000222,M00378,2025-04-26,Policy Breach,Medium,Process Gap,Open,16.07
+I000223,M00184,2025-10-10,Data Quality Issue,High,System Failure,In Progress,884.5
+I000224,M00823,2025-01-01,Transaction Processing Failure,Medium,Human Error,In Progress,1037.66
+I000225,M00993,2025-05-04,Policy Breach,High,Human Error,Closed,274.97
+I000226,M00849,2025-11-27,Transaction Processing Failure,High,System Failure,Closed,994.13
+I000227,M00789,2025-01-18,Fraud Alert,Low,Process Gap,Closed,810.4
+I000228,M00650,2025-10-07,Policy Breach,Low,Human Error,In Progress,1816.9
+I000229,M00335,2025-07-18,Policy Breach,High,Process Gap,Closed,444.41
+I000230,M00701,2025-07-12,Transaction Processing Failure,High,Control Weakness,Closed,775.09
+I000231,M00811,2025-10-29,Compliance Exception,Medium,External Threat,Closed,85.01
+I000232,M00045,2025-05-23,Compliance Exception,Medium,Control Weakness,Open,113.26
+I000233,M00732,2025-09-15,Data Quality Issue,High,Human Error,Closed,146.29
+I000234,M00982,2025-10-11,Fraud Alert,Medium,Data Issue,Closed,1920.81
+I000235,M00676,2025-04-21,Data Quality Issue,Medium,Control Weakness,Open,215.22
+I000236,M00026,2025-10-07,Fraud Alert,Low,External Threat,Closed,850.54
+I000237,M00779,2025-06-16,Service Disruption,Medium,System Failure,Closed,368.63
+I000238,M00778,2025-03-24,Policy Breach,High,Control Weakness,Open,192.19
+I000239,M00740,2025-01-14,Policy Breach,Low,Control Weakness,In Progress,228.06
+I000240,M00222,2025-08-04,Fraud Alert,Low,Human Error,Closed,190.72
+I000241,M00819,2025-09-11,Service Disruption,Medium,Control Weakness,Closed,3210.11
+I000242,M00571,2025-06-30,Policy Breach,Low,Data Issue,Closed,200.61
+I000243,M00459,2025-02-17,Fraud Alert,High,Control Weakness,Closed,292.75
+I000244,M00898,2025-11-24,Policy Breach,Medium,Process Gap,Open,403.7
+I000245,M00883,2025-06-17,Compliance Exception,Medium,Control Weakness,Closed,464.53
+I000246,M00303,2025-02-28,Service Disruption,Low,Process Gap,Closed,249.32
+I000247,M00385,2025-02-23,Service Disruption,High,External Threat,Closed,244.99
+I000248,M00925,2025-12-01,Policy Breach,Medium,Control Weakness,In Progress,1223.42
+I000249,M00253,2025-01-19,Service Disruption,Medium,Data Issue,Closed,180.74
+I000250,M00183,2025-09-13,Transaction Processing Failure,Low,Human Error,Closed,153.36
+I000251,M00709,2025-10-12,Transaction Processing Failure,High,Human Error,Closed,665.3
+I000252,M00618,2025-05-19,Compliance Exception,Medium,System Failure,Closed,416.95
+I000253,M00789,2025-11-27,Fraud Alert,High,System Failure,Closed,488.92
+I000254,M00957,2025-07-27,Transaction Processing Failure,Medium,Control Weakness,Open,215.3
+I000255,M00701,2025-04-18,Fraud Alert,Medium,Control Weakness,Closed,773.44
+I000256,M00962,2025-11-30,Fraud Alert,High,System Failure,Closed,309.14
+I000257,M00535,2025-02-18,Data Quality Issue,Medium,External Threat,Open,2708.82
+I000258,M00017,2025-12-09,Fraud Alert,High,System Failure,Closed,1822.77
+I000259,M00246,2025-09-13,Compliance Exception,Low,Human Error,Closed,640.37
+I000260,M00734,2025-03-29,Service Disruption,Low,External Threat,Closed,546.47
+I000261,M00770,2025-12-08,Policy Breach,High,Human Error,Closed,1166.96
+I000262,M00429,2025-05-29,Compliance Exception,Low,Process Gap,In Progress,170.98
+I000263,M00068,2025-09-04,Compliance Exception,Medium,Process Gap,Closed,238.01
+I000264,M00501,2025-07-31,Compliance Exception,Low,Process Gap,Closed,781.62
+I000265,M00319,2025-08-09,Compliance Exception,Medium,Control Weakness,Closed,316.43
+I000266,M00343,2025-09-18,Service Disruption,Critical,Human Error,Open,794.41
+I000267,M00605,2025-03-16,Transaction Processing Failure,Low,Process Gap,Closed,202.42
+I000268,M00550,2025-11-22,Policy Breach,High,Data Issue,In Progress,1021.75
+I000269,M00216,2025-12-31,Transaction Processing Failure,Medium,System Failure,Closed,652.12
+I000270,M00141,2025-07-23,Service Disruption,Low,Control Weakness,Open,2508.28
+I000271,M00393,2025-01-17,Fraud Alert,Medium,Process Gap,Closed,64.78
+I000272,M00490,2025-08-04,Service Disruption,Medium,External Threat,Open,632.78
+I000273,M00844,2025-04-06,Transaction Processing Failure,Low,Human Error,Open,281.73
+I000274,M00997,2025-04-28,Compliance Exception,Medium,System Failure,In Progress,8670.72
+I000275,M00188,2025-01-11,Policy Breach,Medium,Control Weakness,Closed,227.91
+I000276,M00685,2025-08-21,Policy Breach,Low,System Failure,In Progress,164.76
+I000277,M00462,2025-12-08,Fraud Alert,Medium,Process Gap,In Progress,503.55
+I000278,M00025,2025-10-25,Fraud Alert,High,Process Gap,Open,322.88
+I000279,M00539,2025-03-16,Service Disruption,Medium,Human Error,Closed,70.58
+I000280,M00888,2025-05-04,Transaction Processing Failure,High,External Threat,Closed,182.36
+I000281,M00531,2025-03-02,Fraud Alert,Medium,Control Weakness,Open,413.33
+I000282,M00137,2025-11-05,Compliance Exception,Critical,System Failure,Open,182.68
+I000283,M00700,2025-02-15,Policy Breach,Medium,System Failure,Open,502.55
+I000284,M00022,2025-08-03,Transaction Processing Failure,High,System Failure,Closed,519.64
+I000285,M00727,2025-10-14,Service Disruption,Medium,Human Error,Open,476.23
+I000286,M00843,2025-08-20,Transaction Processing Failure,Medium,Control Weakness,Closed,195.18
+I000287,M00722,2025-08-18,Compliance Exception,Low,Process Gap,Open,14.07
+I000288,M00112,2025-03-22,Compliance Exception,Critical,Human Error,Open,1736.33
+I000289,M00070,2025-12-25,Transaction Processing Failure,Low,Control Weakness,Closed,192.61
+I000290,M00922,2025-05-01,Policy Breach,Medium,Human Error,Closed,999.42
+I000291,M00679,2025-01-05,Data Quality Issue,Medium,Control Weakness,Open,387.21
+I000292,M00774,2025-04-15,Policy Breach,High,External Threat,Closed,1112.53
+I000293,M00124,2025-01-14,Fraud Alert,Medium,Control Weakness,In Progress,2327.1
+I000294,M00775,2025-06-15,Data Quality Issue,Medium,Process Gap,Closed,812.76
+I000295,M00071,2025-03-16,Service Disruption,Critical,External Threat,Closed,3156.11
+I000296,M00902,2025-07-29,Data Quality Issue,Low,Process Gap,Closed,202.58
+I000297,M00203,2025-06-27,Data Quality Issue,Critical,External Threat,Closed,1065.46
+I000298,M00856,2025-07-07,Compliance Exception,High,External Threat,Closed,309.98
+I000299,M00291,2025-10-21,Data Quality Issue,High,System Failure,Closed,101.12
+I000300,M00480,2025-01-19,Data Quality Issue,High,External Threat,In Progress,651.67
+I000301,M00453,2025-08-27,Compliance Exception,High,Data Issue,Closed,93.74
+I000302,M00808,2025-06-11,Fraud Alert,High,Human Error,In Progress,277.69
+I000303,M00114,2025-03-24,Fraud Alert,High,System Failure,Closed,48.56
+I000304,M00293,2025-02-26,Data Quality Issue,Low,Data Issue,Closed,198.23
+I000305,M00816,2025-10-09,Transaction Processing Failure,High,Human Error,Closed,202.11
+I000306,M00207,2025-01-24,Fraud Alert,High,External Threat,Open,1697.36
+I000307,M00437,2025-10-11,Fraud Alert,High,Human Error,In Progress,263.42
+I000308,M00182,2025-05-30,Policy Breach,High,Control Weakness,Open,204.75
+I000309,M00787,2025-11-03,Service Disruption,Medium,System Failure,Open,334.39
+I000310,M00554,2025-09-26,Service Disruption,High,Control Weakness,In Progress,46.57
+I000311,M00902,2025-07-05,Transaction Processing Failure,High,System Failure,Open,1599.98
+I000312,M00519,2025-09-08,Policy Breach,High,Process Gap,In Progress,290.5
+I000313,M00163,2025-10-06,Data Quality Issue,Low,Process Gap,In Progress,803.63
+I000314,M00808,2025-04-22,Compliance Exception,Low,System Failure,Closed,222.62
+I000315,M00570,2025-02-09,Compliance Exception,Low,Process Gap,Open,2522.71
+I000316,M00750,2025-12-15,Transaction Processing Failure,Low,Data Issue,Closed,731.98
+I000317,M00771,2025-08-22,Policy Breach,Low,Human Error,Open,391.67
+I000318,M00508,2025-06-24,Policy Breach,Medium,Process Gap,Closed,231.47
+I000319,M00625,2025-12-29,Policy Breach,Low,External Threat,In Progress,2459.87
+I000320,M00950,2025-04-14,Compliance Exception,Low,Process Gap,Closed,74.12
+I000321,M00334,2025-09-18,Service Disruption,Medium,Process Gap,Open,670.91
+I000322,M00781,2025-04-05,Transaction Processing Failure,Medium,Data Issue,In Progress,623.34
+I000323,M00597,2025-09-26,Fraud Alert,High,Human Error,Closed,99.02
+I000324,M00982,2025-08-26,Fraud Alert,High,System Failure,Closed,947.47
+I000325,M00831,2025-01-19,Data Quality Issue,Medium,Control Weakness,Closed,683.6
+I000326,M00692,2025-04-17,Fraud Alert,Low,Control Weakness,In Progress,424.56
+I000327,M00027,2025-09-11,Data Quality Issue,High,Data Issue,In Progress,659.05
+I000328,M00467,2025-03-14,Fraud Alert,Low,System Failure,In Progress,555.67
+I000329,M00495,2025-10-30,Fraud Alert,Low,Human Error,In Progress,316.57
+I000330,M00145,2025-09-23,Policy Breach,Medium,System Failure,Closed,36.8
+I000331,M00057,2025-10-20,Service Disruption,High,External Threat,Closed,221.85
+I000332,M00267,2025-06-27,Fraud Alert,Medium,Human Error,In Progress,22951.05
+I000333,M00731,2025-10-22,Transaction Processing Failure,Medium,Human Error,In Progress,1145.84
+I000334,M00552,2025-08-18,Compliance Exception,Critical,Control Weakness,Closed,621.46
+I000335,M00407,2025-03-23,Compliance Exception,Critical,Process Gap,Open,47.91
+I000336,M00122,2025-03-13,Policy Breach,Low,Control Weakness,Open,596.28
+I000337,M00269,2025-08-23,Policy Breach,Critical,Human Error,Open,194.47
+I000338,M00864,2025-07-20,Transaction Processing Failure,Medium,Process Gap,Open,83.1
+I000339,M00798,2025-01-03,Compliance Exception,Critical,Control Weakness,Open,2280.49
+I000340,M00581,2025-12-15,Policy Breach,High,Human Error,Closed,689.86
+I000341,M00130,2025-12-29,Fraud Alert,Medium,Process Gap,Open,147.16
+I000342,M00612,2025-06-02,Fraud Alert,Medium,Human Error,In Progress,526.73
+I000343,M00170,2025-04-19,Transaction Processing Failure,Low,Process Gap,Open,451.75
+I000344,M00428,2025-05-18,Data Quality Issue,High,Data Issue,Closed,633.09
+I000345,M00953,2025-05-07,Data Quality Issue,Medium,System Failure,In Progress,936.46
+I000346,M00160,2025-06-02,Fraud Alert,High,External Threat,Closed,646.17
+I000347,M00867,2025-12-07,Service Disruption,Medium,External Threat,Closed,164.01
+I000348,M00265,2025-03-11,Transaction Processing Failure,Medium,Data Issue,In Progress,44.68
+I000349,M00787,2025-04-25,Policy Breach,Medium,Human Error,Open,1476.57
+I000350,M00504,2025-07-06,Service Disruption,Medium,Control Weakness,Open,2510.55
+I000351,M00362,2025-05-03,Compliance Exception,Medium,Control Weakness,Closed,923.11
+I000352,M00844,2025-01-05,Fraud Alert,Low,System Failure,In Progress,55.77
+I000353,M00310,2025-10-25,Policy Breach,High,System Failure,Closed,953.63
+I000354,M00620,2025-09-07,Policy Breach,Medium,External Threat,Closed,209.8
+I000355,M00039,2025-11-28,Policy Breach,Medium,Data Issue,In Progress,39.3
+I000356,M00559,2025-04-28,Service Disruption,Critical,Human Error,Closed,612.45
+I000357,M00942,2025-10-04,Compliance Exception,Low,System Failure,Closed,141.33
+I000358,M00851,2025-05-31,Data Quality Issue,High,External Threat,Closed,90.88
+I000359,M00618,2025-04-21,Transaction Processing Failure,Medium,Control Weakness,Closed,217.99
+I000360,M00109,2025-09-11,Policy Breach,Medium,System Failure,Open,1724.38
+I000361,M00974,2025-12-08,Transaction Processing Failure,Low,Process Gap,Closed,172.37
+I000362,M00241,2025-06-13,Compliance Exception,Medium,External Threat,In Progress,338.76
+I000363,M00157,2025-01-24,Compliance Exception,High,External Threat,Closed,376.89
+I000364,M00455,2025-09-15,Compliance Exception,Medium,Control Weakness,Open,134.18
+I000365,M00269,2025-06-22,Fraud Alert,Low,Process Gap,Closed,39.39
+I000366,M00176,2025-04-24,Policy Breach,Medium,External Threat,In Progress,78.09
+I000367,M00865,2025-01-01,Service Disruption,Medium,System Failure,Closed,114.36
+I000368,M00631,2025-06-24,Fraud Alert,Medium,Data Issue,Closed,642.75
+I000369,M00535,2025-12-19,Transaction Processing Failure,Medium,Process Gap,Closed,389.14
+I000370,M00373,2025-03-05,Policy Breach,High,Data Issue,Closed,1326.15
+I000371,M00651,2025-08-05,Compliance Exception,Medium,Human Error,Open,4647.83
+I000372,M00127,2025-07-09,Data Quality Issue,High,System Failure,Closed,25.5
+I000373,M00222,2025-08-29,Compliance Exception,Medium,Human Error,Open,590.79
+I000374,M00052,2025-10-12,Policy Breach,Critical,Control Weakness,Open,976.86
+I000375,M00685,2025-05-11,Policy Breach,Low,Control Weakness,Closed,534.52
+I000376,M00854,2025-12-10,Service Disruption,Medium,External Threat,In Progress,2470.41
+I000377,M00144,2025-03-18,Service Disruption,High,Control Weakness,Closed,969.5
+I000378,M00040,2025-09-21,Policy Breach,High,External Threat,In Progress,396.69
+I000379,M00836,2025-10-15,Service Disruption,Medium,System Failure,Closed,292.81
+I000380,M00950,2025-01-28,Data Quality Issue,Medium,System Failure,Open,51.85
+I000381,M00041,2025-12-10,Data Quality Issue,High,Data Issue,Closed,1621.12
+I000382,M00930,2025-10-01,Transaction Processing Failure,Medium,External Threat,In Progress,426.23
+I000383,M00726,2025-04-23,Compliance Exception,Low,System Failure,Closed,148.03
+I000384,M00789,2025-02-23,Compliance Exception,High,System Failure,Closed,380.49
+I000385,M00498,2025-10-27,Data Quality Issue,Low,Data Issue,Closed,1342.69
+I000386,M00875,2025-12-27,Policy Breach,High,External Threat,In Progress,161.44
+I000387,M00418,2025-04-15,Fraud Alert,Medium,Human Error,Open,2091.33
+I000388,M00858,2025-07-09,Transaction Processing Failure,Low,Human Error,In Progress,1195.14
+I000389,M00222,2025-07-30,Service Disruption,Low,Process Gap,Closed,59.2
+I000390,M00893,2025-08-22,Compliance Exception,Medium,External Threat,In Progress,276.94
+I000391,M00410,2025-11-14,Fraud Alert,High,Data Issue,Closed,118.7
+I000392,M00404,2025-01-05,Service Disruption,Low,Human Error,Closed,2651.85
+I000393,M00292,2025-08-22,Data Quality Issue,Medium,Process Gap,In Progress,1023.71
+I000394,M00174,2025-02-21,Policy Breach,Medium,Data Issue,Closed,62.33
+I000395,M00392,2025-01-02,Policy Breach,Medium,Control Weakness,In Progress,1818.23
+I000396,M00982,2025-05-31,Policy Breach,High,External Threat,Closed,1590.19
+I000397,M00524,2025-10-21,Transaction Processing Failure,Medium,External Threat,In Progress,158.95
+I000398,M00808,2025-08-09,Compliance Exception,Medium,Data Issue,Closed,238.6
+I000399,M00367,2025-11-25,Fraud Alert,Medium,System Failure,Closed,75.04
+I000400,M00415,2025-09-26,Compliance Exception,Medium,Control Weakness,Closed,980.29
+I000401,M00149,2025-08-03,Fraud Alert,High,External Threat,Closed,612.1
+I000402,M00104,2025-10-21,Service Disruption,Medium,Control Weakness,Closed,333.12
+I000403,M00292,2025-11-10,Policy Breach,Medium,Human Error,Open,229.54
+I000404,M00306,2025-11-02,Fraud Alert,Medium,System Failure,Closed,66.33
+I000405,M00244,2025-03-03,Data Quality Issue,Low,Control Weakness,Closed,36.77
+I000406,M00110,2025-08-04,Compliance Exception,Medium,Data Issue,Closed,182.1
+I000407,M00539,2025-09-12,Service Disruption,Medium,Control Weakness,Closed,685.51
+I000408,M00028,2025-04-15,Fraud Alert,Medium,System Failure,Closed,703.21
+I000409,M00985,2025-02-02,Service Disruption,High,Data Issue,In Progress,942.87
+I000410,M00004,2025-08-05,Compliance Exception,High,External Threat,Open,146.59
+I000411,M00796,2025-08-20,Service Disruption,Medium,External Threat,In Progress,705.06
+I000412,M00612,2025-12-17,Service Disruption,Medium,System Failure,In Progress,523.13
+I000413,M00493,2025-04-03,Data Quality Issue,Medium,Data Issue,Closed,289.1
+I000414,M00672,2025-07-11,Service Disruption,Medium,System Failure,In Progress,28.96
+I000415,M00017,2025-05-27,Service Disruption,Medium,System Failure,Closed,902.47
+I000416,M00678,2025-11-19,Transaction Processing Failure,Medium,Process Gap,Closed,608.91
+I000417,M00947,2025-06-30,Service Disruption,Medium,Process Gap,Open,424.15
+I000418,M00520,2025-02-17,Policy Breach,Medium,Control Weakness,Closed,477.21
+I000419,M00812,2025-04-09,Data Quality Issue,High,Data Issue,Open,393.26
+I000420,M00586,2025-11-03,Compliance Exception,Medium,System Failure,Closed,106.14
+I000421,M00421,2025-05-08,Data Quality Issue,Low,Control Weakness,In Progress,707.47
+I000422,M00945,2025-04-01,Fraud Alert,Medium,Data Issue,Open,74.99
+I000423,M00868,2025-09-17,Service Disruption,Medium,Process Gap,In Progress,2537.27
+I000424,M00421,2025-06-12,Data Quality Issue,Medium,System Failure,In Progress,406.84
+I000425,M00240,2025-08-19,Policy Breach,Medium,Control Weakness,In Progress,207.76
+I000426,M00957,2025-10-30,Data Quality Issue,Medium,Human Error,Closed,236.49
+I000427,M00153,2025-04-03,Fraud Alert,Low,Process Gap,In Progress,912.6
+I000428,M00711,2025-11-13,Policy Breach,Low,System Failure,Closed,339.16
+I000429,M00808,2025-12-11,Compliance Exception,Low,System Failure,In Progress,835.98
+I000430,M00584,2025-04-28,Transaction Processing Failure,Low,System Failure,Closed,203.87
+I000431,M00071,2025-11-02,Policy Breach,High,Control Weakness,Open,1103.96
+I000432,M00876,2025-06-30,Fraud Alert,Critical,Control Weakness,Closed,1357.96
+I000433,M00819,2025-07-15,Transaction Processing Failure,Critical,Control Weakness,Closed,374.71
+I000434,M00583,2025-08-17,Policy Breach,High,External Threat,Closed,90.09
+I000435,M00293,2025-06-24,Fraud Alert,Low,Data Issue,Closed,2543.27
+I000436,M00939,2025-06-10,Fraud Alert,Low,Process Gap,Closed,1914.41
+I000437,M00579,2025-04-24,Transaction Processing Failure,Medium,Human Error,Open,2854.1
+I000438,M00433,2025-03-28,Service Disruption,Low,Control Weakness,In Progress,157.03
+I000439,M00271,2025-05-26,Data Quality Issue,Critical,System Failure,Open,75.59
+I000440,M00745,2025-03-17,Policy Breach,High,Data Issue,Closed,208.35
+I000441,M00498,2025-02-18,Data Quality Issue,Critical,System Failure,In Progress,138.67
+I000442,M00206,2025-12-01,Data Quality Issue,High,Control Weakness,In Progress,944.74
+I000443,M00936,2025-04-21,Fraud Alert,Low,External Threat,Closed,42.66
+I000444,M00823,2025-07-15,Data Quality Issue,Medium,Data Issue,Open,20.39
+I000445,M00447,2025-05-26,Data Quality Issue,High,Control Weakness,Closed,220.73
+I000446,M00917,2025-02-21,Policy Breach,Low,Data Issue,Open,660.08
+I000447,M00833,2025-09-01,Compliance Exception,High,Process Gap,Closed,145.3
+I000448,M00916,2025-12-22,Service Disruption,Critical,Control Weakness,Closed,687.15
+I000449,M00257,2025-08-11,Fraud Alert,High,Data Issue,Open,3296.08
+I000450,M00697,2025-06-03,Fraud Alert,High,Data Issue,Open,165.23
+I000451,M00794,2025-04-29,Data Quality Issue,Low,Data Issue,Closed,452.99
+I000452,M00233,2025-03-18,Data Quality Issue,Medium,System Failure,In Progress,750.76
+I000453,M00653,2025-01-12,Service Disruption,Critical,Data Issue,In Progress,226.11
+I000454,M00592,2025-03-09,Fraud Alert,Low,External Threat,Closed,33.77
+I000455,M00481,2025-12-30,Service Disruption,Medium,Control Weakness,Closed,227.45
+I000456,M00303,2025-10-29,Policy Breach,Medium,Data Issue,In Progress,344.95
+I000457,M00139,2025-04-16,Data Quality Issue,High,System Failure,In Progress,312.43
+I000458,M00484,2025-09-01,Compliance Exception,Medium,Control Weakness,Closed,3290.94
+I000459,M00198,2025-12-17,Data Quality Issue,High,Process Gap,Open,177.45
+I000460,M00110,2025-07-29,Data Quality Issue,Medium,Human Error,In Progress,468.53
+I000461,M00689,2025-04-20,Fraud Alert,Medium,Human Error,In Progress,396.73
+I000462,M00797,2025-02-03,Policy Breach,High,System Failure,Closed,407.63
+I000463,M00609,2025-07-13,Service Disruption,Low,Process Gap,Closed,786.39
+I000464,M00750,2025-07-07,Transaction Processing Failure,Medium,Control Weakness,In Progress,786.38
+I000465,M00727,2025-03-25,Policy Breach,Medium,Control Weakness,In Progress,225.69
+I000466,M00981,2025-02-16,Service Disruption,Medium,Data Issue,Open,681.2
+I000467,M00779,2025-10-12,Policy Breach,Medium,External Threat,In Progress,1286.72
+I000468,M00251,2025-08-23,Service Disruption,Medium,External Threat,Closed,139.68
+I000469,M00020,2025-02-12,Service Disruption,Medium,Control Weakness,Open,375.81
+I000470,M00808,2025-10-09,Policy Breach,Low,Human Error,Closed,377.68
+I000471,M00798,2025-04-21,Fraud Alert,Critical,System Failure,Open,366.24
+I000472,M00016,2025-04-26,Service Disruption,Low,Human Error,Closed,3827.15
+I000473,M00482,2025-07-19,Data Quality Issue,High,External Threat,Closed,217.37
+I000474,M00406,2025-09-04,Policy Breach,Low,Control Weakness,In Progress,199.48
+I000475,M00661,2025-04-10,Data Quality Issue,Medium,External Threat,In Progress,168.7
+I000476,M00808,2025-09-10,Policy Breach,High,Control Weakness,Closed,449.47
+I000477,M00619,2025-10-17,Data Quality Issue,Medium,Data Issue,Closed,377.15
+I000478,M00101,2025-02-08,Fraud Alert,Medium,System Failure,In Progress,217.64
+I000479,M00888,2025-12-09,Data Quality Issue,Medium,External Threat,Closed,1427.0
+I000480,M00017,2025-04-29,Service Disruption,Medium,Process Gap,Closed,867.1
+I000481,M00497,2025-08-02,Transaction Processing Failure,Low,Process Gap,Closed,1545.61
+I000482,M00062,2025-07-28,Compliance Exception,Critical,Human Error,In Progress,527.0
+I000483,M00624,2025-06-16,Data Quality Issue,High,Process Gap,In Progress,886.95
+I000484,M00136,2025-08-03,Fraud Alert,Critical,Data Issue,Closed,147.68
+I000485,M00164,2025-04-30,Compliance Exception,High,External Threat,In Progress,492.53
+I000486,M00698,2025-10-08,Fraud Alert,Critical,System Failure,Closed,1263.4
+I000487,M00035,2025-03-31,Compliance Exception,High,System Failure,Closed,2875.58
+I000488,M00906,2025-12-28,Transaction Processing Failure,High,System Failure,Open,2153.34
+I000489,M00792,2025-10-03,Compliance Exception,High,Control Weakness,Closed,2240.74
+I000490,M00173,2025-09-18,Fraud Alert,High,External Threat,Open,172.82
+I000491,M00534,2025-11-24,Policy Breach,Critical,Data Issue,Closed,1523.12
+I000492,M00015,2025-07-26,Data Quality Issue,High,Data Issue,Closed,952.87
+I000493,M00295,2025-12-07,Policy Breach,Critical,Data Issue,Open,3536.36
+I000494,M00654,2025-01-21,Data Quality Issue,Medium,External Threat,Closed,1141.49
+I000495,M00406,2025-01-04,Data Quality Issue,High,Human Error,Closed,845.03
+I000496,M00911,2025-12-07,Fraud Alert,High,Data Issue,Closed,639.58
+I000497,M00950,2025-04-04,Service Disruption,Low,System Failure,Closed,766.44
+I000498,M00143,2025-08-28,Fraud Alert,Medium,Process Gap,Closed,332.31
+I000499,M00773,2025-05-14,Compliance Exception,Medium,Data Issue,Closed,221.17
+I000500,M00953,2025-11-13,Fraud Alert,Low,External Threat,Closed,839.2
+I000501,M00945,2025-01-25,Policy Breach,Medium,Control Weakness,Closed,165.57
+I000502,M00885,2025-05-29,Transaction Processing Failure,High,External Threat,In Progress,1254.55
+I000503,M00276,2025-11-03,Policy Breach,Medium,Data Issue,Closed,1218.45
+I000504,M00938,2025-10-28,Data Quality Issue,Medium,Data Issue,In Progress,415.05
+I000505,M00454,2025-01-10,Transaction Processing Failure,Low,Data Issue,Open,2479.5
+I000506,M00368,2025-12-12,Transaction Processing Failure,High,External Threat,Closed,658.66
+I000507,M00699,2025-09-03,Transaction Processing Failure,High,External Threat,In Progress,276.87
+I000508,M00189,2025-12-27,Data Quality Issue,Low,System Failure,Closed,549.49
+I000509,M00376,2025-02-06,Data Quality Issue,High,Process Gap,Open,2092.25
+I000510,M00712,2025-05-22,Fraud Alert,High,System Failure,Closed,67.06
+I000511,M00492,2025-08-29,Compliance Exception,Medium,Data Issue,Open,2446.09
+I000512,M00635,2025-11-06,Fraud Alert,High,External Threat,In Progress,483.72
+I000513,M00522,2025-03-11,Data Quality Issue,Critical,Process Gap,Closed,419.88
+I000514,M00404,2025-04-26,Fraud Alert,Medium,Control Weakness,Closed,491.48
+I000515,M00349,2025-05-23,Data Quality Issue,Critical,System Failure,In Progress,1471.93
+I000516,M00649,2025-02-06,Service Disruption,Medium,External Threat,Closed,938.7
+I000517,M00981,2025-04-21,Transaction Processing Failure,Medium,Control Weakness,Closed,383.75
+I000518,M00751,2025-11-19,Service Disruption,Low,Process Gap,In Progress,3180.5
+I000519,M00793,2025-05-23,Transaction Processing Failure,Low,Process Gap,Closed,411.14
+I000520,M00615,2025-01-21,Data Quality Issue,Low,Control Weakness,In Progress,488.02
+I000521,M00143,2025-12-28,Transaction Processing Failure,High,System Failure,Open,173.88
+I000522,M00007,2025-02-15,Transaction Processing Failure,Medium,Process Gap,Open,242.98
+I000523,M00615,2025-03-15,Transaction Processing Failure,Medium,Data Issue,Open,1468.43
+I000524,M00802,2025-11-09,Fraud Alert,High,System Failure,In Progress,1059.13
+I000525,M00065,2025-11-30,Data Quality Issue,Medium,Data Issue,Open,1121.13
+I000526,M00046,2025-10-22,Transaction Processing Failure,High,Process Gap,Open,573.86
+I000527,M00595,2025-06-01,Compliance Exception,High,External Threat,Closed,677.07
+I000528,M00489,2025-11-29,Service Disruption,Medium,External Threat,Open,803.57
+I000529,M00965,2025-11-05,Fraud Alert,Low,System Failure,Closed,416.34
+I000530,M00173,2025-11-22,Compliance Exception,Medium,Control Weakness,Open,216.54
+I000531,M00145,2025-11-04,Compliance Exception,Medium,System Failure,Open,149.01
+I000532,M00207,2025-09-09,Compliance Exception,Medium,System Failure,In Progress,71.45
+I000533,M00414,2025-04-04,Policy Breach,Medium,Control Weakness,Open,56.81
+I000534,M00610,2025-02-17,Fraud Alert,Medium,Data Issue,Closed,46.29
+I000535,M00210,2025-07-20,Policy Breach,High,Data Issue,Closed,423.59
+I000536,M00758,2025-11-14,Transaction Processing Failure,Low,Control Weakness,Closed,52.85
+I000537,M00441,2025-04-26,Policy Breach,Medium,Process Gap,Closed,30.61
+I000538,M00855,2025-04-13,Data Quality Issue,Low,Control Weakness,In Progress,254.83
+I000539,M00183,2025-07-09,Data Quality Issue,Medium,External Threat,Closed,56.91
+I000540,M00814,2025-07-11,Policy Breach,Medium,Data Issue,Closed,1184.98
+I000541,M00263,2025-10-03,Transaction Processing Failure,Critical,Human Error,Closed,775.3
+I000542,M00526,2025-12-09,Transaction Processing Failure,Critical,Control Weakness,Open,637.68
+I000543,M00783,2025-12-18,Compliance Exception,High,Process Gap,Closed,478.44
+I000544,M00416,2025-11-02,Service Disruption,Low,System Failure,Closed,510.8
+I000545,M00827,2025-04-26,Compliance Exception,High,Data Issue,Closed,82.04
+I000546,M00676,2025-06-24,Compliance Exception,Medium,System Failure,Closed,84.48
+I000547,M00160,2025-12-10,Service Disruption,Medium,System Failure,Closed,308.36
+I000548,M00266,2025-08-03,Policy Breach,High,External Threat,Closed,236.06
+I000549,M00398,2025-09-20,Transaction Processing Failure,Medium,System Failure,Closed,93.05
+I000550,M00890,2025-08-14,Service Disruption,Low,System Failure,Closed,298.21
+I000551,M00592,2025-05-29,Compliance Exception,Medium,Human Error,Closed,687.09
+I000552,M00547,2025-05-19,Policy Breach,Low,Control Weakness,Closed,2180.31
+I000553,M00069,2025-03-08,Data Quality Issue,Low,External Threat,Closed,163.48
+I000554,M00697,2025-02-10,Transaction Processing Failure,High,Data Issue,In Progress,264.93
+I000555,M00056,2025-04-02,Policy Breach,Medium,Process Gap,Closed,386.4
+I000556,M00378,2025-03-29,Policy Breach,Medium,Data Issue,Closed,790.23
+I000557,M00313,2025-07-05,Fraud Alert,Low,External Threat,Open,299.34
+I000558,M00750,2025-05-21,Service Disruption,High,Control Weakness,Open,504.95
+I000559,M00099,2025-09-27,Fraud Alert,Medium,Control Weakness,Closed,1001.03
+I000560,M00762,2025-06-23,Data Quality Issue,Low,Data Issue,In Progress,450.98
+I000561,M00687,2025-11-09,Data Quality Issue,High,Data Issue,Closed,101.82
+I000562,M00934,2025-10-21,Fraud Alert,Critical,Process Gap,Open,107.27
+I000563,M00387,2025-12-05,Compliance Exception,Low,Process Gap,In Progress,262.46
+I000564,M00662,2025-06-17,Fraud Alert,Medium,External Threat,In Progress,21.78
+I000565,M00044,2025-01-02,Data Quality Issue,Critical,Data Issue,Closed,517.26
+I000566,M00410,2025-06-13,Data Quality Issue,Low,Control Weakness,Closed,3017.69
+I000567,M00112,2025-01-05,Transaction Processing Failure,High,Data Issue,Closed,491.97
+I000568,M00978,2025-12-10,Data Quality Issue,Low,Control Weakness,In Progress,1779.82
+I000569,M00719,2025-06-26,Data Quality Issue,High,Process Gap,Open,605.16
+I000570,M00814,2025-06-05,Policy Breach,Medium,Process Gap,In Progress,19.68
+I000571,M00984,2025-06-02,Compliance Exception,Medium,System Failure,Closed,1241.12
+I000572,M00870,2025-05-02,Data Quality Issue,Medium,Process Gap,Closed,322.49
+I000573,M00332,2025-09-17,Policy Breach,Medium,Process Gap,Closed,602.79
+I000574,M00862,2025-02-02,Transaction Processing Failure,High,Process Gap,Closed,430.51
+I000575,M00730,2025-12-31,Data Quality Issue,Low,System Failure,Closed,152.34
+I000576,M00582,2025-04-26,Compliance Exception,High,System Failure,Open,49.67
+I000577,M00919,2025-07-07,Policy Breach,High,Process Gap,Closed,661.24
+I000578,M00314,2025-04-23,Compliance Exception,Medium,Process Gap,Closed,495.22
+I000579,M00104,2025-03-31,Compliance Exception,High,Human Error,Open,1841.51
+I000580,M00082,2025-09-07,Fraud Alert,High,Process Gap,In Progress,149.86
+I000581,M00722,2025-04-10,Compliance Exception,High,Human Error,Open,700.51
+I000582,M00098,2025-12-17,Transaction Processing Failure,Medium,Control Weakness,In Progress,1111.63
+I000583,M00236,2025-11-04,Policy Breach,Critical,Human Error,Closed,56.49
+I000584,M00497,2025-07-26,Service Disruption,Low,External Threat,Open,8475.83
+I000585,M00831,2025-05-22,Service Disruption,High,Process Gap,Open,389.81
+I000586,M00382,2025-08-02,Data Quality Issue,Medium,Data Issue,Open,1049.2
+I000587,M00352,2025-04-27,Service Disruption,Low,Process Gap,Closed,509.69
+I000588,M00521,2025-09-17,Service Disruption,Medium,Human Error,In Progress,2896.7
+I000589,M00632,2025-06-03,Service Disruption,High,Data Issue,Closed,1100.08
+I000590,M00664,2025-02-17,Service Disruption,Medium,Data Issue,Closed,865.84
+I000591,M00626,2025-06-01,Service Disruption,Low,Data Issue,In Progress,622.11
+I000592,M00328,2025-06-27,Transaction Processing Failure,Medium,Human Error,Closed,1244.67
+I000593,M00005,2025-01-10,Compliance Exception,Medium,Data Issue,In Progress,454.17
+I000594,M00199,2025-08-01,Policy Breach,Critical,Control Weakness,Open,2346.83
+I000595,M00080,2025-08-20,Data Quality Issue,High,Human Error,Closed,668.33
+I000596,M00760,2025-11-18,Service Disruption,High,External Threat,Open,244.03
+I000597,M00891,2025-11-06,Service Disruption,Low,Process Gap,Open,5412.61
+I000598,M00459,2025-10-26,Fraud Alert,Medium,External Threat,Closed,1393.54
+I000599,M00850,2025-08-18,Policy Breach,Medium,Control Weakness,In Progress,295.09
+I000600,M00555,2025-11-28,Fraud Alert,Low,Human Error,Closed,507.61
+I000601,M00815,2025-07-18,Policy Breach,Medium,Data Issue,Closed,497.95
+I000602,M00742,2025-08-30,Data Quality Issue,Low,Human Error,Closed,132.84
+I000603,M00310,2025-03-16,Data Quality Issue,Low,System Failure,In Progress,278.53
+I000604,M00826,2025-12-25,Policy Breach,High,Data Issue,Closed,2423.58
+I000605,M00534,2025-10-29,Transaction Processing Failure,Low,System Failure,Closed,1013.73
+I000606,M00272,2025-04-08,Policy Breach,High,System Failure,Closed,81.07
+I000607,M00262,2025-12-21,Service Disruption,High,External Threat,In Progress,110.98
+I000608,M00541,2025-06-16,Service Disruption,High,Control Weakness,Closed,917.17
+I000609,M00849,2025-07-28,Service Disruption,Critical,System Failure,Closed,76.18
+I000610,M00844,2025-11-03,Data Quality Issue,Low,System Failure,In Progress,104.51
+I000611,M00740,2025-07-11,Transaction Processing Failure,Low,External Threat,Closed,1230.84
+I000612,M00627,2025-05-22,Fraud Alert,High,Control Weakness,Closed,592.83
+I000613,M00748,2025-12-31,Policy Breach,Medium,Control Weakness,Closed,451.84
+I000614,M00436,2025-05-16,Data Quality Issue,Medium,Data Issue,Closed,213.87
+I000615,M00034,2025-05-21,Service Disruption,Medium,Data Issue,Closed,1700.52
+I000616,M00271,2025-03-12,Compliance Exception,Low,External Threat,In Progress,1563.87
+I000617,M00823,2025-12-04,Data Quality Issue,Low,Human Error,Closed,2315.33
+I000618,M00774,2025-03-12,Transaction Processing Failure,Medium,External Threat,Open,262.72
+I000619,M00647,2025-07-28,Service Disruption,Low,Process Gap,Closed,243.15
+I000620,M00182,2025-05-21,Compliance Exception,Medium,System Failure,Open,946.04
+I000621,M00206,2025-06-14,Data Quality Issue,Low,External Threat,Closed,671.1
+I000622,M00025,2025-07-06,Fraud Alert,Medium,External Threat,In Progress,165.11
+I000623,M00883,2025-05-31,Transaction Processing Failure,Critical,Process Gap,Closed,252.54
+I000624,M00244,2025-09-11,Policy Breach,High,System Failure,Closed,1036.07
+I000625,M00063,2025-05-04,Service Disruption,High,Data Issue,In Progress,214.06
+I000626,M00654,2025-05-05,Policy Breach,High,System Failure,In Progress,80.61
+I000627,M00559,2025-01-20,Policy Breach,Medium,Data Issue,In Progress,143.49
+I000628,M00382,2025-01-24,Data Quality Issue,Medium,Process Gap,In Progress,82.32
+I000629,M00590,2025-01-09,Fraud Alert,Medium,Process Gap,In Progress,51.47
+I000630,M00351,2025-08-15,Compliance Exception,Medium,Human Error,Closed,5334.89
+I000631,M00981,2025-02-21,Service Disruption,High,External Threat,Closed,312.94
+I000632,M00673,2025-01-20,Policy Breach,Medium,System Failure,Closed,395.31
+I000633,M00493,2025-08-20,Fraud Alert,Low,Human Error,In Progress,196.13
+I000634,M00645,2025-09-24,Compliance Exception,Medium,System Failure,Closed,701.58
+I000635,M00062,2025-10-21,Service Disruption,High,External Threat,Closed,168.29
+I000636,M00489,2025-04-20,Service Disruption,Medium,Control Weakness,In Progress,427.12
+I000637,M00636,2025-04-12,Service Disruption,Medium,Control Weakness,In Progress,1872.83
+I000638,M00496,2025-06-20,Transaction Processing Failure,Low,Process Gap,Closed,1095.75
+I000639,M00312,2025-01-09,Data Quality Issue,High,System Failure,Closed,2684.67
+I000640,M00184,2025-05-04,Fraud Alert,Low,Human Error,Closed,291.22
+I000641,M00272,2025-03-01,Compliance Exception,Critical,System Failure,Closed,250.92
+I000642,M00696,2025-03-05,Service Disruption,Medium,External Threat,Closed,377.43
+I000643,M00282,2025-05-18,Service Disruption,High,Process Gap,In Progress,1106.34
+I000644,M00758,2025-12-17,Compliance Exception,Critical,System Failure,Closed,55.23
+I000645,M00993,2025-02-11,Data Quality Issue,Low,Control Weakness,In Progress,1518.75
+I000646,M00814,2025-11-21,Data Quality Issue,Medium,Control Weakness,In Progress,429.17
+I000647,M00885,2025-10-25,Transaction Processing Failure,High,Data Issue,In Progress,544.66
+I000648,M00704,2025-06-29,Compliance Exception,High,System Failure,In Progress,39.8
+I000649,M00629,2025-10-03,Transaction Processing Failure,Medium,Human Error,Open,19.6
+I000650,M00611,2025-06-26,Policy Breach,Medium,System Failure,Closed,115.23
+I000651,M00614,2025-08-30,Transaction Processing Failure,Critical,Data Issue,Closed,1140.61
+I000652,M00571,2025-06-08,Fraud Alert,High,System Failure,Closed,198.94
+I000653,M00933,2025-06-28,Service Disruption,Medium,System Failure,Closed,212.65
+I000654,M00572,2025-09-10,Policy Breach,Medium,Process Gap,In Progress,4700.36
+I000655,M00846,2025-11-12,Data Quality Issue,High,External Threat,Closed,421.95
+I000656,M00076,2025-07-22,Data Quality Issue,Low,Control Weakness,Open,264.12
+I000657,M00728,2025-11-12,Transaction Processing Failure,Critical,Process Gap,In Progress,303.7
+I000658,M00768,2025-08-14,Transaction Processing Failure,Medium,System Failure,Open,320.41
+I000659,M00784,2025-03-19,Compliance Exception,Critical,Human Error,In Progress,9096.82
+I000660,M00328,2025-08-07,Transaction Processing Failure,Medium,Control Weakness,Open,62.26
+I000661,M00551,2025-05-06,Transaction Processing Failure,Medium,Process Gap,Closed,940.24
+I000662,M00787,2025-09-19,Compliance Exception,High,System Failure,Open,3248.76
+I000663,M00996,2025-01-24,Transaction Processing Failure,Low,Data Issue,Open,514.25
+I000664,M00959,2025-07-22,Policy Breach,High,Control Weakness,Closed,197.65
+I000665,M00889,2025-11-16,Policy Breach,Medium,Process Gap,Open,236.35
+I000666,M00489,2025-07-18,Compliance Exception,Medium,System Failure,Closed,40.76
+I000667,M00213,2025-03-16,Fraud Alert,Medium,Data Issue,Closed,137.95
+I000668,M00253,2025-01-09,Policy Breach,Medium,System Failure,Closed,247.36
+I000669,M00071,2025-06-07,Compliance Exception,High,External Threat,Closed,1017.11
+I000670,M00470,2025-08-10,Transaction Processing Failure,Low,System Failure,Open,483.41
+I000671,M00762,2025-07-07,Policy Breach,Medium,External Threat,Closed,98.67
+I000672,M00725,2025-08-20,Policy Breach,High,Data Issue,Closed,136.28
+I000673,M00056,2025-11-14,Service Disruption,Medium,Control Weakness,Closed,37.52
+I000674,M00571,2025-07-23,Compliance Exception,Critical,Process Gap,In Progress,91.85
+I000675,M00513,2025-12-29,Compliance Exception,High,Process Gap,Open,357.98
+I000676,M00969,2025-05-09,Data Quality Issue,Medium,Data Issue,In Progress,206.18
+I000677,M00234,2025-05-22,Data Quality Issue,Low,Data Issue,Open,84.01
+I000678,M00766,2025-11-09,Data Quality Issue,Medium,Control Weakness,Closed,56.5
+I000679,M00237,2025-06-04,Data Quality Issue,Medium,Process Gap,Closed,94.14
+I000680,M00159,2025-08-02,Fraud Alert,Low,Control Weakness,In Progress,581.58
+I000681,M00708,2025-04-08,Policy Breach,Low,Process Gap,Closed,194.51
+I000682,M00899,2025-09-04,Transaction Processing Failure,Critical,System Failure,Closed,587.58
+I000683,M00889,2025-01-06,Policy Breach,Medium,External Threat,Closed,235.57
+I000684,M00015,2025-08-07,Compliance Exception,Low,External Threat,Closed,410.35
+I000685,M00658,2025-02-02,Compliance Exception,Low,System Failure,Closed,345.18
+I000686,M00672,2025-02-15,Transaction Processing Failure,High,Human Error,In Progress,1410.59
+I000687,M00675,2025-07-30,Compliance Exception,High,Human Error,Closed,600.27
+I000688,M00365,2025-11-23,Service Disruption,Medium,External Threat,In Progress,387.38
+I000689,M00304,2025-08-10,Transaction Processing Failure,Low,Human Error,Closed,1859.85
+I000690,M00462,2025-08-05,Compliance Exception,Medium,Data Issue,Closed,90.09
+I000691,M00585,2025-04-15,Policy Breach,Medium,Data Issue,Closed,2137.75
+I000692,M00816,2025-11-23,Transaction Processing Failure,High,Process Gap,In Progress,672.38
+I000693,M00582,2025-08-23,Transaction Processing Failure,High,External Threat,Closed,844.92
+I000694,M00369,2025-12-10,Service Disruption,Medium,External Threat,Closed,463.42
+I000695,M00243,2025-12-10,Fraud Alert,Medium,External Threat,Open,370.61
+I000696,M00611,2025-05-30,Fraud Alert,Low,System Failure,Closed,431.38
+I000697,M00915,2025-06-26,Compliance Exception,High,Human Error,In Progress,193.68
+I000698,M00747,2025-06-17,Policy Breach,Low,Process Gap,Closed,58.32
+I000699,M00705,2025-10-19,Compliance Exception,Low,External Threat,Open,1064.04
+I000700,M00391,2025-07-21,Transaction Processing Failure,High,Data Issue,Closed,341.17
+I000701,M00157,2025-04-11,Transaction Processing Failure,Medium,External Threat,Closed,156.53
+I000702,M00458,2025-09-09,Data Quality Issue,Medium,Process Gap,Closed,1146.29
+I000703,M00145,2025-03-11,Data Quality Issue,Critical,Control Weakness,Open,229.63
+I000704,M00942,2025-09-11,Service Disruption,Low,External Threat,In Progress,1563.66
+I000705,M00348,2025-01-18,Fraud Alert,Low,System Failure,Closed,1135.02
+I000706,M00272,2025-02-13,Transaction Processing Failure,Critical,External Threat,Closed,799.9
+I000707,M00341,2025-10-11,Compliance Exception,Medium,Human Error,Closed,107.0
+I000708,M00800,2025-01-25,Service Disruption,High,System Failure,In Progress,446.05
+I000709,M00484,2025-11-02,Transaction Processing Failure,Critical,Process Gap,Closed,1454.5
+I000710,M00234,2025-03-16,Transaction Processing Failure,Low,Data Issue,Closed,22.03
+I000711,M00973,2025-03-28,Transaction Processing Failure,Medium,External Threat,Closed,221.86
+I000712,M00475,2025-04-04,Service Disruption,Low,Human Error,In Progress,554.3
+I000713,M00228,2025-09-13,Policy Breach,Low,External Threat,In Progress,280.28
+I000714,M00639,2025-10-16,Data Quality Issue,Medium,Data Issue,Closed,181.56
+I000715,M00904,2025-12-03,Transaction Processing Failure,Medium,Human Error,Open,630.22
+I000716,M00505,2025-06-11,Transaction Processing Failure,Low,External Threat,In Progress,92.2
+I000717,M00272,2025-04-17,Compliance Exception,Critical,External Threat,Closed,251.78
+I000718,M00285,2025-10-30,Service Disruption,Low,External Threat,Open,1175.41
+I000719,M00323,2025-02-12,Compliance Exception,High,System Failure,Open,160.95
+I000720,M00284,2025-06-22,Transaction Processing Failure,Critical,Human Error,Closed,858.78
+I000721,M00107,2025-10-18,Transaction Processing Failure,Low,Human Error,Closed,54.55
+I000722,M00850,2025-12-09,Policy Breach,Medium,Human Error,In Progress,263.86
+I000723,M00910,2025-09-15,Fraud Alert,High,External Threat,Open,73.29
+I000724,M00513,2025-04-14,Fraud Alert,High,Data Issue,Closed,1077.53
+I000725,M00686,2025-06-26,Compliance Exception,Medium,System Failure,Closed,173.52
+I000726,M00202,2025-03-08,Transaction Processing Failure,High,System Failure,Open,902.88
+I000727,M00863,2025-01-07,Compliance Exception,Low,Data Issue,Closed,374.28
+I000728,M00767,2025-04-30,Fraud Alert,High,Human Error,Open,499.02
+I000729,M00092,2025-03-30,Compliance Exception,High,Control Weakness,Closed,63.33
+I000730,M00675,2025-04-27,Policy Breach,High,Control Weakness,In Progress,676.49
+I000731,M00811,2025-04-15,Data Quality Issue,Low,Control Weakness,Closed,329.98
+I000732,M00061,2025-07-03,Service Disruption,High,Data Issue,Closed,258.84
+I000733,M00094,2025-06-15,Data Quality Issue,Low,Control Weakness,In Progress,687.81
+I000734,M00336,2025-12-27,Fraud Alert,High,Data Issue,In Progress,1091.2
+I000735,M00355,2025-02-12,Service Disruption,Medium,System Failure,Open,665.13
+I000736,M00903,2025-10-09,Data Quality Issue,Medium,Process Gap,Closed,1228.53
+I000737,M00276,2025-07-17,Service Disruption,High,Human Error,Closed,369.46
+I000738,M00046,2025-09-04,Transaction Processing Failure,Low,Control Weakness,In Progress,437.28
+I000739,M00279,2025-07-07,Compliance Exception,High,Process Gap,Closed,617.86
+I000740,M00298,2025-03-16,Fraud Alert,Medium,Data Issue,Closed,161.3
+I000741,M00026,2025-11-09,Data Quality Issue,Low,Data Issue,Closed,291.26
+I000742,M00788,2025-11-14,Data Quality Issue,Medium,Process Gap,Closed,365.48
+I000743,M00241,2025-11-15,Policy Breach,Low,Control Weakness,In Progress,237.62
+I000744,M00126,2025-06-23,Service Disruption,Critical,Process Gap,Closed,460.83
+I000745,M00315,2025-11-14,Data Quality Issue,Low,External Threat,Closed,422.17
+I000746,M00922,2025-07-09,Service Disruption,Medium,Process Gap,Closed,3140.08
+I000747,M00001,2025-08-17,Data Quality Issue,Low,System Failure,In Progress,894.15
+I000748,M00625,2025-04-17,Policy Breach,High,System Failure,In Progress,438.87
+I000749,M00852,2025-05-17,Fraud Alert,Low,Process Gap,Open,145.57
+I000750,M00403,2025-04-18,Policy Breach,High,Control Weakness,Closed,50.5
+I000751,M00814,2025-02-21,Compliance Exception,High,Control Weakness,In Progress,272.46
+I000752,M00162,2025-09-29,Service Disruption,High,External Threat,Closed,367.26
+I000753,M00795,2025-12-12,Compliance Exception,High,External Threat,Closed,248.2
+I000754,M00749,2025-11-24,Policy Breach,Medium,Human Error,Closed,317.78
+I000755,M00934,2025-07-12,Service Disruption,High,Human Error,Closed,3524.05
+I000756,M00930,2025-04-08,Policy Breach,Medium,Human Error,Closed,176.62
+I000757,M00270,2025-01-10,Compliance Exception,Medium,External Threat,Open,425.16
+I000758,M00534,2025-11-12,Fraud Alert,High,External Threat,Closed,266.22
+I000759,M00717,2025-06-26,Service Disruption,Low,Data Issue,In Progress,1548.66
+I000760,M00728,2025-11-27,Policy Breach,High,Control Weakness,Open,320.51
+I000761,M00158,2025-06-14,Fraud Alert,High,Process Gap,In Progress,152.11
+I000762,M00460,2025-11-27,Policy Breach,Medium,External Threat,Open,60.4
+I000763,M00785,2025-10-07,Service Disruption,Medium,Human Error,Closed,349.19
+I000764,M00505,2025-08-08,Policy Breach,Low,Process Gap,Open,1758.05
+I000765,M00836,2025-12-19,Service Disruption,High,Data Issue,Closed,2408.59
+I000766,M00429,2025-09-13,Transaction Processing Failure,Medium,Process Gap,Closed,274.31
+I000767,M00392,2025-06-24,Fraud Alert,Low,Process Gap,Closed,272.56
+I000768,M00193,2025-05-18,Transaction Processing Failure,Low,System Failure,Closed,232.32
+I000769,M00522,2025-09-03,Policy Breach,Low,Data Issue,Closed,595.51
+I000770,M00494,2025-09-10,Transaction Processing Failure,Medium,External Threat,Closed,1207.91
+I000771,M00513,2025-12-18,Policy Breach,Medium,Process Gap,Closed,1345.35
+I000772,M00785,2025-06-21,Data Quality Issue,Low,Human Error,Closed,195.37
+I000773,M00613,2025-10-28,Data Quality Issue,Critical,Human Error,Closed,111.65
+I000774,M00066,2025-11-15,Compliance Exception,High,Data Issue,Open,392.41
+I000775,M00673,2025-07-11,Policy Breach,Medium,Human Error,Closed,204.63
+I000776,M00762,2025-08-19,Service Disruption,Medium,Process Gap,Closed,124.16
+I000777,M00912,2025-12-22,Data Quality Issue,Medium,System Failure,Closed,1277.38
+I000778,M00243,2025-08-14,Service Disruption,Low,Data Issue,Closed,253.77
+I000779,M00896,2025-05-20,Policy Breach,High,Control Weakness,Closed,1160.67
+I000780,M00286,2025-01-27,Transaction Processing Failure,Medium,Process Gap,Closed,413.32
+I000781,M00690,2025-04-04,Data Quality Issue,Medium,System Failure,In Progress,457.2
+I000782,M00095,2025-01-27,Transaction Processing Failure,Medium,Human Error,Closed,141.28
+I000783,M00499,2025-10-11,Transaction Processing Failure,Critical,Process Gap,Open,371.82
+I000784,M00729,2025-10-04,Transaction Processing Failure,Medium,Process Gap,Closed,228.91
+I000785,M00579,2025-10-29,Policy Breach,High,Control Weakness,Open,946.64
+I000786,M00102,2025-12-13,Data Quality Issue,High,Human Error,Closed,185.88
+I000787,M00223,2025-08-21,Policy Breach,Medium,Process Gap,Closed,516.32
+I000788,M00715,2025-12-29,Policy Breach,Medium,Data Issue,Closed,661.52
+I000789,M00818,2025-12-22,Fraud Alert,High,Control Weakness,Closed,352.91
+I000790,M00362,2025-12-24,Data Quality Issue,Medium,Control Weakness,In Progress,154.91
+I000791,M00729,2025-08-25,Service Disruption,Low,Control Weakness,In Progress,206.71
+I000792,M00765,2025-04-17,Data Quality Issue,Low,Human Error,Closed,201.61
+I000793,M00629,2025-09-07,Transaction Processing Failure,Medium,Control Weakness,In Progress,334.22
+I000794,M00467,2025-01-23,Fraud Alert,Medium,Control Weakness,Closed,77.41
+I000795,M00646,2025-01-08,Data Quality Issue,Medium,Human Error,Closed,309.36
+I000796,M00640,2025-02-18,Transaction Processing Failure,Medium,Data Issue,Closed,191.2
+I000797,M00043,2025-03-20,Data Quality Issue,Critical,Data Issue,Open,253.04
+I000798,M00478,2025-11-10,Data Quality Issue,Low,Data Issue,Closed,105.32
+I000799,M00203,2025-03-02,Compliance Exception,High,Data Issue,In Progress,148.34
+I000800,M00506,2025-10-21,Compliance Exception,Medium,Control Weakness,Closed,4376.34
+I000801,M00738,2025-06-22,Fraud Alert,Medium,External Threat,Closed,742.24
+I000802,M00914,2025-09-30,Data Quality Issue,High,Control Weakness,Open,1402.97
+I000803,M00314,2025-01-19,Data Quality Issue,Critical,System Failure,Open,217.16
+I000804,M00886,2025-01-27,Policy Breach,Medium,External Threat,In Progress,988.36
+I000805,M00916,2025-06-19,Compliance Exception,High,Human Error,Closed,554.92
+I000806,M00416,2025-09-29,Fraud Alert,High,Control Weakness,Closed,774.97
+I000807,M00229,2025-08-25,Fraud Alert,Medium,Data Issue,Closed,390.16
+I000808,M00810,2025-11-04,Fraud Alert,Critical,Process Gap,Closed,825.84
+I000809,M00948,2025-04-26,Fraud Alert,Low,External Threat,Closed,789.73
+I000810,M00979,2025-08-18,Compliance Exception,High,Process Gap,Closed,286.04
+I000811,M00129,2025-07-09,Compliance Exception,Critical,Process Gap,Closed,118.07
+I000812,M00607,2025-03-07,Service Disruption,Low,Human Error,Closed,278.67
+I000813,M00453,2025-06-04,Policy Breach,Low,Control Weakness,Closed,573.12
+I000814,M00870,2025-01-12,Compliance Exception,Medium,Human Error,In Progress,297.04
+I000815,M00018,2025-07-26,Transaction Processing Failure,High,Control Weakness,Closed,263.34
+I000816,M00520,2025-01-24,Compliance Exception,High,Process Gap,In Progress,144.86
+I000817,M00965,2025-12-11,Fraud Alert,Medium,Data Issue,Closed,248.93
+I000818,M00045,2025-07-08,Data Quality Issue,Medium,System Failure,In Progress,274.95
+I000819,M00783,2025-01-28,Policy Breach,Medium,System Failure,Closed,213.97
+I000820,M00048,2025-03-17,Service Disruption,High,System Failure,Closed,469.02
+I000821,M00601,2025-06-20,Transaction Processing Failure,Low,Human Error,Closed,2223.93
+I000822,M00379,2025-07-13,Transaction Processing Failure,Medium,Control Weakness,Closed,206.99
+I000823,M00927,2025-03-28,Transaction Processing Failure,Medium,Data Issue,In Progress,160.34
+I000824,M00763,2025-04-25,Transaction Processing Failure,High,Data Issue,Closed,192.15
+I000825,M00583,2025-04-22,Data Quality Issue,Critical,Control Weakness,In Progress,663.52
+I000826,M00669,2025-08-30,Service Disruption,Medium,System Failure,Closed,147.67
+I000827,M00517,2025-11-16,Policy Breach,High,Process Gap,Closed,848.15
+I000828,M00775,2025-02-03,Data Quality Issue,Medium,System Failure,Closed,1193.49
+I000829,M00245,2025-05-25,Fraud Alert,Critical,Process Gap,Closed,179.79
+I000830,M00266,2025-05-02,Compliance Exception,High,External Threat,Closed,464.28
+I000831,M00809,2025-04-24,Compliance Exception,Low,Process Gap,Closed,740.71
+I000832,M00863,2025-01-01,Service Disruption,Low,System Failure,Open,345.03
+I000833,M00256,2025-05-10,Compliance Exception,Medium,Human Error,Open,405.01
+I000834,M00772,2025-08-31,Policy Breach,Medium,Process Gap,Closed,692.54
+I000835,M00068,2025-05-18,Compliance Exception,Medium,Control Weakness,Closed,202.45
+I000836,M00061,2025-06-22,Data Quality Issue,High,System Failure,Closed,23.0
+I000837,M00248,2025-03-28,Fraud Alert,Medium,System Failure,Closed,3352.26
+I000838,M00041,2025-03-16,Fraud Alert,Medium,Control Weakness,Closed,560.55
+I000839,M00798,2025-09-25,Transaction Processing Failure,Medium,Process Gap,Open,405.76
+I000840,M00621,2025-10-13,Policy Breach,Medium,External Threat,Closed,50.85
+I000841,M00821,2025-08-19,Fraud Alert,Medium,External Threat,Closed,78.87
+I000842,M00672,2025-05-12,Fraud Alert,High,External Threat,In Progress,675.62
+I000843,M00156,2025-04-07,Fraud Alert,Low,System Failure,In Progress,988.88
+I000844,M00276,2025-02-12,Policy Breach,Medium,Human Error,Closed,532.68
+I000845,M00154,2025-01-30,Data Quality Issue,Critical,Human Error,In Progress,148.39
+I000846,M00926,2025-02-23,Policy Breach,Critical,Control Weakness,In Progress,1621.06
+I000847,M00565,2025-09-07,Fraud Alert,Low,System Failure,Closed,153.79
+I000848,M00191,2025-10-08,Compliance Exception,Critical,Human Error,Open,989.95
+I000849,M00555,2025-09-19,Data Quality Issue,High,Process Gap,Closed,285.57
+I000850,M00090,2025-02-01,Data Quality Issue,Critical,Control Weakness,Closed,314.92
+I000851,M00120,2025-11-09,Fraud Alert,Medium,System Failure,In Progress,429.17
+I000852,M00716,2025-09-01,Fraud Alert,Medium,Data Issue,Closed,1482.12
+I000853,M00506,2025-04-22,Fraud Alert,High,External Threat,Closed,834.62
+I000854,M00746,2025-05-16,Compliance Exception,Medium,Human Error,In Progress,240.97
+I000855,M00529,2025-09-02,Policy Breach,Low,Human Error,Closed,236.49
+I000856,M00108,2025-04-24,Data Quality Issue,Low,Control Weakness,Closed,140.01
+I000857,M00366,2025-08-09,Policy Breach,Low,System Failure,Closed,2574.33
+I000858,M00976,2025-12-14,Transaction Processing Failure,Medium,System Failure,Closed,2999.84
+I000859,M00974,2025-04-15,Compliance Exception,Medium,Control Weakness,Closed,431.63
+I000860,M00707,2025-11-14,Policy Breach,Low,Data Issue,Open,129.64
+I000861,M00247,2025-12-04,Transaction Processing Failure,High,External Threat,In Progress,635.08
+I000862,M00750,2025-08-31,Fraud Alert,Critical,Process Gap,Open,158.29
+I000863,M00179,2025-03-17,Fraud Alert,Low,System Failure,Closed,258.07
+I000864,M00812,2025-11-30,Policy Breach,Low,Human Error,Open,179.24
+I000865,M00380,2025-10-30,Data Quality Issue,Low,Data Issue,Closed,968.1
+I000866,M00764,2025-07-31,Fraud Alert,High,Data Issue,In Progress,437.54
+I000867,M00858,2025-07-02,Fraud Alert,Low,Process Gap,In Progress,338.23
+I000868,M00563,2025-06-29,Fraud Alert,Critical,Data Issue,In Progress,121.75
+I000869,M00022,2025-03-18,Fraud Alert,Critical,External Threat,Closed,89.48
+I000870,M00786,2025-12-08,Transaction Processing Failure,Medium,Process Gap,Closed,207.39
+I000871,M00199,2025-12-28,Transaction Processing Failure,Critical,Data Issue,Open,352.04
+I000872,M00635,2025-03-26,Data Quality Issue,Medium,Process Gap,Closed,4311.45
+I000873,M00098,2025-04-30,Service Disruption,High,External Threat,Closed,173.26
+I000874,M00545,2025-01-17,Policy Breach,Medium,Human Error,Closed,167.14
+I000875,M00388,2025-01-18,Policy Breach,High,Data Issue,Closed,171.55
+I000876,M00071,2025-10-28,Compliance Exception,Low,Process Gap,Closed,3721.74
+I000877,M00592,2025-10-22,Transaction Processing Failure,Low,Process Gap,In Progress,1918.83
+I000878,M00057,2025-11-01,Data Quality Issue,Low,Control Weakness,Closed,911.9
+I000879,M00400,2025-07-05,Fraud Alert,High,External Threat,Open,1237.48
+I000880,M00459,2025-01-25,Service Disruption,Low,Process Gap,Closed,245.59
+I000881,M00416,2025-04-14,Policy Breach,Medium,Process Gap,In Progress,381.58
+I000882,M00952,2025-07-25,Compliance Exception,Medium,Control Weakness,Closed,2781.42
+I000883,M00486,2025-06-16,Transaction Processing Failure,Critical,System Failure,Closed,268.08
+I000884,M00962,2025-01-02,Service Disruption,Low,Data Issue,Open,975.0
+I000885,M00321,2025-11-04,Fraud Alert,Low,System Failure,In Progress,1109.67
+I000886,M00317,2025-06-19,Policy Breach,High,Data Issue,In Progress,381.22
+I000887,M00494,2025-10-18,Fraud Alert,Low,External Threat,Closed,3128.53
+I000888,M00143,2025-01-24,Compliance Exception,Low,External Threat,In Progress,242.25
+I000889,M00088,2025-05-10,Data Quality Issue,Medium,External Threat,Closed,316.57
+I000890,M00082,2025-04-26,Policy Breach,High,External Threat,In Progress,4200.75
+I000891,M00804,2025-01-30,Compliance Exception,High,Process Gap,Closed,485.79
+I000892,M00756,2025-07-10,Transaction Processing Failure,Medium,Control Weakness,In Progress,211.75
+I000893,M00077,2025-06-07,Policy Breach,High,External Threat,Open,363.3
+I000894,M00219,2025-01-28,Data Quality Issue,Critical,Human Error,Open,1523.48
+I000895,M00600,2025-12-01,Fraud Alert,Critical,Data Issue,Closed,2047.81
+I000896,M00022,2025-05-22,Data Quality Issue,Medium,Human Error,Closed,181.06
+I000897,M00527,2025-04-29,Service Disruption,High,Data Issue,Open,400.57
+I000898,M00267,2025-01-11,Transaction Processing Failure,Low,Human Error,Closed,597.99
+I000899,M00756,2025-09-21,Service Disruption,Medium,Data Issue,Closed,2220.47
+I000900,M00381,2025-08-13,Fraud Alert,High,Data Issue,In Progress,1102.13
+I000901,M00939,2025-07-19,Policy Breach,High,System Failure,Closed,84.81
+I000902,M00059,2025-03-01,Service Disruption,Critical,External Threat,In Progress,215.91
+I000903,M00504,2025-12-15,Transaction Processing Failure,Medium,External Threat,Closed,197.26
+I000904,M00564,2025-05-30,Data Quality Issue,Medium,Process Gap,In Progress,1201.87
+I000905,M00305,2025-04-15,Fraud Alert,High,Control Weakness,Closed,614.02
+I000906,M00254,2025-12-29,Policy Breach,High,Control Weakness,Closed,87.96
+I000907,M00080,2025-03-15,Policy Breach,Medium,Process Gap,Closed,292.62
+I000908,M00382,2025-01-21,Transaction Processing Failure,Medium,Process Gap,Closed,137.39
+I000909,M00613,2025-09-11,Policy Breach,High,Control Weakness,Closed,1122.47
+I000910,M00180,2025-12-25,Transaction Processing Failure,Low,Process Gap,Open,725.95
+I000911,M00611,2025-03-07,Service Disruption,Medium,Process Gap,Closed,971.46
+I000912,M00652,2025-07-12,Policy Breach,Low,Human Error,Closed,514.83
+I000913,M00277,2025-02-26,Service Disruption,Medium,Human Error,Closed,90.1
+I000914,M00665,2025-09-18,Data Quality Issue,Medium,Control Weakness,Closed,494.74
+I000915,M00158,2025-05-21,Data Quality Issue,Medium,Data Issue,In Progress,261.74
+I000916,M00032,2025-09-09,Compliance Exception,High,Data Issue,Closed,57.49
+I000917,M00044,2025-01-27,Policy Breach,Medium,System Failure,Closed,127.38
+I000918,M00213,2025-02-02,Data Quality Issue,Low,External Threat,Closed,103.31
+I000919,M00039,2025-01-11,Compliance Exception,Medium,Human Error,Closed,488.3
+I000920,M00376,2025-03-04,Policy Breach,Low,External Threat,Closed,2748.76
+I000921,M00029,2025-07-01,Policy Breach,Low,System Failure,In Progress,641.49
+I000922,M00815,2025-10-06,Service Disruption,Low,Human Error,In Progress,275.58
+I000923,M00085,2025-11-28,Fraud Alert,Critical,Control Weakness,In Progress,4973.94
+I000924,M00501,2025-03-04,Policy Breach,Medium,Control Weakness,Closed,1079.54
+I000925,M00862,2025-06-07,Fraud Alert,Critical,External Threat,Closed,1052.9
+I000926,M00035,2025-08-28,Data Quality Issue,Low,Process Gap,Open,2800.46
+I000927,M00758,2025-11-23,Policy Breach,Low,Human Error,Closed,103.44
+I000928,M00808,2025-08-06,Fraud Alert,High,Control Weakness,Closed,2157.58
+I000929,M00336,2025-08-14,Transaction Processing Failure,High,System Failure,In Progress,649.3
+I000930,M00964,2025-05-31,Compliance Exception,Low,External Threat,Closed,190.75
+I000931,M00196,2025-12-26,Data Quality Issue,High,External Threat,In Progress,1532.33
+I000932,M00892,2025-11-05,Transaction Processing Failure,High,Process Gap,Closed,1259.75
+I000933,M00843,2025-03-29,Fraud Alert,High,External Threat,In Progress,862.01
+I000934,M00990,2025-04-06,Service Disruption,Medium,Human Error,Closed,195.03
+I000935,M00270,2025-08-11,Compliance Exception,Low,External Threat,Closed,474.8
+I000936,M00500,2025-12-23,Transaction Processing Failure,Low,Process Gap,Closed,98.98
+I000937,M00073,2025-12-02,Fraud Alert,High,Process Gap,In Progress,370.21
+I000938,M00382,2025-09-27,Transaction Processing Failure,Medium,Process Gap,Closed,1822.06
+I000939,M00123,2025-05-02,Service Disruption,Low,Data Issue,Closed,91.14
+I000940,M00478,2025-02-23,Fraud Alert,Low,System Failure,Closed,738.22
+I000941,M00757,2025-05-26,Transaction Processing Failure,Low,External Threat,Closed,261.87
+I000942,M00443,2025-02-19,Service Disruption,High,Data Issue,Closed,141.62
+I000943,M00746,2025-06-25,Service Disruption,Low,System Failure,Closed,2520.74
+I000944,M00802,2025-06-05,Compliance Exception,Low,Control Weakness,Open,470.54
+I000945,M00441,2025-04-07,Compliance Exception,Medium,Data Issue,In Progress,1893.31
+I000946,M00221,2025-08-20,Service Disruption,High,Data Issue,Closed,1316.21
+I000947,M00717,2025-11-05,Fraud Alert,Medium,Human Error,Closed,782.14
+I000948,M00739,2025-09-13,Transaction Processing Failure,High,Control Weakness,Closed,687.3
+I000949,M00448,2025-12-24,Compliance Exception,Medium,External Threat,In Progress,821.63
+I000950,M00521,2025-04-20,Fraud Alert,High,Human Error,Open,790.07
+I000951,M00691,2025-04-13,Fraud Alert,High,External Threat,Closed,38.73
+I000952,M00960,2025-10-07,Data Quality Issue,Critical,Control Weakness,Closed,457.99
+I000953,M00363,2025-12-23,Fraud Alert,Medium,Data Issue,Closed,74.31
+I000954,M00708,2025-04-02,Fraud Alert,Medium,System Failure,Closed,81.33
+I000955,M00081,2025-07-06,Compliance Exception,High,Human Error,In Progress,343.19
+I000956,M00349,2025-01-04,Fraud Alert,High,Data Issue,In Progress,401.77
+I000957,M00644,2025-12-09,Transaction Processing Failure,High,Process Gap,Closed,786.18
+I000958,M00658,2025-10-05,Transaction Processing Failure,Medium,Control Weakness,Open,563.28
+I000959,M00962,2025-12-31,Transaction Processing Failure,Medium,System Failure,Open,377.09
+I000960,M00637,2025-02-18,Policy Breach,High,Human Error,Closed,873.3
+I000961,M00689,2025-07-04,Service Disruption,Low,External Threat,Closed,3371.65
+I000962,M00607,2025-03-21,Service Disruption,Medium,Data Issue,In Progress,771.19
+I000963,M00371,2025-06-02,Service Disruption,Medium,Process Gap,Closed,718.81
+I000964,M00185,2025-12-25,Transaction Processing Failure,Medium,Control Weakness,Closed,493.34
+I000965,M00570,2025-06-26,Compliance Exception,Medium,Data Issue,In Progress,817.33
+I000966,M00730,2025-04-19,Transaction Processing Failure,Medium,System Failure,In Progress,2709.07
+I000967,M00217,2025-10-20,Compliance Exception,Medium,Data Issue,Open,90.98
+I000968,M00942,2025-02-16,Fraud Alert,Medium,Data Issue,In Progress,773.13
+I000969,M00270,2025-10-21,Service Disruption,Critical,Control Weakness,Closed,872.33
+I000970,M00254,2025-11-21,Transaction Processing Failure,Medium,Human Error,Closed,629.25
+I000971,M00828,2025-01-11,Policy Breach,Medium,Data Issue,Open,274.08
+I000972,M00720,2025-03-20,Fraud Alert,Low,Data Issue,Open,105.98
+I000973,M00389,2025-09-16,Compliance Exception,Critical,External Threat,In Progress,29.16
+I000974,M00597,2025-12-10,Policy Breach,High,System Failure,Open,399.21
+I000975,M00116,2025-07-26,Policy Breach,Low,Process Gap,In Progress,997.99
+I000976,M00575,2025-09-02,Transaction Processing Failure,Critical,Data Issue,Closed,198.7
+I000977,M00487,2025-12-08,Transaction Processing Failure,Low,System Failure,Closed,160.19
+I000978,M00260,2025-04-28,Compliance Exception,Low,Control Weakness,Closed,20.81
+I000979,M00129,2025-10-04,Service Disruption,High,Human Error,In Progress,68.29
+I000980,M00894,2025-10-06,Data Quality Issue,High,Human Error,Closed,366.18
+I000981,M00505,2025-03-11,Fraud Alert,Critical,External Threat,In Progress,490.46
+I000982,M00114,2025-07-09,Fraud Alert,Low,System Failure,In Progress,2591.63
+I000983,M00123,2025-10-18,Policy Breach,Medium,Human Error,Closed,621.32
+I000984,M00808,2025-08-27,Policy Breach,High,External Threat,Closed,804.35
+I000985,M00465,2025-02-11,Compliance Exception,Medium,External Threat,Closed,425.66
+I000986,M00963,2025-11-11,Fraud Alert,Medium,Control Weakness,In Progress,284.34
+I000987,M00243,2025-02-11,Service Disruption,Critical,Control Weakness,In Progress,2999.21
+I000988,M00678,2025-07-03,Fraud Alert,Medium,Data Issue,Open,56.73
+I000989,M00822,2025-02-09,Policy Breach,Low,External Threat,Closed,95.92
+I000990,M00556,2025-10-10,Service Disruption,Medium,Data Issue,In Progress,220.02
+I000991,M00741,2025-11-19,Compliance Exception,High,Control Weakness,Closed,111.02
+I000992,M00854,2025-05-03,Data Quality Issue,Medium,External Threat,Closed,35.53
+I000993,M00678,2025-08-16,Policy Breach,Medium,External Threat,In Progress,41.63
+I000994,M00507,2025-10-19,Data Quality Issue,Medium,External Threat,Closed,363.11
+I000995,M00513,2025-10-19,Compliance Exception,High,Human Error,Closed,329.03
+I000996,M00033,2025-11-08,Data Quality Issue,Medium,System Failure,In Progress,404.45
+I000997,M00404,2025-11-03,Compliance Exception,Low,Data Issue,In Progress,171.26
+I000998,M00320,2025-05-06,Service Disruption,Medium,Process Gap,Closed,228.86
+I000999,M00318,2025-06-15,Data Quality Issue,Medium,Human Error,Open,3373.91
+I001000,M00221,2025-08-16,Data Quality Issue,Critical,Process Gap,In Progress,122.81
+I001001,M00824,2025-01-26,Compliance Exception,Critical,Data Issue,In Progress,165.21
+I001002,M00572,2025-04-13,Compliance Exception,Medium,System Failure,Open,204.96
+I001003,M00102,2025-05-28,Data Quality Issue,Medium,Control Weakness,Closed,85.55
+I001004,M00780,2025-01-14,Service Disruption,Low,Data Issue,Closed,1314.43
+I001005,M00519,2025-02-02,Policy Breach,High,System Failure,Closed,2867.14
+I001006,M00800,2025-10-26,Fraud Alert,High,System Failure,Open,27.32
+I001007,M00113,2025-10-11,Service Disruption,Medium,Control Weakness,Closed,242.65
+I001008,M00287,2025-07-31,Policy Breach,High,External Threat,Closed,698.69
+I001009,M00271,2025-05-25,Fraud Alert,Medium,System Failure,Closed,396.57
+I001010,M00114,2025-06-12,Policy Breach,Low,Process Gap,Closed,109.09
+I001011,M00156,2025-12-05,Policy Breach,High,External Threat,In Progress,133.33
+I001012,M00855,2025-07-29,Transaction Processing Failure,High,Control Weakness,In Progress,230.33
+I001013,M00188,2025-01-29,Service Disruption,Medium,System Failure,Closed,883.81
+I001014,M00815,2025-03-26,Compliance Exception,Low,Human Error,Closed,239.11
+I001015,M00655,2025-02-05,Policy Breach,High,External Threat,Closed,1475.21
+I001016,M00166,2025-03-13,Policy Breach,High,System Failure,Closed,94.15
+I001017,M00750,2025-11-15,Transaction Processing Failure,Medium,Data Issue,Closed,51.29
+I001018,M00166,2025-07-18,Transaction Processing Failure,Medium,Human Error,In Progress,329.33
+I001019,M00432,2025-08-31,Fraud Alert,Medium,System Failure,In Progress,1217.2
+I001020,M00877,2025-10-10,Transaction Processing Failure,Medium,Control Weakness,In Progress,822.86
+I001021,M00158,2025-04-26,Data Quality Issue,Critical,External Threat,Closed,1177.36
+I001022,M00168,2025-10-14,Fraud Alert,High,Process Gap,Closed,117.2
+I001023,M00898,2025-12-22,Fraud Alert,High,System Failure,In Progress,3660.65
+I001024,M00273,2025-07-01,Compliance Exception,Critical,System Failure,Closed,314.83
+I001025,M00093,2025-10-10,Service Disruption,High,System Failure,Closed,1015.86
+I001026,M00811,2025-09-30,Fraud Alert,Medium,Control Weakness,Closed,1601.44
+I001027,M00939,2025-12-21,Policy Breach,Medium,Control Weakness,Closed,559.64
+I001028,M00010,2025-07-13,Policy Breach,Low,System Failure,In Progress,334.2
+I001029,M00956,2025-06-29,Fraud Alert,High,System Failure,Closed,988.9
+I001030,M00071,2025-03-30,Service Disruption,High,External Threat,Closed,235.18
+I001031,M00600,2025-09-20,Compliance Exception,High,External Threat,In Progress,97.01
+I001032,M00937,2025-03-28,Fraud Alert,Low,Control Weakness,Closed,806.31
+I001033,M00412,2025-10-13,Transaction Processing Failure,Low,Human Error,Open,570.39
+I001034,M00770,2025-10-05,Data Quality Issue,Medium,System Failure,In Progress,211.91
+I001035,M00482,2025-01-17,Transaction Processing Failure,Low,Control Weakness,In Progress,900.73
+I001036,M00964,2025-11-23,Data Quality Issue,High,Process Gap,In Progress,45.77
+I001037,M00545,2025-10-03,Service Disruption,Low,Process Gap,In Progress,12.68
+I001038,M00365,2025-11-09,Policy Breach,Low,Data Issue,Open,178.09
+I001039,M00610,2025-02-26,Service Disruption,High,Process Gap,In Progress,83.44
+I001040,M00257,2025-11-12,Compliance Exception,Medium,Process Gap,Open,3183.0
+I001041,M00981,2025-02-06,Policy Breach,Medium,Control Weakness,Closed,156.0
+I001042,M00838,2025-08-18,Service Disruption,High,Process Gap,Closed,478.31
+I001043,M00940,2025-04-05,Fraud Alert,Medium,Process Gap,Closed,820.86
+I001044,M00257,2025-09-20,Transaction Processing Failure,Critical,System Failure,Closed,1434.52
+I001045,M00784,2025-07-10,Data Quality Issue,High,Human Error,Closed,92.51
+I001046,M00295,2025-05-26,Transaction Processing Failure,Low,External Threat,Closed,1019.94
+I001047,M00802,2025-12-23,Fraud Alert,High,Data Issue,In Progress,994.81
+I001048,M00270,2025-11-10,Service Disruption,Medium,System Failure,Open,136.47
+I001049,M00474,2025-05-14,Transaction Processing Failure,High,Human Error,Open,130.04
+I001050,M00650,2025-02-01,Transaction Processing Failure,Medium,System Failure,Closed,1170.98
+I001051,M00593,2025-05-22,Fraud Alert,Critical,Data Issue,Closed,215.99
+I001052,M00269,2025-08-28,Transaction Processing Failure,Low,Process Gap,Closed,144.77
+I001053,M00069,2025-07-04,Fraud Alert,Low,External Threat,Closed,6617.19
+I001054,M00048,2025-09-15,Transaction Processing Failure,High,Control Weakness,In Progress,758.79
+I001055,M00769,2025-01-20,Transaction Processing Failure,Critical,Control Weakness,Closed,1005.19
+I001056,M00583,2025-05-14,Service Disruption,High,External Threat,Closed,166.97
+I001057,M00284,2025-04-22,Service Disruption,Low,Human Error,Open,980.94
+I001058,M00320,2025-11-20,Service Disruption,Medium,External Threat,Closed,143.62
+I001059,M00430,2025-05-30,Policy Breach,Medium,Data Issue,Open,726.31
+I001060,M00395,2025-03-08,Fraud Alert,Low,External Threat,In Progress,189.29
+I001061,M00006,2025-10-30,Service Disruption,High,External Threat,In Progress,2254.19
+I001062,M00522,2025-06-09,Compliance Exception,Critical,System Failure,Closed,651.36
+I001063,M00165,2025-12-16,Transaction Processing Failure,Low,System Failure,Closed,1227.05
+I001064,M00622,2025-01-30,Compliance Exception,Medium,Human Error,Open,903.39
+I001065,M00974,2025-09-17,Data Quality Issue,Medium,Human Error,In Progress,1158.07
+I001066,M00151,2025-06-16,Data Quality Issue,Medium,Human Error,Open,221.24
+I001067,M00476,2025-06-18,Policy Breach,Medium,Human Error,Closed,408.33
+I001068,M00047,2025-03-01,Data Quality Issue,Medium,Control Weakness,Closed,6474.04
+I001069,M00468,2025-04-25,Service Disruption,Medium,Process Gap,In Progress,226.81
+I001070,M00625,2025-03-15,Service Disruption,Critical,Data Issue,In Progress,2055.26
+I001071,M00802,2025-11-08,Fraud Alert,Medium,System Failure,Closed,923.6
+I001072,M00920,2025-10-20,Policy Breach,Medium,Process Gap,Closed,302.39
+I001073,M00962,2025-01-03,Compliance Exception,Medium,System Failure,Open,755.91
+I001074,M00720,2025-10-05,Fraud Alert,Low,Process Gap,Closed,181.45
+I001075,M00148,2025-03-12,Compliance Exception,High,Process Gap,Open,108.81
+I001076,M00602,2025-06-23,Fraud Alert,Medium,Data Issue,Closed,128.72
+I001077,M00976,2025-11-17,Data Quality Issue,Low,System Failure,In Progress,333.95
+I001078,M00065,2025-03-07,Data Quality Issue,Medium,System Failure,Closed,722.27
+I001079,M00703,2025-02-22,Service Disruption,Low,Human Error,In Progress,793.6
+I001080,M00393,2025-08-01,Data Quality Issue,Medium,Human Error,Closed,1072.76
+I001081,M00412,2025-11-12,Data Quality Issue,High,External Threat,Closed,159.41
+I001082,M00410,2025-07-19,Service Disruption,High,External Threat,Closed,301.14
+I001083,M00272,2025-10-08,Compliance Exception,Low,Data Issue,Open,215.66
+I001084,M00793,2025-03-23,Transaction Processing Failure,High,System Failure,Closed,365.01
+I001085,M00396,2025-02-18,Fraud Alert,High,System Failure,Open,706.48
+I001086,M00298,2025-04-24,Transaction Processing Failure,High,Process Gap,Closed,337.7
+I001087,M00792,2025-04-21,Transaction Processing Failure,High,Data Issue,Closed,352.6
+I001088,M00043,2025-12-08,Compliance Exception,High,Process Gap,Open,478.3
+I001089,M00340,2025-06-24,Policy Breach,Medium,External Threat,In Progress,196.43
+I001090,M00077,2025-05-03,Transaction Processing Failure,Medium,External Threat,Open,201.66
+I001091,M00249,2025-05-11,Compliance Exception,Low,Human Error,Open,240.04
+I001092,M00751,2025-08-11,Fraud Alert,High,Human Error,In Progress,118.41
+I001093,M00956,2025-04-15,Policy Breach,Low,Data Issue,Open,174.18
+I001094,M00444,2025-02-04,Service Disruption,Low,External Threat,In Progress,2452.96
+I001095,M00558,2025-03-23,Service Disruption,Critical,Data Issue,Open,239.26
+I001096,M00425,2025-09-29,Data Quality Issue,Medium,Human Error,Closed,941.09
+I001097,M00757,2025-03-26,Service Disruption,High,External Threat,Open,655.3
+I001098,M00426,2025-02-05,Fraud Alert,Medium,Data Issue,Closed,295.23
+I001099,M00492,2025-11-05,Service Disruption,Low,Process Gap,Closed,1387.59
+I001100,M00665,2025-09-07,Data Quality Issue,Medium,Data Issue,In Progress,492.59
+I001101,M00061,2025-12-08,Service Disruption,Low,Control Weakness,Open,120.12
+I001102,M00710,2025-11-25,Transaction Processing Failure,High,Data Issue,In Progress,360.31
+I001103,M00981,2025-03-05,Service Disruption,Critical,Process Gap,Closed,5582.05
+I001104,M00758,2025-07-29,Service Disruption,High,Process Gap,Closed,2503.92
+I001105,M00637,2025-04-23,Service Disruption,Low,External Threat,Closed,328.38
+I001106,M00181,2025-07-08,Data Quality Issue,Low,Process Gap,Closed,15.04
+I001107,M00556,2025-11-08,Transaction Processing Failure,Low,System Failure,In Progress,168.74
+I001108,M00250,2025-09-18,Data Quality Issue,High,System Failure,In Progress,165.14
+I001109,M00628,2025-01-31,Policy Breach,Medium,External Threat,Closed,1000.35
+I001110,M00828,2025-05-28,Data Quality Issue,High,Human Error,In Progress,795.97
+I001111,M00542,2025-02-01,Data Quality Issue,Low,External Threat,In Progress,356.63
+I001112,M00530,2025-02-03,Policy Breach,Medium,External Threat,Closed,2342.42
+I001113,M00395,2025-12-16,Policy Breach,High,Data Issue,Closed,3559.27
+I001114,M00957,2025-07-01,Data Quality Issue,Low,Control Weakness,In Progress,965.35
+I001115,M00234,2025-03-13,Policy Breach,Low,Human Error,In Progress,491.58
+I001116,M00687,2025-07-26,Transaction Processing Failure,High,Data Issue,Closed,311.87
+I001117,M00848,2025-11-01,Data Quality Issue,Critical,System Failure,In Progress,453.28
+I001118,M00846,2025-02-24,Fraud Alert,Low,Process Gap,In Progress,524.8
+I001119,M00355,2025-07-26,Service Disruption,High,External Threat,Closed,646.75
+I001120,M00508,2025-05-26,Compliance Exception,Low,Process Gap,In Progress,197.62
+I001121,M00687,2025-03-25,Data Quality Issue,High,Human Error,Closed,2080.31
+I001122,M00951,2025-07-27,Compliance Exception,Low,Process Gap,Closed,90.69
+I001123,M00573,2025-06-05,Policy Breach,Medium,Process Gap,Open,1196.45
+I001124,M00262,2025-11-07,Fraud Alert,Low,Process Gap,Closed,373.04
+I001125,M00515,2025-06-02,Fraud Alert,Medium,System Failure,Closed,432.1
+I001126,M00869,2025-07-21,Service Disruption,High,Human Error,Closed,216.51
+I001127,M00127,2025-04-01,Fraud Alert,Medium,Data Issue,Open,365.96
+I001128,M00885,2025-10-22,Service Disruption,High,External Threat,In Progress,118.86
+I001129,M00811,2025-05-28,Data Quality Issue,Medium,System Failure,In Progress,877.34
+I001130,M00458,2025-03-16,Compliance Exception,Medium,Process Gap,Closed,95.57
+I001131,M00610,2025-10-14,Service Disruption,Medium,Control Weakness,Closed,401.87
+I001132,M00852,2025-05-10,Data Quality Issue,Medium,External Threat,Open,872.04
+I001133,M00405,2025-06-15,Policy Breach,Low,System Failure,Closed,277.84
+I001134,M00975,2025-07-14,Data Quality Issue,Medium,External Threat,Closed,1357.55
+I001135,M00419,2025-05-22,Policy Breach,Low,Data Issue,In Progress,783.21
+I001136,M00532,2025-03-17,Policy Breach,Low,Data Issue,Open,278.83
+I001137,M00264,2025-09-30,Compliance Exception,High,System Failure,Closed,372.46
+I001138,M00398,2025-02-25,Policy Breach,High,External Threat,In Progress,105.07
+I001139,M00531,2025-02-06,Service Disruption,Low,Control Weakness,In Progress,654.47
+I001140,M00293,2025-08-16,Fraud Alert,Medium,External Threat,Closed,275.49
+I001141,M00469,2025-08-30,Data Quality Issue,Low,Data Issue,Closed,2911.74
+I001142,M00079,2025-08-24,Policy Breach,Low,Human Error,Closed,358.74
+I001143,M00429,2025-10-19,Transaction Processing Failure,Low,External Threat,Closed,1046.99
+I001144,M00456,2025-12-28,Transaction Processing Failure,High,Control Weakness,Open,427.62
+I001145,M00894,2025-09-17,Compliance Exception,Medium,External Threat,Closed,8244.37
+I001146,M00531,2025-11-13,Data Quality Issue,Medium,External Threat,Closed,568.94
+I001147,M00883,2025-01-20,Transaction Processing Failure,Medium,Data Issue,Open,484.02
+I001148,M00048,2025-08-03,Policy Breach,High,System Failure,In Progress,182.12
+I001149,M00228,2025-12-20,Transaction Processing Failure,Medium,Control Weakness,Closed,342.58
+I001150,M00756,2025-08-12,Service Disruption,Low,Process Gap,Closed,69.22
+I001151,M00065,2025-08-08,Compliance Exception,Medium,Control Weakness,Open,3018.92
+I001152,M00121,2025-07-28,Policy Breach,Critical,Control Weakness,Open,264.3
+I001153,M00840,2025-08-18,Service Disruption,Medium,Human Error,Closed,361.13
+I001154,M00443,2025-02-28,Fraud Alert,High,External Threat,In Progress,3042.5
+I001155,M00311,2025-11-14,Service Disruption,Low,Human Error,Closed,115.78
+I001156,M00414,2025-08-22,Service Disruption,Low,System Failure,Closed,49.34
+I001157,M00865,2025-08-21,Service Disruption,Medium,System Failure,Open,1597.9
+I001158,M00045,2025-11-22,Compliance Exception,High,Human Error,Closed,152.46
+I001159,M00634,2025-12-05,Policy Breach,Low,External Threat,In Progress,194.87
+I001160,M00702,2025-04-18,Transaction Processing Failure,High,System Failure,Closed,189.18
+I001161,M00619,2025-06-26,Transaction Processing Failure,High,Control Weakness,Closed,354.62
+I001162,M00094,2025-03-22,Policy Breach,Low,System Failure,Closed,49.72
+I001163,M00897,2025-10-02,Service Disruption,Medium,Data Issue,In Progress,336.19
+I001164,M00107,2025-04-13,Transaction Processing Failure,Low,Data Issue,In Progress,470.0
+I001165,M00228,2025-08-21,Service Disruption,High,External Threat,Closed,275.95
+I001166,M00292,2025-06-30,Compliance Exception,Low,Process Gap,Open,307.16
+I001167,M00673,2025-11-27,Policy Breach,High,Process Gap,Open,2018.24
+I001168,M00523,2025-02-16,Data Quality Issue,Medium,Process Gap,Closed,54.67
+I001169,M00937,2025-12-30,Transaction Processing Failure,Medium,Process Gap,Closed,90.34
+I001170,M00353,2025-08-31,Transaction Processing Failure,Medium,Control Weakness,Open,50.14
+I001171,M00851,2025-08-23,Transaction Processing Failure,Medium,System Failure,In Progress,1019.95
+I001172,M00091,2025-01-25,Policy Breach,High,Control Weakness,In Progress,343.85
+I001173,M00980,2025-11-24,Fraud Alert,Low,External Threat,In Progress,246.74
+I001174,M00539,2025-12-29,Service Disruption,High,Data Issue,Open,333.63
+I001175,M00853,2025-10-01,Fraud Alert,Low,System Failure,Open,2660.98
+I001176,M00071,2025-03-24,Data Quality Issue,Medium,Data Issue,Closed,1560.47
+I001177,M00339,2025-08-01,Transaction Processing Failure,Medium,External Threat,Closed,74.84
+I001178,M00090,2025-01-21,Fraud Alert,Low,Human Error,In Progress,229.38
+I001179,M00726,2025-01-03,Data Quality Issue,Low,External Threat,Closed,1336.06
+I001180,M00458,2025-07-26,Fraud Alert,High,Data Issue,Closed,279.27
+I001181,M00658,2025-12-07,Transaction Processing Failure,High,Control Weakness,In Progress,446.77
+I001182,M00737,2025-09-03,Service Disruption,Low,Process Gap,Open,653.91
+I001183,M00537,2025-09-05,Compliance Exception,Medium,Control Weakness,Closed,61.6
+I001184,M00545,2025-11-20,Data Quality Issue,High,Process Gap,In Progress,57.23
+I001185,M00500,2025-12-21,Compliance Exception,Low,Control Weakness,In Progress,630.63
+I001186,M00836,2025-05-21,Data Quality Issue,Medium,Human Error,In Progress,1422.04
+I001187,M00641,2025-04-13,Data Quality Issue,Critical,Human Error,Closed,104.71
+I001188,M00944,2025-09-21,Compliance Exception,Medium,Human Error,Closed,1117.97
+I001189,M00869,2025-07-21,Data Quality Issue,High,Human Error,Closed,95.43
+I001190,M00620,2025-07-17,Service Disruption,High,System Failure,Closed,454.99
+I001191,M00192,2025-06-26,Policy Breach,High,Human Error,In Progress,1247.05
+I001192,M00034,2025-06-20,Transaction Processing Failure,High,External Threat,Closed,838.54
+I001193,M00427,2025-10-10,Data Quality Issue,Medium,Process Gap,Closed,4720.34
+I001194,M00516,2025-05-31,Service Disruption,Medium,System Failure,In Progress,4361.14
+I001195,M00552,2025-01-03,Service Disruption,High,Control Weakness,In Progress,502.55
+I001196,M00159,2025-08-29,Data Quality Issue,Medium,External Threat,Closed,100.52
+I001197,M00710,2025-07-22,Service Disruption,Medium,Human Error,Closed,1349.43
+I001198,M00739,2025-11-27,Policy Breach,Medium,External Threat,Open,261.84
+I001199,M00315,2025-08-27,Compliance Exception,Low,External Threat,Open,201.7
+I001200,M00717,2025-06-29,Policy Breach,Low,External Threat,Closed,715.53
+I001201,M00573,2025-06-03,Compliance Exception,Medium,Human Error,Closed,589.01
+I001202,M00805,2025-05-23,Compliance Exception,Medium,Data Issue,Closed,568.04
+I001203,M00623,2025-08-18,Service Disruption,Critical,Data Issue,Open,747.1
+I001204,M00860,2025-06-08,Service Disruption,Medium,System Failure,Closed,293.8
+I001205,M00117,2025-06-21,Compliance Exception,Medium,Human Error,Closed,510.59
+I001206,M00611,2025-02-05,Data Quality Issue,Medium,Data Issue,In Progress,851.12
+I001207,M00127,2025-02-22,Service Disruption,Medium,Human Error,Closed,212.05
+I001208,M00371,2025-12-31,Policy Breach,High,System Failure,Closed,305.48
+I001209,M00001,2025-08-10,Fraud Alert,Medium,External Threat,Open,612.66
+I001210,M00427,2025-06-21,Compliance Exception,Low,System Failure,Open,278.78
+I001211,M00112,2025-12-19,Service Disruption,High,Human Error,In Progress,489.41
+I001212,M00487,2025-12-25,Transaction Processing Failure,Medium,Process Gap,In Progress,347.31
+I001213,M00027,2025-08-22,Transaction Processing Failure,High,System Failure,Closed,1614.86
+I001214,M00103,2025-03-21,Policy Breach,Medium,Control Weakness,Closed,6422.34
+I001215,M00706,2025-06-15,Data Quality Issue,Low,Control Weakness,Closed,241.35
+I001216,M00304,2025-12-04,Compliance Exception,Medium,Human Error,Open,126.3
+I001217,M00652,2025-08-10,Fraud Alert,Medium,Data Issue,Open,213.7
+I001218,M00982,2025-03-26,Service Disruption,High,System Failure,Closed,401.63
+I001219,M00158,2025-06-09,Policy Breach,Medium,Data Issue,Closed,2785.37
+I001220,M00678,2025-06-06,Fraud Alert,Low,Process Gap,Closed,667.03
+I001221,M00014,2025-06-11,Data Quality Issue,Medium,Process Gap,Closed,651.79
+I001222,M00154,2025-06-01,Service Disruption,Low,Data Issue,Open,802.4
+I001223,M00197,2025-06-16,Transaction Processing Failure,Low,Process Gap,In Progress,451.9
+I001224,M00157,2025-12-12,Policy Breach,Low,System Failure,In Progress,68.06
+I001225,M00762,2025-01-08,Compliance Exception,High,Human Error,In Progress,734.0
+I001226,M00352,2025-04-30,Transaction Processing Failure,High,System Failure,In Progress,154.92
+I001227,M00800,2025-11-12,Data Quality Issue,High,External Threat,Closed,893.03
+I001228,M00767,2025-08-25,Service Disruption,Low,Process Gap,In Progress,35.73
+I001229,M00448,2025-03-24,Fraud Alert,High,External Threat,Closed,48.21
+I001230,M00425,2025-04-05,Policy Breach,Medium,Control Weakness,Open,754.31
+I001231,M00583,2025-02-04,Service Disruption,Low,Process Gap,Closed,200.2
+I001232,M00047,2025-11-18,Policy Breach,Medium,System Failure,Closed,322.93
+I001233,M00409,2025-07-22,Service Disruption,Medium,System Failure,Closed,250.11
+I001234,M00149,2025-09-15,Fraud Alert,Medium,Process Gap,In Progress,166.58
+I001235,M00620,2025-04-25,Data Quality Issue,High,Control Weakness,Closed,733.43
+I001236,M00397,2025-09-05,Policy Breach,High,Control Weakness,In Progress,243.26
+I001237,M00499,2025-03-17,Compliance Exception,High,Control Weakness,In Progress,169.18
+I001238,M00157,2025-02-13,Transaction Processing Failure,Critical,Human Error,In Progress,241.41
+I001239,M00691,2025-02-26,Fraud Alert,Low,External Threat,Closed,148.75
+I001240,M00191,2025-03-03,Service Disruption,Critical,Process Gap,Open,219.56
+I001241,M00830,2025-07-11,Fraud Alert,Medium,Data Issue,In Progress,182.55
+I001242,M00338,2025-08-07,Data Quality Issue,Medium,System Failure,In Progress,660.1
+I001243,M00030,2025-08-19,Compliance Exception,Medium,External Threat,Closed,144.01
+I001244,M00535,2025-08-12,Compliance Exception,Medium,Control Weakness,In Progress,442.1
+I001245,M00728,2025-05-18,Data Quality Issue,Low,Control Weakness,In Progress,6206.29
+I001246,M00951,2025-04-05,Data Quality Issue,Critical,Process Gap,Closed,168.41
+I001247,M00503,2025-10-04,Policy Breach,Medium,Control Weakness,In Progress,46.54
+I001248,M00949,2025-07-15,Fraud Alert,Low,Data Issue,Closed,1011.41
+I001249,M00901,2025-05-27,Fraud Alert,Low,System Failure,Closed,136.35
+I001250,M00964,2025-08-12,Policy Breach,Low,Data Issue,Closed,102.86
+I001251,M00294,2025-07-26,Compliance Exception,Medium,System Failure,In Progress,37.37
+I001252,M00253,2025-07-07,Policy Breach,Medium,External Threat,In Progress,726.46
+I001253,M00602,2025-05-08,Compliance Exception,High,External Threat,Closed,539.23
+I001254,M00752,2025-10-26,Transaction Processing Failure,High,System Failure,Closed,555.51
+I001255,M00179,2025-10-17,Service Disruption,Low,Control Weakness,In Progress,299.66
+I001256,M00957,2025-12-13,Service Disruption,Low,Process Gap,In Progress,1232.96
+I001257,M00498,2025-11-02,Compliance Exception,Medium,Human Error,In Progress,63.52
+I001258,M00655,2025-05-16,Fraud Alert,Low,External Threat,Open,1851.82
+I001259,M00302,2025-06-03,Data Quality Issue,Low,Data Issue,Closed,188.44
+I001260,M00769,2025-12-05,Transaction Processing Failure,Medium,Control Weakness,Open,372.94
+I001261,M00203,2025-06-09,Policy Breach,High,Data Issue,Closed,82.25
+I001262,M00754,2025-08-12,Compliance Exception,Low,System Failure,In Progress,869.87
+I001263,M00204,2025-08-22,Compliance Exception,Medium,Data Issue,Closed,339.9
+I001264,M00905,2025-04-08,Transaction Processing Failure,Medium,System Failure,Closed,212.99
+I001265,M00216,2025-01-19,Policy Breach,High,System Failure,Closed,2001.17
+I001266,M00225,2025-10-24,Policy Breach,High,Process Gap,Closed,259.4
+I001267,M00746,2025-10-21,Policy Breach,Medium,Data Issue,Closed,690.86
+I001268,M00670,2025-06-02,Transaction Processing Failure,Low,Human Error,In Progress,377.65
+I001269,M00251,2025-10-11,Compliance Exception,Low,Control Weakness,Closed,923.6
+I001270,M00442,2025-01-14,Service Disruption,Low,Human Error,Closed,71.73
+I001271,M00673,2025-06-14,Compliance Exception,Medium,System Failure,Closed,248.59
+I001272,M00696,2025-07-21,Service Disruption,High,External Threat,Closed,216.92
+I001273,M00446,2025-10-13,Policy Breach,Medium,External Threat,Closed,919.92
+I001274,M00673,2025-05-17,Compliance Exception,Medium,External Threat,Closed,233.3
+I001275,M00463,2025-06-10,Fraud Alert,Critical,Control Weakness,Open,251.57
+I001276,M00708,2025-07-24,Policy Breach,Medium,Control Weakness,Open,509.75
+I001277,M00056,2025-10-05,Transaction Processing Failure,High,Process Gap,Open,381.53
+I001278,M00698,2025-04-15,Compliance Exception,Low,Human Error,Closed,103.33
+I001279,M00278,2025-03-30,Transaction Processing Failure,High,System Failure,Closed,568.72
+I001280,M00150,2025-07-16,Compliance Exception,Medium,External Threat,In Progress,3435.27
+I001281,M00564,2025-04-27,Fraud Alert,High,External Threat,Closed,539.13
+I001282,M00872,2025-11-20,Fraud Alert,Medium,Process Gap,Closed,112.99
+I001283,M00391,2025-07-10,Data Quality Issue,Low,Process Gap,Closed,417.89
+I001284,M00849,2025-06-12,Transaction Processing Failure,Medium,Control Weakness,Closed,3279.98
+I001285,M00859,2025-12-27,Policy Breach,High,External Threat,Closed,3751.73
+I001286,M00594,2025-03-09,Service Disruption,Low,Data Issue,In Progress,2636.73
+I001287,M00522,2025-04-24,Data Quality Issue,High,Process Gap,In Progress,124.03
+I001288,M00413,2025-08-14,Fraud Alert,Critical,System Failure,Closed,87.83
+I001289,M00640,2025-10-20,Data Quality Issue,Medium,Human Error,Closed,240.11
+I001290,M00759,2025-08-19,Compliance Exception,Low,Process Gap,Closed,230.42
+I001291,M00160,2025-08-10,Transaction Processing Failure,Low,Human Error,Closed,305.65
+I001292,M00492,2025-03-03,Compliance Exception,High,Process Gap,Closed,1343.0
+I001293,M00744,2025-10-26,Fraud Alert,Low,System Failure,Closed,285.18
+I001294,M00408,2025-07-18,Compliance Exception,Low,Control Weakness,Closed,183.21
+I001295,M00122,2025-06-16,Policy Breach,Critical,Data Issue,Closed,1497.19
+I001296,M00660,2025-11-12,Service Disruption,Low,Process Gap,In Progress,695.21
+I001297,M00498,2025-01-12,Policy Breach,Medium,Data Issue,Closed,1623.73
+I001298,M00344,2025-01-11,Compliance Exception,Low,Human Error,Open,351.08
+I001299,M00191,2025-11-08,Policy Breach,High,Human Error,Closed,3095.36
+I001300,M00680,2025-02-04,Transaction Processing Failure,High,Human Error,In Progress,838.55
+I001301,M00783,2025-02-03,Transaction Processing Failure,Critical,Process Gap,Open,142.41
+I001302,M00568,2025-01-08,Fraud Alert,Medium,Process Gap,In Progress,142.19
+I001303,M00206,2025-10-28,Policy Breach,Medium,System Failure,Closed,184.21
+I001304,M00376,2025-11-02,Data Quality Issue,Medium,External Threat,Closed,121.76
+I001305,M00838,2025-09-26,Policy Breach,High,Process Gap,In Progress,168.83
+I001306,M00812,2025-11-13,Service Disruption,Medium,Process Gap,In Progress,516.74
+I001307,M00560,2025-02-25,Compliance Exception,High,Process Gap,Closed,2012.02
+I001308,M00125,2025-12-07,Transaction Processing Failure,Medium,Control Weakness,Closed,352.88
+I001309,M00956,2025-08-13,Policy Breach,Critical,Process Gap,Closed,254.45
+I001310,M00100,2025-09-20,Policy Breach,Medium,System Failure,Closed,645.13
+I001311,M00589,2025-04-07,Service Disruption,High,Process Gap,Closed,88.91
+I001312,M00700,2025-05-22,Service Disruption,Medium,External Threat,Closed,1464.16
+I001313,M00855,2025-05-11,Fraud Alert,Medium,Control Weakness,Open,600.22
+I001314,M00241,2025-08-07,Data Quality Issue,Low,Data Issue,Open,713.01
+I001315,M00639,2025-04-13,Compliance Exception,Medium,System Failure,Closed,97.71
+I001316,M00558,2025-04-13,Compliance Exception,Low,Process Gap,Closed,329.76
+I001317,M00699,2025-10-30,Fraud Alert,Medium,Data Issue,Closed,2229.51
+I001318,M00887,2025-05-24,Policy Breach,Low,Control Weakness,In Progress,2913.92
+I001319,M00620,2025-07-25,Service Disruption,Critical,System Failure,In Progress,310.71
+I001320,M00022,2025-07-16,Service Disruption,Critical,Process Gap,Closed,488.86
+I001321,M00422,2025-04-30,Fraud Alert,Low,External Threat,In Progress,61.72
+I001322,M00773,2025-05-14,Service Disruption,Medium,Data Issue,Open,927.44
+I001323,M00509,2025-05-09,Fraud Alert,Medium,System Failure,In Progress,4176.25
+I001324,M00153,2025-06-11,Data Quality Issue,Low,External Threat,Open,5642.16
+I001325,M00653,2025-11-10,Fraud Alert,Medium,Human Error,Closed,967.9
+I001326,M00345,2025-05-17,Transaction Processing Failure,Medium,Human Error,Closed,233.78
+I001327,M00201,2025-12-25,Data Quality Issue,Medium,Human Error,Closed,620.45
+I001328,M00030,2025-12-31,Fraud Alert,High,Process Gap,In Progress,218.7
+I001329,M00506,2025-06-19,Fraud Alert,Low,System Failure,Closed,144.22
+I001330,M00826,2025-09-28,Service Disruption,High,External Threat,Closed,720.93
+I001331,M00361,2025-05-20,Transaction Processing Failure,Medium,System Failure,Closed,401.53
+I001332,M00084,2025-01-20,Data Quality Issue,High,Human Error,Closed,295.07
+I001333,M00580,2025-02-14,Fraud Alert,Low,Control Weakness,Open,70.78
+I001334,M00007,2025-03-06,Compliance Exception,High,Control Weakness,In Progress,506.42
+I001335,M00538,2025-08-30,Compliance Exception,Critical,Process Gap,In Progress,773.3
+I001336,M00188,2025-08-06,Policy Breach,Low,Human Error,Open,1926.87
+I001337,M00656,2025-12-17,Compliance Exception,High,Process Gap,In Progress,146.31
+I001338,M00728,2025-02-13,Compliance Exception,Medium,Human Error,Closed,164.37
+I001339,M00606,2025-08-14,Service Disruption,Medium,Data Issue,Closed,2087.95
+I001340,M00957,2025-05-09,Compliance Exception,High,Data Issue,Closed,1791.25
+I001341,M00507,2025-07-14,Fraud Alert,Critical,Process Gap,Open,165.83
+I001342,M00821,2025-12-08,Compliance Exception,Medium,Control Weakness,Closed,1524.86
+I001343,M00837,2025-07-29,Transaction Processing Failure,Critical,Process Gap,Closed,467.22
+I001344,M00489,2025-11-14,Transaction Processing Failure,Medium,Process Gap,Closed,3754.92
+I001345,M00845,2025-03-02,Service Disruption,Low,Control Weakness,Open,1043.7
+I001346,M00074,2025-03-09,Policy Breach,Medium,Data Issue,In Progress,464.42
+I001347,M00265,2025-05-21,Fraud Alert,Low,System Failure,Open,738.65
+I001348,M00386,2025-04-12,Data Quality Issue,Medium,Process Gap,Closed,6529.83
+I001349,M00859,2025-08-15,Fraud Alert,Critical,Human Error,Closed,8259.36
+I001350,M00811,2025-12-11,Transaction Processing Failure,Medium,Process Gap,Open,330.17
+I001351,M00995,2025-06-14,Policy Breach,High,Process Gap,Closed,545.5
+I001352,M00790,2025-05-02,Service Disruption,High,Process Gap,Closed,884.71
+I001353,M00979,2025-06-14,Data Quality Issue,Low,Control Weakness,Closed,37.24
+I001354,M00010,2025-07-17,Policy Breach,High,Process Gap,In Progress,743.44
+I001355,M00463,2025-08-19,Transaction Processing Failure,Medium,Process Gap,Closed,517.56
+I001356,M00521,2025-10-12,Policy Breach,Low,System Failure,Closed,2306.46
+I001357,M00666,2025-01-31,Transaction Processing Failure,Low,Data Issue,Closed,1876.51
+I001358,M00967,2025-08-19,Service Disruption,Low,Control Weakness,Open,74.85
+I001359,M00066,2025-11-15,Policy Breach,High,Human Error,Open,4175.23
+I001360,M00076,2025-02-19,Transaction Processing Failure,Medium,Human Error,In Progress,155.33
+I001361,M00241,2025-02-03,Transaction Processing Failure,Low,Process Gap,In Progress,60.51
+I001362,M00494,2025-03-08,Compliance Exception,Low,Process Gap,Closed,6884.72
+I001363,M00084,2025-09-12,Service Disruption,Critical,External Threat,Closed,313.0
+I001364,M00319,2025-10-29,Transaction Processing Failure,Low,Process Gap,Closed,190.66
+I001365,M00007,2025-11-22,Service Disruption,Medium,External Threat,In Progress,186.51
+I001366,M00458,2025-09-17,Transaction Processing Failure,Medium,Human Error,Closed,503.67
+I001367,M00742,2025-04-28,Transaction Processing Failure,Low,Process Gap,In Progress,408.71
+I001368,M00178,2025-04-18,Compliance Exception,Critical,Human Error,In Progress,359.66
+I001369,M00034,2025-07-15,Service Disruption,High,External Threat,In Progress,955.99
+I001370,M00387,2025-07-11,Fraud Alert,Low,Data Issue,Closed,794.68
+I001371,M00226,2025-07-26,Data Quality Issue,Low,Data Issue,Closed,1013.43
+I001372,M00326,2025-01-08,Service Disruption,Low,Control Weakness,Open,715.38
+I001373,M00283,2025-10-10,Fraud Alert,Low,Data Issue,Closed,437.08
+I001374,M00479,2025-12-26,Fraud Alert,Medium,Data Issue,Closed,2490.25
+I001375,M00069,2025-08-27,Compliance Exception,Medium,Human Error,In Progress,371.5
+I001376,M00175,2025-09-09,Policy Breach,Critical,Process Gap,Open,792.82
+I001377,M00237,2025-12-27,Data Quality Issue,Critical,Human Error,In Progress,929.18
+I001378,M00493,2025-03-06,Compliance Exception,Low,Control Weakness,In Progress,612.34
+I001379,M00928,2025-04-28,Fraud Alert,Medium,Human Error,Open,3039.48
+I001380,M00197,2025-09-21,Policy Breach,High,Data Issue,In Progress,304.72
+I001381,M00948,2025-12-21,Fraud Alert,Low,Process Gap,Closed,1182.03
+I001382,M00705,2025-10-23,Fraud Alert,High,System Failure,Closed,494.57
+I001383,M00453,2025-11-11,Compliance Exception,Low,System Failure,Open,525.62
+I001384,M00203,2025-05-28,Fraud Alert,Low,System Failure,In Progress,311.27
+I001385,M00236,2025-07-12,Service Disruption,Medium,Data Issue,In Progress,240.36
+I001386,M00195,2025-06-24,Transaction Processing Failure,Low,Process Gap,In Progress,153.36
+I001387,M00772,2025-06-08,Policy Breach,Critical,System Failure,Closed,702.66
+I001388,M00009,2025-02-20,Data Quality Issue,Low,External Threat,Closed,532.49
+I001389,M00951,2025-08-11,Data Quality Issue,Low,External Threat,Closed,2797.19
+I001390,M00764,2025-09-30,Fraud Alert,High,System Failure,Closed,16005.35
+I001391,M00164,2025-09-04,Transaction Processing Failure,Medium,Process Gap,Closed,405.57
+I001392,M00836,2025-09-17,Policy Breach,Medium,Control Weakness,Closed,208.93
+I001393,M00643,2025-06-05,Data Quality Issue,Medium,Control Weakness,In Progress,130.61
+I001394,M00283,2025-02-28,Policy Breach,Low,System Failure,In Progress,145.25
+I001395,M00807,2025-03-21,Service Disruption,High,External Threat,In Progress,102.05
+I001396,M00132,2025-06-17,Service Disruption,Medium,Process Gap,In Progress,175.15
+I001397,M00928,2025-06-12,Data Quality Issue,High,Control Weakness,In Progress,118.3
+I001398,M00038,2025-02-01,Service Disruption,Medium,External Threat,Closed,4707.36
+I001399,M00479,2025-09-21,Fraud Alert,Critical,Data Issue,Closed,1044.89
+I001400,M00951,2025-06-06,Fraud Alert,High,Data Issue,In Progress,227.48
+I001401,M00546,2025-07-28,Transaction Processing Failure,Critical,System Failure,Open,1117.39
+I001402,M00760,2025-07-26,Data Quality Issue,Critical,Control Weakness,Closed,357.49
+I001403,M00899,2025-10-15,Policy Breach,High,System Failure,Closed,915.56
+I001404,M00330,2025-02-09,Data Quality Issue,Low,Process Gap,Closed,598.92
+I001405,M00087,2025-08-13,Data Quality Issue,Medium,Human Error,Closed,615.27
+I001406,M00239,2025-05-07,Policy Breach,Low,Data Issue,In Progress,249.54
+I001407,M00730,2025-05-29,Fraud Alert,Low,External Threat,Closed,4259.93
+I001408,M00842,2025-08-14,Fraud Alert,High,Process Gap,In Progress,154.27
+I001409,M00612,2025-06-22,Fraud Alert,Low,System Failure,Closed,3284.11
+I001410,M00766,2025-06-05,Policy Breach,Medium,Human Error,Closed,1706.11
+I001411,M00175,2025-04-13,Transaction Processing Failure,High,External Threat,Closed,77.15
+I001412,M00282,2025-06-09,Service Disruption,Critical,Human Error,Closed,380.27
+I001413,M00338,2025-12-30,Policy Breach,Low,Control Weakness,Closed,112.06
+I001414,M00898,2025-01-13,Fraud Alert,Medium,Process Gap,Closed,207.75
+I001415,M00650,2025-04-05,Data Quality Issue,Low,Process Gap,Open,239.02
+I001416,M00587,2025-12-02,Data Quality Issue,High,Data Issue,In Progress,133.49
+I001417,M00548,2025-01-28,Data Quality Issue,High,Human Error,Closed,629.72
+I001418,M00546,2025-08-03,Compliance Exception,Low,Human Error,Closed,1438.52
+I001419,M00474,2025-12-06,Fraud Alert,Critical,External Threat,In Progress,806.57
+I001420,M00634,2025-01-25,Fraud Alert,Critical,Data Issue,Closed,213.38
+I001421,M00573,2025-08-11,Fraud Alert,Low,External Threat,Closed,739.52
+I001422,M00287,2025-06-15,Fraud Alert,Medium,Data Issue,Open,1004.99
+I001423,M00109,2025-03-17,Service Disruption,Medium,System Failure,Closed,679.08
+I001424,M00067,2025-07-03,Policy Breach,Critical,Control Weakness,In Progress,297.76
+I001425,M00502,2025-08-24,Service Disruption,Medium,Data Issue,Open,111.14
+I001426,M00016,2025-12-15,Fraud Alert,High,Control Weakness,Closed,208.18
+I001427,M00817,2025-10-26,Service Disruption,Low,System Failure,Closed,888.51
+I001428,M00502,2025-10-30,Compliance Exception,Medium,Process Gap,Closed,48.36
+I001429,M00033,2025-03-07,Service Disruption,Low,Control Weakness,In Progress,413.15
+I001430,M00912,2025-09-25,Data Quality Issue,High,Process Gap,In Progress,421.63
+I001431,M00787,2025-06-25,Compliance Exception,Medium,System Failure,Closed,178.88
+I001432,M00049,2025-12-12,Compliance Exception,Critical,Process Gap,Open,303.56
+I001433,M00844,2025-01-08,Transaction Processing Failure,Medium,External Threat,Closed,2272.79
+I001434,M00956,2025-11-13,Compliance Exception,Low,Control Weakness,Closed,320.08
+I001435,M00151,2025-05-06,Transaction Processing Failure,Critical,Human Error,Closed,1369.74
+I001436,M00621,2025-12-22,Compliance Exception,High,Process Gap,Closed,83.52
+I001437,M00075,2025-05-28,Compliance Exception,Low,Process Gap,In Progress,690.1
+I001438,M00944,2025-04-30,Fraud Alert,Medium,Human Error,Closed,2035.78
+I001439,M00252,2025-03-13,Service Disruption,Medium,Control Weakness,Closed,19.67
+I001440,M00359,2025-06-27,Transaction Processing Failure,Medium,External Threat,Closed,3398.16
+I001441,M00206,2025-09-09,Policy Breach,High,Control Weakness,Closed,105.33
+I001442,M00454,2025-11-04,Compliance Exception,High,Control Weakness,In Progress,307.44
+I001443,M00544,2025-08-07,Data Quality Issue,Low,External Threat,In Progress,1388.67
+I001444,M00392,2025-02-09,Fraud Alert,Medium,Data Issue,In Progress,133.93
+I001445,M00876,2025-10-31,Compliance Exception,High,Data Issue,Open,824.07
+I001446,M00328,2025-09-11,Fraud Alert,Critical,Control Weakness,Closed,82.02
+I001447,M00020,2025-08-28,Compliance Exception,High,External Threat,Closed,45.49
+I001448,M00595,2025-06-30,Compliance Exception,Low,Human Error,Closed,106.08
+I001449,M00816,2025-01-13,Compliance Exception,High,Data Issue,Closed,2083.03
+I001450,M00034,2025-09-17,Service Disruption,Low,Human Error,Closed,387.16
+I001451,M00079,2025-05-29,Service Disruption,Medium,External Threat,Open,967.68
+I001452,M00695,2025-12-19,Compliance Exception,Low,System Failure,Closed,407.85
+I001453,M00796,2025-08-20,Compliance Exception,Low,System Failure,Closed,231.48
+I001454,M00134,2025-06-30,Data Quality Issue,Critical,External Threat,In Progress,395.57
+I001455,M00848,2025-07-26,Data Quality Issue,Medium,Process Gap,In Progress,458.26
+I001456,M00120,2025-12-19,Service Disruption,High,Control Weakness,Closed,133.41
+I001457,M00273,2025-06-28,Compliance Exception,Low,Control Weakness,Open,2846.32
+I001458,M00972,2025-06-11,Transaction Processing Failure,Critical,System Failure,Open,1138.82
+I001459,M00914,2025-07-18,Service Disruption,Medium,Control Weakness,Closed,69.7
+I001460,M00415,2025-01-01,Transaction Processing Failure,Low,External Threat,In Progress,1049.68
+I001461,M00525,2025-11-23,Transaction Processing Failure,Low,Control Weakness,Open,1077.35
+I001462,M00075,2025-02-04,Policy Breach,Low,Control Weakness,Closed,570.85
+I001463,M00807,2025-08-12,Compliance Exception,High,Process Gap,In Progress,271.74
+I001464,M00227,2025-04-19,Data Quality Issue,Medium,Control Weakness,Closed,416.16
+I001465,M00084,2025-12-19,Transaction Processing Failure,Medium,System Failure,Open,248.6
+I001466,M00725,2025-12-09,Transaction Processing Failure,High,Data Issue,Closed,2748.68
+I001467,M00734,2025-02-08,Compliance Exception,Medium,Data Issue,In Progress,773.9
+I001468,M00965,2025-05-19,Service Disruption,Medium,Control Weakness,Open,211.32
+I001469,M00745,2025-03-01,Data Quality Issue,Low,Control Weakness,Closed,982.88
+I001470,M00545,2025-10-26,Fraud Alert,Medium,Control Weakness,Closed,429.23
+I001471,M00562,2025-12-11,Policy Breach,Low,External Threat,Closed,434.02
+I001472,M00473,2025-04-04,Fraud Alert,High,External Threat,Closed,225.53
+I001473,M00592,2025-05-12,Transaction Processing Failure,Low,Human Error,In Progress,518.96
+I001474,M00995,2025-03-07,Service Disruption,Low,Control Weakness,In Progress,3019.49
+I001475,M00099,2025-03-13,Fraud Alert,High,Data Issue,In Progress,282.96
+I001476,M00929,2025-06-19,Data Quality Issue,Low,Human Error,Closed,247.04
+I001477,M00012,2025-12-09,Policy Breach,Medium,Control Weakness,In Progress,542.44
+I001478,M00732,2025-08-05,Fraud Alert,Medium,External Threat,Open,1554.24
+I001479,M00748,2025-07-16,Data Quality Issue,Critical,Process Gap,Open,869.13
+I001480,M00019,2025-10-25,Compliance Exception,High,System Failure,In Progress,104.55
+I001481,M00085,2025-10-28,Fraud Alert,Low,Human Error,Closed,2233.16
+I001482,M00261,2025-01-22,Policy Breach,Medium,Control Weakness,Closed,785.63
+I001483,M00189,2025-10-22,Data Quality Issue,Low,External Threat,Closed,325.89
+I001484,M00169,2025-12-24,Fraud Alert,Medium,Process Gap,In Progress,1170.89
+I001485,M00197,2025-10-15,Data Quality Issue,Medium,System Failure,In Progress,816.64
+I001486,M00305,2025-12-23,Compliance Exception,Critical,System Failure,Closed,282.43
+I001487,M00006,2025-01-23,Data Quality Issue,High,External Threat,Open,279.94
+I001488,M00889,2025-03-25,Policy Breach,Medium,Human Error,Closed,152.89
+I001489,M00501,2025-04-21,Policy Breach,Medium,External Threat,Open,21.19
+I001490,M00538,2025-06-02,Transaction Processing Failure,Medium,Control Weakness,Open,1336.39
+I001491,M00695,2025-07-19,Transaction Processing Failure,Low,Human Error,Closed,5981.63
+I001492,M00534,2025-09-12,Service Disruption,Medium,Control Weakness,Closed,318.72
+I001493,M00464,2025-02-28,Fraud Alert,Medium,System Failure,Closed,425.52
+I001494,M00179,2025-12-01,Policy Breach,Medium,Control Weakness,In Progress,72.6
+I001495,M01000,2025-11-12,Compliance Exception,High,Human Error,Closed,444.72
+I001496,M00907,2025-04-03,Compliance Exception,Medium,Human Error,Closed,505.82
+I001497,M00392,2025-06-17,Policy Breach,Low,Control Weakness,In Progress,329.64
+I001498,M00488,2025-09-21,Compliance Exception,Medium,Control Weakness,Open,1551.81
+I001499,M00529,2025-03-15,Data Quality Issue,Medium,Data Issue,In Progress,612.96
+I001500,M00674,2025-02-04,Service Disruption,Low,Human Error,In Progress,174.86
+I001501,M00807,2025-10-29,Service Disruption,High,Human Error,In Progress,1605.11
+I001502,M00780,2025-09-13,Data Quality Issue,High,Control Weakness,In Progress,199.27
+I001503,M00251,2025-04-30,Compliance Exception,Low,System Failure,Closed,276.61
+I001504,M00789,2025-09-11,Service Disruption,High,Data Issue,Closed,2418.48
+I001505,M00536,2025-11-03,Transaction Processing Failure,Medium,Human Error,In Progress,505.64
+I001506,M00595,2025-10-11,Compliance Exception,Medium,System Failure,In Progress,3645.83
+I001507,M00632,2025-05-22,Service Disruption,Low,Process Gap,In Progress,439.2
+I001508,M00665,2025-02-11,Fraud Alert,Critical,Process Gap,Closed,214.39
+I001509,M00659,2025-11-26,Transaction Processing Failure,High,Process Gap,Closed,2404.12
+I001510,M00003,2025-01-17,Transaction Processing Failure,Medium,Human Error,In Progress,25.0
+I001511,M00003,2025-04-25,Transaction Processing Failure,Medium,Data Issue,Closed,315.05
+I001512,M00694,2025-10-09,Data Quality Issue,High,External Threat,Closed,723.44
+I001513,M00083,2025-11-19,Service Disruption,Critical,Human Error,In Progress,544.61
+I001514,M00874,2025-01-31,Fraud Alert,High,Process Gap,Closed,138.39
+I001515,M00015,2025-12-28,Transaction Processing Failure,High,Human Error,Closed,742.42
+I001516,M00262,2025-03-03,Compliance Exception,Low,Human Error,Closed,337.18
+I001517,M00766,2025-05-10,Service Disruption,High,Process Gap,Closed,348.22
+I001518,M00757,2025-04-23,Policy Breach,Medium,Data Issue,Closed,282.0
+I001519,M00649,2025-10-17,Transaction Processing Failure,High,External Threat,Closed,161.92
+I001520,M00769,2025-07-13,Data Quality Issue,Low,Control Weakness,In Progress,681.26
+I001521,M00993,2025-05-23,Compliance Exception,Medium,Human Error,Closed,164.68
+I001522,M00388,2025-01-27,Fraud Alert,Medium,Control Weakness,Open,197.97
+I001523,M00586,2025-11-05,Fraud Alert,High,Control Weakness,Closed,1283.58
+I001524,M00177,2025-07-13,Fraud Alert,Medium,System Failure,Closed,551.95
+I001525,M00530,2025-09-08,Policy Breach,Medium,Control Weakness,In Progress,239.12
+I001526,M00125,2025-04-05,Policy Breach,Low,Process Gap,Closed,620.89
+I001527,M00714,2025-10-13,Compliance Exception,High,Process Gap,Closed,682.4
+I001528,M00792,2025-06-02,Transaction Processing Failure,High,Control Weakness,Closed,1666.63
+I001529,M00519,2025-05-18,Compliance Exception,Low,Control Weakness,Open,152.51
+I001530,M00188,2025-05-01,Fraud Alert,Low,Process Gap,Open,20.22
+I001531,M00758,2025-08-22,Policy Breach,High,Process Gap,In Progress,9340.69
+I001532,M00886,2025-04-02,Fraud Alert,High,Data Issue,Open,279.32
+I001533,M00448,2025-01-05,Data Quality Issue,Low,Control Weakness,In Progress,269.96
+I001534,M00436,2025-04-08,Fraud Alert,Low,System Failure,Open,156.76
+I001535,M00644,2025-10-21,Policy Breach,Medium,Control Weakness,Closed,929.71
+I001536,M00640,2025-03-06,Compliance Exception,Critical,Data Issue,Open,310.1
+I001537,M00832,2025-06-24,Transaction Processing Failure,Medium,System Failure,In Progress,249.05
+I001538,M00390,2025-05-29,Compliance Exception,Critical,Process Gap,Closed,515.53
+I001539,M00767,2025-06-29,Data Quality Issue,Low,Process Gap,Open,227.39
+I001540,M00473,2025-10-21,Transaction Processing Failure,Medium,System Failure,Closed,490.78
+I001541,M00404,2025-09-19,Data Quality Issue,Medium,System Failure,In Progress,256.9
+I001542,M00055,2025-11-16,Compliance Exception,Medium,Process Gap,Open,85.96
+I001543,M00751,2025-12-30,Data Quality Issue,Medium,External Threat,Closed,437.5
+I001544,M00614,2025-01-04,Compliance Exception,Medium,Process Gap,In Progress,593.34
+I001545,M00930,2025-01-24,Data Quality Issue,Low,Data Issue,Closed,67.52
+I001546,M00575,2025-01-17,Fraud Alert,Medium,External Threat,Open,850.86
+I001547,M00928,2025-08-17,Transaction Processing Failure,Medium,External Threat,Closed,77.8
+I001548,M00597,2025-07-27,Fraud Alert,Critical,External Threat,Closed,48.97
+I001549,M00305,2025-12-12,Service Disruption,High,Control Weakness,Open,4789.41
+I001550,M00730,2025-12-27,Data Quality Issue,Low,Control Weakness,Open,1160.71
+I001551,M00696,2025-06-14,Compliance Exception,High,Human Error,Closed,104.92
+I001552,M00392,2025-12-09,Transaction Processing Failure,Low,Human Error,Closed,438.26
+I001553,M00798,2025-09-20,Fraud Alert,Low,Process Gap,Open,277.06
+I001554,M00201,2025-08-30,Service Disruption,Low,Human Error,Closed,1978.72
+I001555,M00751,2025-09-03,Transaction Processing Failure,Medium,Process Gap,Closed,305.35
+I001556,M00319,2025-10-14,Data Quality Issue,Low,Control Weakness,In Progress,702.13
+I001557,M00460,2025-09-12,Compliance Exception,Medium,Data Issue,Closed,119.4
+I001558,M00738,2025-07-23,Policy Breach,Low,System Failure,Open,53.11
+I001559,M00300,2025-04-16,Policy Breach,Medium,Human Error,In Progress,1288.98
+I001560,M00089,2025-04-10,Service Disruption,Critical,Human Error,In Progress,912.22
+I001561,M00191,2025-03-26,Fraud Alert,Medium,External Threat,Closed,202.2
+I001562,M00063,2025-06-21,Compliance Exception,Low,Control Weakness,Closed,814.36
+I001563,M00234,2025-12-31,Data Quality Issue,Medium,Data Issue,Closed,120.73
+I001564,M00407,2025-03-30,Fraud Alert,Low,Process Gap,In Progress,163.81
+I001565,M00004,2025-12-29,Data Quality Issue,Medium,Data Issue,Closed,452.44
+I001566,M00356,2025-07-16,Policy Breach,Low,Process Gap,In Progress,61.4
+I001567,M00021,2025-05-30,Service Disruption,Critical,Human Error,In Progress,182.89
+I001568,M00882,2025-06-21,Compliance Exception,Medium,External Threat,Closed,31.2
+I001569,M00577,2025-02-02,Transaction Processing Failure,Low,Data Issue,Open,251.18
+I001570,M00688,2025-04-29,Transaction Processing Failure,Low,Control Weakness,Open,24.04
+I001571,M00181,2025-08-07,Data Quality Issue,High,Data Issue,In Progress,1347.98
+I001572,M00030,2025-12-25,Data Quality Issue,Medium,Human Error,In Progress,86.15
+I001573,M00740,2025-10-03,Fraud Alert,Medium,Control Weakness,In Progress,75.21
+I001574,M00386,2025-05-11,Data Quality Issue,Critical,Process Gap,Closed,1852.81
+I001575,M00358,2025-02-15,Compliance Exception,Low,Data Issue,Closed,200.72
+I001576,M00484,2025-11-03,Service Disruption,High,Process Gap,Open,1174.49
+I001577,M00148,2025-12-04,Service Disruption,Medium,Data Issue,Closed,929.74
+I001578,M00727,2025-02-05,Policy Breach,High,Process Gap,In Progress,1275.95
+I001579,M00881,2025-03-19,Service Disruption,High,Data Issue,In Progress,2987.25
+I001580,M00857,2025-10-03,Data Quality Issue,Medium,Human Error,In Progress,161.52
+I001581,M00924,2025-09-18,Transaction Processing Failure,Low,Data Issue,Closed,59.89
+I001582,M00384,2025-11-28,Compliance Exception,Medium,System Failure,Closed,104.82
+I001583,M00355,2025-12-25,Fraud Alert,Low,Human Error,Open,1035.76
+I001584,M00068,2025-09-26,Compliance Exception,Low,External Threat,Open,1385.8
+I001585,M00956,2025-09-04,Service Disruption,High,Process Gap,In Progress,1402.21
+I001586,M00263,2025-01-09,Service Disruption,High,Human Error,Open,521.19
+I001587,M00936,2025-03-02,Data Quality Issue,Medium,Control Weakness,Open,372.95
+I001588,M00579,2025-06-03,Data Quality Issue,High,Data Issue,In Progress,32.34
+I001589,M00850,2025-08-02,Service Disruption,High,Human Error,Closed,107.97
+I001590,M00766,2025-10-01,Policy Breach,Medium,Process Gap,Open,3879.23
+I001591,M00603,2025-10-30,Fraud Alert,High,Control Weakness,Open,1472.64
+I001592,M00542,2025-07-10,Fraud Alert,Critical,Human Error,Closed,1065.08
+I001593,M00771,2025-07-05,Fraud Alert,Critical,Human Error,In Progress,725.71
+I001594,M00265,2025-03-20,Transaction Processing Failure,High,System Failure,Closed,475.04
+I001595,M00586,2025-07-24,Data Quality Issue,High,Human Error,In Progress,527.96
+I001596,M00425,2025-07-06,Policy Breach,Medium,Process Gap,Closed,644.16
+I001597,M00842,2025-11-15,Transaction Processing Failure,Medium,Process Gap,In Progress,142.59
+I001598,M00407,2025-02-15,Fraud Alert,High,System Failure,Closed,305.09
+I001599,M00179,2025-05-05,Service Disruption,Critical,Control Weakness,Closed,380.32
+I001600,M00271,2025-04-21,Data Quality Issue,High,System Failure,Closed,576.09
+I001601,M00465,2025-02-24,Fraud Alert,Low,External Threat,In Progress,288.45
+I001602,M00660,2025-03-30,Fraud Alert,High,External Threat,Open,2091.39
+I001603,M00950,2025-01-20,Policy Breach,Critical,External Threat,In Progress,169.47
+I001604,M00563,2025-11-28,Policy Breach,Low,Process Gap,In Progress,459.64
+I001605,M00660,2025-11-26,Fraud Alert,Medium,Control Weakness,Closed,1072.93
+I001606,M00749,2025-10-07,Transaction Processing Failure,High,Process Gap,Open,1727.1
+I001607,M00113,2025-07-27,Transaction Processing Failure,High,Human Error,In Progress,149.0
+I001608,M00181,2025-11-09,Data Quality Issue,High,External Threat,Closed,814.29
+I001609,M00361,2025-01-14,Fraud Alert,Low,Data Issue,Open,878.25
+I001610,M00770,2025-03-04,Policy Breach,Medium,Process Gap,Closed,120.71
+I001611,M00585,2025-02-01,Fraud Alert,Low,External Threat,In Progress,810.73
+I001612,M00663,2025-05-02,Fraud Alert,High,External Threat,Open,1453.58
+I001613,M00872,2025-05-07,Service Disruption,Low,Data Issue,In Progress,996.62
+I001614,M00238,2025-12-23,Transaction Processing Failure,Medium,Data Issue,Closed,611.86
+I001615,M00401,2025-11-24,Fraud Alert,Low,Human Error,In Progress,198.06
+I001616,M00707,2025-02-25,Compliance Exception,High,External Threat,Open,404.89
+I001617,M00439,2025-04-25,Data Quality Issue,Low,System Failure,Closed,104.85
+I001618,M00626,2025-05-03,Compliance Exception,Low,Process Gap,Closed,995.07
+I001619,M00114,2025-05-25,Policy Breach,Medium,System Failure,Closed,174.64
+I001620,M00246,2025-01-13,Transaction Processing Failure,Medium,Human Error,In Progress,869.49
+I001621,M00159,2025-12-18,Fraud Alert,Medium,Data Issue,In Progress,110.33
+I001622,M00324,2025-11-28,Compliance Exception,Medium,Human Error,In Progress,92.09
+I001623,M00875,2025-06-17,Compliance Exception,High,Process Gap,Closed,418.63
+I001624,M00341,2025-07-12,Fraud Alert,Medium,Process Gap,In Progress,141.81
+I001625,M00288,2025-08-18,Transaction Processing Failure,Medium,System Failure,In Progress,201.08
+I001626,M00614,2025-12-28,Compliance Exception,Medium,Control Weakness,Closed,1174.34
+I001627,M00751,2025-09-30,Compliance Exception,High,Process Gap,Closed,2488.61
+I001628,M00244,2025-11-09,Data Quality Issue,High,Human Error,In Progress,29.92
+I001629,M00442,2025-03-16,Service Disruption,Medium,Human Error,In Progress,348.06
+I001630,M00379,2025-01-15,Service Disruption,Medium,Data Issue,Closed,2835.68
+I001631,M00998,2025-03-28,Data Quality Issue,High,Human Error,In Progress,587.79
+I001632,M00067,2025-03-06,Fraud Alert,Medium,Data Issue,Closed,413.38
+I001633,M00836,2025-06-13,Service Disruption,Low,Process Gap,Closed,560.81
+I001634,M00579,2025-01-13,Service Disruption,Medium,Control Weakness,Closed,511.66
+I001635,M00756,2025-08-25,Compliance Exception,Medium,System Failure,Closed,141.38
+I001636,M00275,2025-11-03,Service Disruption,Medium,Data Issue,Open,821.95
+I001637,M00930,2025-08-26,Service Disruption,Medium,Data Issue,Closed,368.38
+I001638,M00977,2025-11-20,Fraud Alert,Medium,System Failure,Closed,322.41
+I001639,M00600,2025-06-30,Transaction Processing Failure,Low,Data Issue,Closed,600.0
+I001640,M00218,2025-06-04,Data Quality Issue,High,Data Issue,In Progress,152.99
+I001641,M00633,2025-10-22,Data Quality Issue,Low,Control Weakness,Closed,506.14
+I001642,M00768,2025-09-02,Data Quality Issue,High,External Threat,Closed,152.39
+I001643,M00411,2025-06-02,Fraud Alert,Medium,System Failure,In Progress,88.31
+I001644,M00036,2025-09-27,Compliance Exception,High,Human Error,Open,46.7
+I001645,M00182,2025-02-26,Service Disruption,Low,External Threat,Open,730.73
+I001646,M00829,2025-07-28,Transaction Processing Failure,Medium,Control Weakness,In Progress,4031.8
+I001647,M00141,2025-04-06,Data Quality Issue,Medium,Human Error,Closed,392.65
+I001648,M00785,2025-07-27,Service Disruption,High,External Threat,Closed,230.81
+I001649,M00610,2025-01-20,Data Quality Issue,Critical,Process Gap,Closed,350.22
+I001650,M00048,2025-04-10,Service Disruption,Low,Control Weakness,Closed,249.39
+I001651,M00812,2025-11-10,Compliance Exception,Medium,Human Error,Closed,40.05
+I001652,M00160,2025-02-12,Policy Breach,Medium,Control Weakness,Closed,1102.86
+I001653,M00887,2025-05-16,Policy Breach,Medium,Human Error,In Progress,2950.07
+I001654,M00182,2025-02-10,Transaction Processing Failure,Low,Control Weakness,Closed,303.8
+I001655,M00570,2025-04-02,Compliance Exception,Medium,Control Weakness,In Progress,1429.52
+I001656,M00674,2025-12-31,Transaction Processing Failure,High,Data Issue,Closed,800.81
+I001657,M00851,2025-05-03,Policy Breach,Low,Process Gap,Open,713.84
+I001658,M00730,2025-06-14,Policy Breach,Medium,Process Gap,Closed,608.5
+I001659,M00371,2025-05-06,Compliance Exception,Critical,External Threat,Closed,435.08
+I001660,M00235,2025-07-20,Data Quality Issue,Medium,Control Weakness,In Progress,275.03
+I001661,M00432,2025-02-28,Data Quality Issue,High,Process Gap,Closed,48.74
+I001662,M00960,2025-01-03,Service Disruption,Low,External Threat,Closed,31.65
+I001663,M00279,2025-06-18,Data Quality Issue,High,System Failure,Open,39.24
+I001664,M00468,2025-09-13,Compliance Exception,High,Data Issue,Open,975.69
+I001665,M00216,2025-11-09,Data Quality Issue,Low,External Threat,Closed,190.71
+I001666,M00235,2025-06-09,Policy Breach,High,Process Gap,In Progress,217.41
+I001667,M00058,2025-02-15,Policy Breach,Medium,Data Issue,Closed,15.97
+I001668,M00249,2025-11-17,Service Disruption,Medium,Human Error,Open,341.08
+I001669,M00502,2025-09-27,Policy Breach,Medium,Process Gap,Open,1003.69
+I001670,M00964,2025-02-12,Data Quality Issue,High,Control Weakness,Closed,764.95
+I001671,M00365,2025-03-10,Transaction Processing Failure,High,Data Issue,Closed,4639.42
+I001672,M00507,2025-12-02,Policy Breach,High,System Failure,Open,1482.48
+I001673,M00893,2025-11-28,Fraud Alert,Low,External Threat,In Progress,5229.31
+I001674,M00319,2025-07-06,Data Quality Issue,Medium,External Threat,In Progress,2828.02
+I001675,M00325,2025-06-13,Policy Breach,Medium,External Threat,In Progress,269.91
+I001676,M00977,2025-04-07,Transaction Processing Failure,Critical,Control Weakness,In Progress,1513.9
+I001677,M00410,2025-02-08,Compliance Exception,High,System Failure,Closed,100.87
+I001678,M00691,2025-02-20,Compliance Exception,Medium,Data Issue,In Progress,2046.19
+I001679,M00619,2025-12-16,Transaction Processing Failure,Medium,Process Gap,Closed,783.79
+I001680,M00016,2025-08-07,Policy Breach,High,Human Error,Closed,110.38
+I001681,M00852,2025-10-29,Service Disruption,Medium,Human Error,In Progress,403.84
+I001682,M00698,2025-11-28,Fraud Alert,High,Process Gap,Closed,993.18
+I001683,M00279,2025-03-11,Service Disruption,High,System Failure,In Progress,992.3
+I001684,M00299,2025-01-04,Data Quality Issue,Low,Process Gap,Closed,953.7
+I001685,M00125,2025-08-24,Compliance Exception,Medium,System Failure,Closed,497.25
+I001686,M00581,2025-12-11,Service Disruption,Critical,Control Weakness,Closed,628.43
+I001687,M00501,2025-07-29,Policy Breach,Low,Process Gap,Closed,82.18
+I001688,M00531,2025-04-30,Service Disruption,Medium,External Threat,In Progress,181.37
+I001689,M00269,2025-05-12,Service Disruption,High,System Failure,Closed,124.16
+I001690,M00116,2025-01-06,Fraud Alert,Medium,External Threat,In Progress,659.5
+I001691,M00731,2025-07-06,Transaction Processing Failure,Medium,Process Gap,In Progress,474.54
+I001692,M00567,2025-07-28,Policy Breach,High,Process Gap,Closed,124.84
+I001693,M00163,2025-03-18,Data Quality Issue,Low,Process Gap,Closed,232.69
+I001694,M00586,2025-08-31,Compliance Exception,Low,Data Issue,Open,917.87
+I001695,M00053,2025-04-14,Compliance Exception,Low,Data Issue,Closed,826.18
+I001696,M00025,2025-05-29,Transaction Processing Failure,Low,Data Issue,Open,258.05
+I001697,M00183,2025-10-20,Policy Breach,Medium,Process Gap,Closed,540.3
+I001698,M00612,2025-09-25,Transaction Processing Failure,High,Data Issue,Closed,570.73
+I001699,M00596,2025-06-04,Transaction Processing Failure,Medium,Control Weakness,Closed,3651.73
+I001700,M00414,2025-11-23,Transaction Processing Failure,Low,Human Error,Closed,78.54
+I001701,M00996,2025-08-17,Policy Breach,Medium,Human Error,In Progress,1457.03
+I001702,M00590,2025-07-10,Transaction Processing Failure,Medium,Human Error,Closed,297.57
+I001703,M00475,2025-10-10,Service Disruption,Critical,Control Weakness,Closed,152.2
+I001704,M00921,2025-05-04,Compliance Exception,Medium,Control Weakness,In Progress,350.24
+I001705,M00514,2025-10-11,Transaction Processing Failure,Low,Process Gap,In Progress,113.37
+I001706,M00855,2025-07-01,Policy Breach,Medium,Human Error,In Progress,625.26
+I001707,M00239,2025-11-18,Transaction Processing Failure,Medium,Data Issue,Closed,81.36
+I001708,M00046,2025-11-28,Data Quality Issue,Medium,Data Issue,Closed,458.75
+I001709,M00462,2025-12-09,Compliance Exception,Low,Data Issue,Closed,5187.41
+I001710,M00924,2025-07-14,Transaction Processing Failure,Low,External Threat,In Progress,129.97
+I001711,M00313,2025-07-19,Data Quality Issue,Medium,External Threat,Closed,2479.41
+I001712,M00369,2025-10-13,Service Disruption,High,Control Weakness,In Progress,112.19
+I001713,M00513,2025-03-14,Transaction Processing Failure,Low,Process Gap,Closed,1037.78
+I001714,M00574,2025-03-07,Policy Breach,Critical,External Threat,In Progress,205.79
+I001715,M00753,2025-08-31,Service Disruption,Critical,Control Weakness,Open,38.56
+I001716,M00379,2025-11-24,Policy Breach,Low,Control Weakness,Closed,136.98
+I001717,M00914,2025-06-24,Compliance Exception,Medium,System Failure,Open,2004.53
+I001718,M00521,2025-08-15,Compliance Exception,Medium,Process Gap,In Progress,3102.1
+I001719,M00913,2025-11-25,Fraud Alert,Medium,External Threat,In Progress,95.06
+I001720,M00961,2025-06-25,Fraud Alert,Medium,Data Issue,Open,948.33
+I001721,M00746,2025-03-11,Compliance Exception,High,Human Error,Closed,3314.75
+I001722,M00926,2025-05-28,Policy Breach,Critical,Human Error,Open,223.45
+I001723,M00786,2025-05-19,Fraud Alert,High,Process Gap,Closed,26.78
+I001724,M00471,2025-08-29,Service Disruption,High,Data Issue,Open,2604.77
+I001725,M00320,2025-07-27,Fraud Alert,Medium,Data Issue,In Progress,337.05
+I001726,M00288,2025-12-20,Fraud Alert,Medium,External Threat,Open,874.15
+I001727,M00372,2025-10-03,Service Disruption,Medium,Control Weakness,Closed,1194.69
+I001728,M00689,2025-03-10,Transaction Processing Failure,Medium,Data Issue,Open,492.56
+I001729,M00833,2025-06-11,Fraud Alert,Medium,External Threat,Open,2019.56
+I001730,M00189,2025-07-20,Data Quality Issue,High,System Failure,Open,69.49
+I001731,M00247,2025-09-26,Transaction Processing Failure,Low,Data Issue,In Progress,362.75
+I001732,M00077,2025-04-10,Data Quality Issue,Low,System Failure,Closed,3027.75
+I001733,M00644,2025-08-05,Service Disruption,Medium,Process Gap,In Progress,519.68
+I001734,M00306,2025-03-01,Policy Breach,Medium,Human Error,Closed,461.65
+I001735,M00596,2025-03-19,Fraud Alert,Low,Process Gap,Closed,532.02
+I001736,M00128,2025-04-25,Service Disruption,High,External Threat,Closed,337.44
+I001737,M00470,2025-05-13,Service Disruption,High,Human Error,Open,1666.45
+I001738,M00249,2025-08-08,Data Quality Issue,Medium,Process Gap,Closed,105.36
+I001739,M00774,2025-01-05,Fraud Alert,High,Control Weakness,Closed,228.48
+I001740,M00589,2025-11-13,Policy Breach,Low,Process Gap,Closed,284.78
+I001741,M00125,2025-05-21,Policy Breach,Medium,Data Issue,Closed,1168.65
+I001742,M00343,2025-10-13,Policy Breach,Medium,System Failure,Closed,168.91
+I001743,M00673,2025-08-30,Transaction Processing Failure,Medium,Human Error,Closed,290.59
+I001744,M00420,2025-08-02,Compliance Exception,High,System Failure,Closed,39.02
+I001745,M00520,2025-09-12,Service Disruption,Medium,System Failure,Closed,682.72
+I001746,M00203,2025-08-29,Fraud Alert,High,Data Issue,Open,44.69
+I001747,M00330,2025-02-19,Data Quality Issue,Medium,Data Issue,Closed,127.54
+I001748,M00707,2025-01-30,Transaction Processing Failure,Medium,System Failure,Closed,246.11
+I001749,M00543,2025-02-18,Data Quality Issue,Critical,External Threat,Closed,525.06
+I001750,M00888,2025-05-15,Policy Breach,Medium,System Failure,Closed,852.78
+I001751,M00089,2025-06-21,Policy Breach,Medium,External Threat,In Progress,48.71
+I001752,M00166,2025-04-03,Compliance Exception,Medium,Process Gap,In Progress,423.16
+I001753,M00053,2025-07-12,Service Disruption,Low,Process Gap,Closed,954.48
+I001754,M00511,2025-12-11,Policy Breach,Medium,System Failure,In Progress,554.91
+I001755,M00824,2025-04-02,Service Disruption,Medium,Data Issue,Closed,950.41
+I001756,M00905,2025-03-07,Transaction Processing Failure,Medium,Control Weakness,In Progress,187.6
+I001757,M00107,2025-02-10,Transaction Processing Failure,Medium,Human Error,Closed,88.9
+I001758,M00866,2025-06-21,Data Quality Issue,Medium,External Threat,Closed,758.52
+I001759,M00607,2025-12-09,Policy Breach,High,Process Gap,In Progress,30.76
+I001760,M00926,2025-06-25,Service Disruption,High,Data Issue,Closed,5421.83
+I001761,M00321,2025-12-07,Service Disruption,High,System Failure,In Progress,1142.66
+I001762,M00675,2025-05-14,Compliance Exception,Medium,External Threat,Closed,105.03
+I001763,M00896,2025-10-28,Policy Breach,High,Control Weakness,Open,727.68
+I001764,M00141,2025-09-24,Transaction Processing Failure,Low,System Failure,Closed,954.89
+I001765,M00073,2025-12-12,Compliance Exception,Medium,Process Gap,Closed,204.06
+I001766,M00021,2025-10-14,Compliance Exception,Low,System Failure,Closed,279.08
+I001767,M00549,2025-08-14,Fraud Alert,High,Data Issue,In Progress,475.89
+I001768,M00457,2025-12-02,Fraud Alert,Critical,External Threat,Closed,503.89
+I001769,M00608,2025-07-17,Data Quality Issue,Critical,System Failure,In Progress,170.76
+I001770,M00794,2025-12-14,Policy Breach,Low,System Failure,Open,1466.59
+I001771,M00827,2025-03-07,Service Disruption,Medium,Data Issue,In Progress,149.2
+I001772,M00879,2025-01-29,Data Quality Issue,Critical,Data Issue,Closed,135.65
+I001773,M00535,2025-10-28,Data Quality Issue,Low,External Threat,In Progress,4229.91
+I001774,M00940,2025-04-18,Fraud Alert,Medium,Data Issue,In Progress,993.18
+I001775,M00705,2025-03-08,Data Quality Issue,Medium,Process Gap,In Progress,809.4
+I001776,M00915,2025-02-04,Compliance Exception,Low,System Failure,Closed,701.8
+I001777,M00072,2025-12-18,Service Disruption,Medium,Human Error,Closed,73.29
+I001778,M00757,2025-12-22,Service Disruption,Low,System Failure,Closed,290.31
+I001779,M00573,2025-11-28,Transaction Processing Failure,Low,Data Issue,In Progress,452.5
+I001780,M00876,2025-09-02,Service Disruption,High,Data Issue,In Progress,252.61
+I001781,M00729,2025-12-10,Compliance Exception,Low,Control Weakness,Closed,1680.83
+I001782,M00649,2025-05-08,Transaction Processing Failure,High,External Threat,Closed,29.1
+I001783,M00582,2025-10-12,Transaction Processing Failure,Medium,Data Issue,Open,1995.73
+I001784,M00241,2025-10-30,Policy Breach,High,Data Issue,In Progress,188.12
+I001785,M00903,2025-04-19,Transaction Processing Failure,Low,Human Error,Open,44.12
+I001786,M00680,2025-01-27,Transaction Processing Failure,Medium,Data Issue,Closed,186.03
+I001787,M00398,2025-10-27,Transaction Processing Failure,Critical,Process Gap,Open,921.11
+I001788,M00691,2025-07-27,Service Disruption,Critical,Human Error,Closed,1268.78
+I001789,M00500,2025-09-05,Policy Breach,Medium,External Threat,In Progress,1367.58
+I001790,M00339,2025-02-11,Service Disruption,High,System Failure,Closed,84.14
+I001791,M00844,2025-01-28,Fraud Alert,Medium,Control Weakness,Open,580.59
+I001792,M00463,2025-06-24,Compliance Exception,Medium,External Threat,Closed,229.21
+I001793,M00604,2025-03-21,Compliance Exception,Low,Process Gap,In Progress,12974.76
+I001794,M00347,2025-07-30,Policy Breach,Medium,Process Gap,Closed,375.92
+I001795,M00764,2025-01-25,Service Disruption,High,External Threat,Closed,1251.09
+I001796,M00409,2025-02-19,Compliance Exception,Medium,Control Weakness,Closed,841.65
+I001797,M00392,2025-07-04,Transaction Processing Failure,High,System Failure,Closed,277.86
+I001798,M00289,2025-09-24,Compliance Exception,Medium,External Threat,Closed,607.21
+I001799,M00972,2025-07-07,Transaction Processing Failure,Low,Control Weakness,In Progress,98.41
+I001800,M00899,2025-07-05,Policy Breach,Medium,System Failure,In Progress,405.42

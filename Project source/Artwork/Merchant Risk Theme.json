@@ -1,0 +1,23 @@
+{
+  "name": "Merchant Risk",
+  "dataColors": ["#007F86", "#12304A", "#D88724", "#4C9F9A", "#6585A0", "#B64A42", "#78919E", "#A9C9C6"],
+  "background": "#FFFFFF",
+  "foreground": "#12304A",
+  "tableAccent": "#007F86",
+  "good": "#007F86",
+  "neutral": "#D88724",
+  "bad": "#B64A42",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#12304A"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#12304A"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#12304A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#516779"}
+  },
+  "visualStyles": {
+    "cardVisual": {
+      "*": {
+        "value": [{"labelDisplayUnits": 1, "fontFamily": "Segoe UI Semibold", "fontColor": {"solid": {"color": "#12304A"}}}]
+      }
+    }
+  }
+}

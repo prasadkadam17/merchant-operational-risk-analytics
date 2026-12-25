@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<rect width="1200" height="320" rx="18" fill="#12304A"/>
+<g fill="none" stroke="#417489" opacity=".7"><circle cx="1010" cy="150" r="115"/><circle cx="1010" cy="150" r="85"/><circle cx="1010" cy="150" r="53"/><path d="M850 150 H1170 M1010 5 V295"/></g>
+<path d="M840 228 L903 175 L960 192 L1024 103 L1095 127 L1158 66" fill="none" stroke="#45D1C5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1024" cy="103" r="8" fill="#F6B65C"/>
+<text x="54" y="68" fill="#45D1C5" font-family="Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="3">POWER BI  /  PORTFOLIO PROJECT</text>
+<text x="52" y="141" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="600">Merchant &amp; Operational</text>
+<text x="52" y="197" fill="#FFFFFF" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="600">Risk Analytics</text>
+<text x="54" y="259" fill="#C5DDE5" font-family="Segoe UI,Arial,sans-serif" font-size="20">Risk monitoring  •  Incidents  •  Remediation</text>
+<rect y="312" width="1200" height="8" fill="#24B5AC"/>
+</svg>

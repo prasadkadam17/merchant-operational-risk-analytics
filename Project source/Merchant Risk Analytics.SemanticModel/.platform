@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Merchant Risk Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e8d64ec7-4758-4da4-93c1-695a15ffaa18"
+  }
+}

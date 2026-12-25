@@ -1,0 +1,1001 @@
+merchant_id,merchant_name,region,industry,onboarding_date,risk_category,annual_volume_usd,merchant_status
+M00001,Merchant 0001,Latin America,E-commerce,2023-02-19,Medium,416884.6,Active
+M00002,Merchant 0002,Middle East & Africa,Food Services,2024-10-02,High,118629.14,Active
+M00003,Merchant 0003,Asia Pacific,Hospitality,2021-11-25,Low,173864.35,Active
+M00004,Merchant 0004,Middle East & Africa,E-commerce,2022-02-14,Low,235331.58,Active
+M00005,Merchant 0005,Europe,Healthcare,2021-10-25,Medium,82377.73,Suspended
+M00006,Merchant 0006,Latin America,Healthcare,2024-11-02,High,114446.92,Active
+M00007,Merchant 0007,Asia Pacific,Travel,2024-08-31,Low,1385605.24,Under Review
+M00008,Merchant 0008,Latin America,Entertainment,2022-10-29,Low,301335.46,Active
+M00009,Merchant 0009,Latin America,E-commerce,2022-08-18,Low,311948.31,Active
+M00010,Merchant 0010,Europe,Healthcare,2024-06-14,Medium,280170.68,Active
+M00011,Merchant 0011,Middle East & Africa,Hospitality,2025-06-05,Medium,389036.63,Active
+M00012,Merchant 0012,Europe,Food Services,2021-01-14,Low,217318.52,Active
+M00013,Merchant 0013,Europe,Food Services,2023-09-28,Medium,85915.72,Active
+M00014,Merchant 0014,Asia Pacific,E-commerce,2024-04-18,Low,428599.57,Active
+M00015,Merchant 0015,Asia Pacific,Healthcare,2023-10-15,Medium,331448.12,Active
+M00016,Merchant 0016,Asia Pacific,Hospitality,2023-02-26,Low,383838.01,Active
+M00017,Merchant 0017,North America,Travel,2025-01-19,Medium,267576.49,Active
+M00018,Merchant 0018,North America,Retail,2023-09-30,Medium,190715.81,Active
+M00019,Merchant 0019,Asia Pacific,Food Services,2022-08-02,Low,113203.93,Active
+M00020,Merchant 0020,North America,Healthcare,2023-04-12,Medium,101782.93,Active
+M00021,Merchant 0021,Asia Pacific,Healthcare,2023-06-12,Low,147489.83,Active
+M00022,Merchant 0022,Asia Pacific,Healthcare,2022-10-14,Medium,38287.84,Active
+M00023,Merchant 0023,Europe,Entertainment,2023-06-11,High,111506.42,Under Review
+M00024,Merchant 0024,Latin America,Travel,2024-07-14,Medium,63983.62,Active
+M00025,Merchant 0025,Asia Pacific,Entertainment,2021-08-18,Low,28931.31,Active
+M00026,Merchant 0026,Asia Pacific,E-commerce,2021-11-15,Medium,38328.24,Active
+M00027,Merchant 0027,Latin America,E-commerce,2022-07-10,Medium,807565.05,Active
+M00028,Merchant 0028,Latin America,Food Services,2023-01-19,Low,202804.29,Active
+M00029,Merchant 0029,Latin America,Travel,2024-05-04,Low,49574.75,Active
+M00030,Merchant 0030,North America,Entertainment,2023-11-12,High,41081.53,Active
+M00031,Merchant 0031,North America,Entertainment,2023-01-23,Low,222685.08,Active
+M00032,Merchant 0032,Asia Pacific,Healthcare,2023-06-03,Low,246325.58,Active
+M00033,Merchant 0033,Middle East & Africa,Travel,2025-09-13,Low,107435.16,Active
+M00034,Merchant 0034,Europe,Hospitality,2025-01-27,Low,190431.64,Active
+M00035,Merchant 0035,Europe,Retail,2024-04-13,Medium,154232.65,Active
+M00036,Merchant 0036,Latin America,Hospitality,2021-07-13,Medium,98785.33,Active
+M00037,Merchant 0037,North America,E-commerce,2023-09-12,Low,71583.03,Active
+M00038,Merchant 0038,Europe,Travel,2025-09-12,Low,239175.04,Active
+M00039,Merchant 0039,Middle East & Africa,Entertainment,2021-11-22,Low,103261.15,Active
+M00040,Merchant 0040,North America,Travel,2025-05-25,High,789449.59,Active
+M00041,Merchant 0041,North America,E-commerce,2023-04-26,High,202679.77,Active
+M00042,Merchant 0042,Europe,Entertainment,2021-06-20,Low,755969.26,Active
+M00043,Merchant 0043,Middle East & Africa,Travel,2021-02-27,High,912246.69,Active
+M00044,Merchant 0044,North America,Hospitality,2023-12-15,Low,53796.0,Active
+M00045,Merchant 0045,Europe,Entertainment,2023-06-18,Medium,138213.81,Active
+M00046,Merchant 0046,Asia Pacific,Travel,2021-08-26,Low,309879.5,Active
+M00047,Merchant 0047,Middle East & Africa,Healthcare,2024-10-11,Low,67632.75,Active
+M00048,Merchant 0048,Asia Pacific,Retail,2024-08-23,Medium,167817.35,Active
+M00049,Merchant 0049,North America,Hospitality,2025-10-18,High,443635.17,Active
+M00050,Merchant 0050,Europe,E-commerce,2022-05-31,High,81150.23,Active
+M00051,Merchant 0051,North America,Healthcare,2025-02-22,Medium,178169.35,Active
+M00052,Merchant 0052,North America,Travel,2023-12-09,High,69338.57,Active
+M00053,Merchant 0053,Latin America,Food Services,2025-03-05,Low,543537.3,Active
+M00054,Merchant 0054,North America,E-commerce,2022-02-23,Medium,138321.24,Active
+M00055,Merchant 0055,Latin America,Healthcare,2022-06-06,Medium,67720.16,Active
+M00056,Merchant 0056,Asia Pacific,Travel,2023-03-29,Medium,1368529.16,Active
+M00057,Merchant 0057,Middle East & Africa,Food Services,2025-09-23,Medium,50434.63,Active
+M00058,Merchant 0058,North America,Travel,2025-01-24,Low,60666.26,Active
+M00059,Merchant 0059,Asia Pacific,Travel,2021-10-08,High,142368.93,Active
+M00060,Merchant 0060,Europe,Healthcare,2021-04-10,Low,205288.15,Active
+M00061,Merchant 0061,Asia Pacific,Healthcare,2024-12-16,Medium,231366.06,Active
+M00062,Merchant 0062,Europe,Food Services,2025-03-13,High,223349.76,Active
+M00063,Merchant 0063,Europe,Travel,2024-03-02,Low,239389.34,Active
+M00064,Merchant 0064,Asia Pacific,Entertainment,2023-08-01,Low,53508.11,Active
+M00065,Merchant 0065,Asia Pacific,Entertainment,2024-05-25,Low,411448.23,Under Review
+M00066,Merchant 0066,North America,Hospitality,2024-12-14,High,211867.68,Active
+M00067,Merchant 0067,Latin America,Retail,2025-01-26,Medium,189579.27,Active
+M00068,Merchant 0068,Asia Pacific,Food Services,2022-11-25,Low,194174.48,Active
+M00069,Merchant 0069,Asia Pacific,E-commerce,2021-10-25,Low,915614.05,Active
+M00070,Merchant 0070,Asia Pacific,Food Services,2022-08-13,Low,153073.83,Active
+M00071,Merchant 0071,Latin America,Entertainment,2024-04-22,Low,920168.06,Active
+M00072,Merchant 0072,Middle East & Africa,Entertainment,2025-03-08,Low,252456.23,Active
+M00073,Merchant 0073,Latin America,Healthcare,2021-05-11,Low,437829.1,Active
+M00074,Merchant 0074,Europe,E-commerce,2025-03-30,Medium,174625.25,Active
+M00075,Merchant 0075,Latin America,Food Services,2023-11-12,Low,33791.34,Active
+M00076,Merchant 0076,North America,Travel,2024-12-12,High,737652.73,Active
+M00077,Merchant 0077,Middle East & Africa,Entertainment,2021-06-12,Medium,48215.69,Active
+M00078,Merchant 0078,Europe,Travel,2021-11-05,Medium,516748.74,Active
+M00079,Merchant 0079,Latin America,E-commerce,2024-08-02,Low,246197.73,Active
+M00080,Merchant 0080,Latin America,Retail,2025-08-04,Medium,293873.98,Active
+M00081,Merchant 0081,Asia Pacific,Healthcare,2024-08-04,Low,91955.16,Active
+M00082,Merchant 0082,Asia Pacific,Food Services,2025-06-06,Low,205746.66,Active
+M00083,Merchant 0083,Asia Pacific,Hospitality,2022-07-18,Low,238802.91,Under Review
+M00084,Merchant 0084,North America,Food Services,2022-11-21,Low,716014.39,Active
+M00085,Merchant 0085,Europe,Food Services,2024-01-08,High,164625.1,Suspended
+M00086,Merchant 0086,Asia Pacific,Food Services,2025-09-09,Medium,283258.87,Active
+M00087,Merchant 0087,North America,Retail,2023-05-11,Medium,102981.08,Active
+M00088,Merchant 0088,Asia Pacific,Food Services,2025-01-25,Low,46553.28,Active
+M00089,Merchant 0089,North America,Hospitality,2023-07-17,Low,214544.87,Active
+M00090,Merchant 0090,Middle East & Africa,Retail,2025-05-02,High,101541.61,Active
+M00091,Merchant 0091,Latin America,Entertainment,2021-02-13,Low,186883.64,Active
+M00092,Merchant 0092,Latin America,Entertainment,2021-02-22,High,80444.82,Active
+M00093,Merchant 0093,Middle East & Africa,Travel,2021-01-27,Medium,274077.79,Active
+M00094,Merchant 0094,Middle East & Africa,Travel,2021-04-03,Low,22179.85,Active
+M00095,Merchant 0095,Europe,Food Services,2022-03-17,Low,344356.9,Under Review
+M00096,Merchant 0096,North America,Food Services,2024-06-10,Medium,613960.66,Active
+M00097,Merchant 0097,North America,Retail,2024-06-09,Low,630069.8,Active
+M00098,Merchant 0098,Asia Pacific,E-commerce,2021-10-07,Medium,37029.25,Active
+M00099,Merchant 0099,North America,Healthcare,2023-07-30,Low,40856.39,Active
+M00100,Merchant 0100,Middle East & Africa,Retail,2021-03-18,Medium,142759.03,Active
+M00101,Merchant 0101,Europe,Retail,2024-10-18,Low,55840.1,Active
+M00102,Merchant 0102,North America,Travel,2024-02-20,Medium,226084.03,Active
+M00103,Merchant 0103,Asia Pacific,Hospitality,2023-01-24,High,473175.87,Active
+M00104,Merchant 0104,Asia Pacific,Travel,2021-09-25,High,142751.76,Active
+M00105,Merchant 0105,North America,Retail,2025-10-19,Low,191030.92,Active
+M00106,Merchant 0106,North America,Food Services,2024-01-05,Low,158599.46,Active
+M00107,Merchant 0107,Middle East & Africa,Travel,2025-09-05,Low,53242.69,Active
+M00108,Merchant 0108,Asia Pacific,E-commerce,2023-05-04,Low,491881.63,Active
+M00109,Merchant 0109,Asia Pacific,Healthcare,2023-09-12,Medium,195893.35,Active
+M00110,Merchant 0110,Latin America,Hospitality,2023-09-16,Medium,51951.29,Active
+M00111,Merchant 0111,Middle East & Africa,E-commerce,2024-12-25,Low,178353.03,Under Review
+M00112,Merchant 0112,Latin America,Food Services,2023-07-26,Low,74646.4,Active
+M00113,Merchant 0113,Europe,E-commerce,2021-03-16,Medium,316660.42,Active
+M00114,Merchant 0114,North America,Retail,2022-05-21,Low,256264.55,Active
+M00115,Merchant 0115,North America,Food Services,2025-06-14,Low,22229.78,Active
+M00116,Merchant 0116,North America,Healthcare,2021-10-04,Low,79262.45,Active
+M00117,Merchant 0117,Asia Pacific,Entertainment,2021-05-18,Low,251421.04,Active
+M00118,Merchant 0118,Middle East & Africa,Travel,2024-06-23,Medium,120894.87,Active
+M00119,Merchant 0119,Latin America,Travel,2024-09-23,Low,317529.5,Active
+M00120,Merchant 0120,Asia Pacific,Entertainment,2025-11-16,Medium,61688.36,Active
+M00121,Merchant 0121,Latin America,Retail,2023-06-25,High,104554.56,Active
+M00122,Merchant 0122,Asia Pacific,Retail,2023-02-20,Medium,778183.8,Active
+M00123,Merchant 0123,Europe,Entertainment,2025-08-21,Low,34004.25,Active
+M00124,Merchant 0124,North America,Entertainment,2023-11-22,Low,14849.77,Active
+M00125,Merchant 0125,Middle East & Africa,Food Services,2025-03-18,Low,136049.41,Active
+M00126,Merchant 0126,Latin America,Healthcare,2021-04-15,Medium,59365.23,Active
+M00127,Merchant 0127,Middle East & Africa,Food Services,2022-08-19,Low,218910.45,Active
+M00128,Merchant 0128,Asia Pacific,E-commerce,2025-06-26,Low,76609.2,Active
+M00129,Merchant 0129,Asia Pacific,E-commerce,2025-03-07,Low,66916.62,Active
+M00130,Merchant 0130,Asia Pacific,Healthcare,2024-02-10,High,75694.8,Active
+M00131,Merchant 0131,Europe,Retail,2023-12-31,Low,281652.11,Active
+M00132,Merchant 0132,Middle East & Africa,E-commerce,2021-01-14,Medium,211511.75,Active
+M00133,Merchant 0133,Latin America,Entertainment,2024-12-15,Medium,566906.68,Active
+M00134,Merchant 0134,Latin America,E-commerce,2024-07-21,High,51208.07,Active
+M00135,Merchant 0135,North America,Retail,2023-07-02,Medium,50180.68,Active
+M00136,Merchant 0136,Latin America,Hospitality,2025-10-12,Medium,47936.17,Active
+M00137,Merchant 0137,Middle East & Africa,Food Services,2024-02-21,Medium,31202.11,Active
+M00138,Merchant 0138,Europe,Entertainment,2023-06-01,Medium,366810.74,Active
+M00139,Merchant 0139,Europe,Hospitality,2021-05-14,High,582128.92,Active
+M00140,Merchant 0140,Latin America,Travel,2025-07-23,Medium,349034.65,Active
+M00141,Merchant 0141,Middle East & Africa,Retail,2022-10-27,Low,205926.81,Active
+M00142,Merchant 0142,North America,Retail,2025-04-07,Medium,45132.84,Active
+M00143,Merchant 0143,Middle East & Africa,Travel,2021-07-03,Low,104751.65,Active
+M00144,Merchant 0144,Latin America,Travel,2024-05-04,Low,260702.79,Active
+M00145,Merchant 0145,Latin America,Healthcare,2022-04-04,High,14577.28,Active
+M00146,Merchant 0146,Europe,Entertainment,2022-06-23,Medium,23462.58,Active
+M00147,Merchant 0147,Asia Pacific,Entertainment,2025-04-09,Low,290558.77,Active
+M00148,Merchant 0148,North America,Hospitality,2024-12-24,Medium,1267662.21,Active
+M00149,Merchant 0149,Asia Pacific,Retail,2021-08-03,Low,28834.52,Active
+M00150,Merchant 0150,Asia Pacific,Travel,2023-06-14,High,136738.72,Active
+M00151,Merchant 0151,Europe,Travel,2023-09-26,Low,68251.37,Active
+M00152,Merchant 0152,North America,E-commerce,2023-01-27,Low,29972.55,Active
+M00153,Merchant 0153,Middle East & Africa,Travel,2022-09-17,Low,29565.04,Active
+M00154,Merchant 0154,Middle East & Africa,Hospitality,2023-08-12,High,12522.17,Active
+M00155,Merchant 0155,North America,Hospitality,2025-03-19,Medium,375422.71,Active
+M00156,Merchant 0156,Europe,Retail,2022-05-25,High,247753.26,Active
+M00157,Merchant 0157,Latin America,E-commerce,2025-03-30,Medium,569050.81,Active
+M00158,Merchant 0158,Asia Pacific,Healthcare,2025-06-13,Medium,105302.51,Active
+M00159,Merchant 0159,Europe,Retail,2023-02-08,Medium,106428.24,Active
+M00160,Merchant 0160,Latin America,Retail,2021-03-06,Low,17123.77,Active
+M00161,Merchant 0161,North America,Travel,2023-10-27,Low,65175.82,Active
+M00162,Merchant 0162,North America,Retail,2021-04-02,Low,58057.33,Active
+M00163,Merchant 0163,Middle East & Africa,Healthcare,2023-03-20,Low,284517.19,Active
+M00164,Merchant 0164,Europe,Travel,2021-01-03,Low,328293.61,Active
+M00165,Merchant 0165,North America,E-commerce,2022-05-10,Low,34081.91,Active
+M00166,Merchant 0166,Asia Pacific,E-commerce,2025-02-23,Medium,147830.42,Active
+M00167,Merchant 0167,Middle East & Africa,E-commerce,2025-04-03,Low,701642.2,Active
+M00168,Merchant 0168,Latin America,E-commerce,2021-03-29,High,53128.25,Active
+M00169,Merchant 0169,Latin America,Retail,2022-07-29,Low,214946.35,Active
+M00170,Merchant 0170,North America,Food Services,2021-02-26,Low,32213.08,Active
+M00171,Merchant 0171,North America,E-commerce,2022-02-20,Low,25340.64,Active
+M00172,Merchant 0172,Asia Pacific,E-commerce,2024-01-20,Medium,272746.36,Active
+M00173,Merchant 0173,Europe,Travel,2022-03-24,Medium,58978.73,Active
+M00174,Merchant 0174,Middle East & Africa,Retail,2022-10-13,High,64805.75,Active
+M00175,Merchant 0175,North America,Healthcare,2022-06-18,Medium,307235.9,Active
+M00176,Merchant 0176,Europe,Entertainment,2021-02-23,Low,27347.73,Active
+M00177,Merchant 0177,Latin America,Food Services,2025-03-02,Low,917121.59,Active
+M00178,Merchant 0178,Latin America,Travel,2023-12-05,High,164728.37,Active
+M00179,Merchant 0179,North America,Travel,2024-11-30,Medium,44238.37,Active
+M00180,Merchant 0180,Asia Pacific,E-commerce,2025-11-23,Low,398002.41,Active
+M00181,Merchant 0181,North America,Entertainment,2023-01-18,High,55136.81,Active
+M00182,Merchant 0182,Asia Pacific,E-commerce,2023-12-07,Low,271365.48,Active
+M00183,Merchant 0183,North America,Retail,2021-04-04,Medium,469406.19,Active
+M00184,Merchant 0184,Asia Pacific,Healthcare,2024-01-05,Low,55066.74,Active
+M00185,Merchant 0185,Asia Pacific,Food Services,2024-10-05,Medium,142596.09,Suspended
+M00186,Merchant 0186,Asia Pacific,Entertainment,2023-07-16,Low,132975.04,Active
+M00187,Merchant 0187,Asia Pacific,Hospitality,2025-08-19,Low,222226.59,Active
+M00188,Merchant 0188,North America,E-commerce,2021-09-26,Medium,52081.81,Active
+M00189,Merchant 0189,Middle East & Africa,Entertainment,2025-11-06,Low,50915.39,Active
+M00190,Merchant 0190,Middle East & Africa,Healthcare,2025-05-01,Medium,167865.32,Active
+M00191,Merchant 0191,Latin America,Food Services,2023-08-20,Medium,775635.68,Active
+M00192,Merchant 0192,Latin America,Healthcare,2025-04-08,High,66546.35,Active
+M00193,Merchant 0193,Asia Pacific,Food Services,2023-04-01,Low,1093681.64,Active
+M00194,Merchant 0194,North America,Entertainment,2025-05-17,Medium,185545.95,Active
+M00195,Merchant 0195,Asia Pacific,Healthcare,2022-11-24,Medium,428908.06,Under Review
+M00196,Merchant 0196,Asia Pacific,Retail,2021-12-21,Low,167893.58,Active
+M00197,Merchant 0197,Europe,Travel,2022-07-09,Low,23459.55,Under Review
+M00198,Merchant 0198,Latin America,Travel,2021-06-28,Low,153520.4,Active
+M00199,Merchant 0199,Asia Pacific,Travel,2025-10-23,Low,108342.88,Active
+M00200,Merchant 0200,North America,Retail,2021-03-23,Low,59403.42,Under Review
+M00201,Merchant 0201,Latin America,E-commerce,2025-05-10,Medium,160762.07,Active
+M00202,Merchant 0202,North America,Hospitality,2025-04-28,Medium,203935.66,Suspended
+M00203,Merchant 0203,Europe,Entertainment,2023-11-26,High,217274.47,Active
+M00204,Merchant 0204,North America,Hospitality,2021-06-24,Medium,29614.14,Active
+M00205,Merchant 0205,Asia Pacific,Travel,2021-05-28,Low,119163.73,Active
+M00206,Merchant 0206,Europe,E-commerce,2024-08-16,Medium,262728.26,Active
+M00207,Merchant 0207,North America,Food Services,2021-02-24,Low,796733.97,Under Review
+M00208,Merchant 0208,Latin America,Travel,2025-06-02,Low,45387.12,Active
+M00209,Merchant 0209,Latin America,Travel,2024-03-17,Medium,283674.32,Active
+M00210,Merchant 0210,Asia Pacific,Retail,2025-03-13,Medium,684402.69,Active
+M00211,Merchant 0211,Europe,Travel,2022-06-18,Low,68390.88,Active
+M00212,Merchant 0212,North America,Hospitality,2023-07-21,Medium,1068936.6,Active
+M00213,Merchant 0213,Middle East & Africa,E-commerce,2022-10-13,Low,163736.99,Under Review
+M00214,Merchant 0214,North America,Food Services,2025-09-12,Low,221819.68,Active
+M00215,Merchant 0215,North America,Travel,2025-04-23,Low,386918.22,Under Review
+M00216,Merchant 0216,North America,Entertainment,2023-12-31,Low,540530.45,Active
+M00217,Merchant 0217,Latin America,Travel,2025-02-20,Low,238681.6,Active
+M00218,Merchant 0218,Middle East & Africa,Food Services,2021-10-03,Low,262374.81,Active
+M00219,Merchant 0219,Middle East & Africa,Hospitality,2021-04-13,Low,1533280.8,Active
+M00220,Merchant 0220,Latin America,Food Services,2022-01-17,Medium,185540.25,Active
+M00221,Merchant 0221,Latin America,Retail,2023-09-22,Medium,126016.47,Active
+M00222,Merchant 0222,Middle East & Africa,Food Services,2021-08-21,Low,122664.01,Active
+M00223,Merchant 0223,North America,Entertainment,2024-03-11,Low,57435.18,Active
+M00224,Merchant 0224,Europe,Healthcare,2023-12-16,Medium,253675.89,Under Review
+M00225,Merchant 0225,Asia Pacific,Travel,2021-06-13,Low,236661.58,Active
+M00226,Merchant 0226,Latin America,Hospitality,2025-05-26,Low,120256.26,Active
+M00227,Merchant 0227,Europe,Entertainment,2024-07-10,Low,606104.61,Active
+M00228,Merchant 0228,Europe,Travel,2024-07-19,Medium,183721.8,Under Review
+M00229,Merchant 0229,North America,Healthcare,2022-12-26,Low,107530.19,Active
+M00230,Merchant 0230,Europe,Food Services,2021-06-15,Low,318086.69,Active
+M00231,Merchant 0231,Europe,Retail,2025-05-17,Medium,688523.54,Active
+M00232,Merchant 0232,Europe,Food Services,2022-03-21,Medium,58627.25,Active
+M00233,Merchant 0233,Latin America,Retail,2022-05-20,Low,228633.45,Under Review
+M00234,Merchant 0234,Europe,Entertainment,2023-09-03,Low,19772.49,Under Review
+M00235,Merchant 0235,Latin America,Travel,2022-07-08,Medium,463023.12,Suspended
+M00236,Merchant 0236,Latin America,E-commerce,2024-05-18,Low,264384.86,Active
+M00237,Merchant 0237,Middle East & Africa,Healthcare,2022-10-15,High,364280.2,Active
+M00238,Merchant 0238,Asia Pacific,Food Services,2023-09-08,Low,327278.36,Active
+M00239,Merchant 0239,Middle East & Africa,Travel,2022-12-27,Low,280013.88,Active
+M00240,Merchant 0240,Middle East & Africa,Retail,2024-09-02,High,132711.31,Active
+M00241,Merchant 0241,Latin America,E-commerce,2024-06-13,Low,189064.29,Active
+M00242,Merchant 0242,Europe,E-commerce,2023-11-21,Low,139569.07,Active
+M00243,Merchant 0243,Europe,Entertainment,2023-10-25,Medium,153238.09,Active
+M00244,Merchant 0244,North America,Retail,2025-02-19,Medium,150639.35,Active
+M00245,Merchant 0245,North America,Hospitality,2023-03-23,Low,65324.47,Active
+M00246,Merchant 0246,Middle East & Africa,Hospitality,2024-01-21,Low,90528.04,Suspended
+M00247,Merchant 0247,Middle East & Africa,Retail,2023-11-26,Low,173150.51,Active
+M00248,Merchant 0248,Latin America,E-commerce,2021-07-21,Medium,34765.29,Active
+M00249,Merchant 0249,Asia Pacific,E-commerce,2022-03-15,Low,360386.47,Active
+M00250,Merchant 0250,Asia Pacific,Retail,2025-12-04,High,152195.56,Active
+M00251,Merchant 0251,North America,Entertainment,2022-07-31,Medium,503882.97,Active
+M00252,Merchant 0252,Europe,Hospitality,2024-04-25,Low,54320.79,Active
+M00253,Merchant 0253,Middle East & Africa,Food Services,2025-08-13,Medium,377082.83,Active
+M00254,Merchant 0254,Asia Pacific,Travel,2023-06-04,Medium,127971.49,Active
+M00255,Merchant 0255,Middle East & Africa,Retail,2022-08-10,High,231430.4,Active
+M00256,Merchant 0256,North America,Travel,2021-01-01,Low,76894.27,Active
+M00257,Merchant 0257,Europe,Healthcare,2024-09-06,Low,147495.66,Active
+M00258,Merchant 0258,Middle East & Africa,Travel,2025-01-21,Medium,125107.24,Active
+M00259,Merchant 0259,Asia Pacific,Hospitality,2023-09-10,Low,173113.83,Active
+M00260,Merchant 0260,Latin America,E-commerce,2024-09-12,Low,907814.19,Active
+M00261,Merchant 0261,Latin America,Travel,2024-03-13,Low,324520.64,Active
+M00262,Merchant 0262,Latin America,Travel,2021-11-12,Low,455975.98,Active
+M00263,Merchant 0263,Middle East & Africa,Retail,2025-11-13,High,327033.16,Active
+M00264,Merchant 0264,Latin America,Entertainment,2025-10-23,High,14032.45,Active
+M00265,Merchant 0265,Asia Pacific,Healthcare,2025-08-31,Low,36050.44,Active
+M00266,Merchant 0266,Europe,Hospitality,2025-01-31,Medium,986325.74,Active
+M00267,Merchant 0267,Middle East & Africa,Healthcare,2022-11-01,Low,144801.6,Active
+M00268,Merchant 0268,Asia Pacific,Retail,2025-01-27,Medium,75964.81,Active
+M00269,Merchant 0269,North America,E-commerce,2021-10-20,Low,382577.2,Active
+M00270,Merchant 0270,Europe,Hospitality,2021-01-02,Low,41093.8,Active
+M00271,Merchant 0271,Latin America,Travel,2025-02-20,Medium,752968.66,Active
+M00272,Merchant 0272,Middle East & Africa,E-commerce,2021-04-18,High,1125562.52,Active
+M00273,Merchant 0273,Europe,Healthcare,2021-02-18,Low,56484.35,Active
+M00274,Merchant 0274,Europe,E-commerce,2021-11-14,Low,146914.09,Active
+M00275,Merchant 0275,Europe,Hospitality,2022-03-16,Low,1593801.94,Active
+M00276,Merchant 0276,North America,Hospitality,2022-01-05,Medium,135136.86,Under Review
+M00277,Merchant 0277,Latin America,Retail,2021-04-02,Low,17157.94,Active
+M00278,Merchant 0278,North America,Entertainment,2024-09-19,Medium,591586.84,Active
+M00279,Merchant 0279,Asia Pacific,Retail,2022-01-13,High,337295.35,Under Review
+M00280,Merchant 0280,Asia Pacific,Entertainment,2024-12-22,Medium,93943.36,Suspended
+M00281,Merchant 0281,Asia Pacific,E-commerce,2022-06-06,Low,177460.89,Active
+M00282,Merchant 0282,Middle East & Africa,E-commerce,2021-08-19,Medium,287948.53,Active
+M00283,Merchant 0283,Latin America,Entertainment,2021-02-25,Low,876407.29,Active
+M00284,Merchant 0284,Asia Pacific,Food Services,2024-02-14,Low,107780.35,Under Review
+M00285,Merchant 0285,Latin America,Hospitality,2022-05-03,Low,741768.63,Active
+M00286,Merchant 0286,Asia Pacific,Hospitality,2023-09-25,Medium,86813.31,Active
+M00287,Merchant 0287,Asia Pacific,Retail,2022-07-05,Low,442119.87,Active
+M00288,Merchant 0288,North America,Food Services,2023-10-10,Low,154885.46,Active
+M00289,Merchant 0289,Middle East & Africa,Entertainment,2021-11-23,Medium,294653.3,Active
+M00290,Merchant 0290,Asia Pacific,Food Services,2022-12-08,High,236346.05,Active
+M00291,Merchant 0291,Latin America,Retail,2025-08-12,Low,234145.54,Active
+M00292,Merchant 0292,Latin America,Travel,2025-03-14,Medium,21718.02,Active
+M00293,Merchant 0293,Asia Pacific,Food Services,2025-08-13,Low,159016.98,Active
+M00294,Merchant 0294,Europe,Retail,2022-05-02,Medium,104919.23,Active
+M00295,Merchant 0295,Europe,E-commerce,2022-03-10,Low,33670.61,Active
+M00296,Merchant 0296,Middle East & Africa,Entertainment,2023-12-06,Low,171696.15,Active
+M00297,Merchant 0297,Europe,Food Services,2023-06-29,Low,126613.88,Suspended
+M00298,Merchant 0298,Asia Pacific,Entertainment,2023-02-04,Medium,10117.34,Active
+M00299,Merchant 0299,Middle East & Africa,Food Services,2022-02-03,Low,243763.56,Active
+M00300,Merchant 0300,Middle East & Africa,Retail,2021-02-13,High,237054.27,Active
+M00301,Merchant 0301,Asia Pacific,Travel,2024-02-02,Medium,159173.84,Active
+M00302,Merchant 0302,Latin America,Healthcare,2023-04-12,Low,218149.05,Active
+M00303,Merchant 0303,Asia Pacific,Travel,2023-06-06,Low,55560.84,Under Review
+M00304,Merchant 0304,Europe,Travel,2024-12-27,Low,1044965.9,Active
+M00305,Merchant 0305,Middle East & Africa,Entertainment,2025-05-11,Medium,73285.44,Active
+M00306,Merchant 0306,Latin America,Travel,2023-08-21,Low,57965.48,Under Review
+M00307,Merchant 0307,Europe,Healthcare,2023-09-09,Low,145925.99,Active
+M00308,Merchant 0308,Europe,Food Services,2025-02-16,High,231567.62,Active
+M00309,Merchant 0309,Latin America,E-commerce,2021-05-05,Low,107975.54,Active
+M00310,Merchant 0310,Middle East & Africa,Entertainment,2021-04-24,Low,28761.44,Active
+M00311,Merchant 0311,Asia Pacific,Hospitality,2021-12-23,Low,614541.09,Active
+M00312,Merchant 0312,Middle East & Africa,E-commerce,2025-02-03,Medium,372920.7,Active
+M00313,Merchant 0313,Latin America,Retail,2025-07-20,High,283814.26,Active
+M00314,Merchant 0314,Latin America,Travel,2025-10-16,High,554617.47,Active
+M00315,Merchant 0315,Middle East & Africa,Hospitality,2022-05-19,Low,178828.6,Active
+M00316,Merchant 0316,Europe,E-commerce,2024-11-04,Low,65132.34,Under Review
+M00317,Merchant 0317,North America,Retail,2022-07-22,Medium,25053.83,Suspended
+M00318,Merchant 0318,North America,Hospitality,2023-07-18,Low,289394.62,Suspended
+M00319,Merchant 0319,Asia Pacific,Retail,2022-10-02,Low,99542.94,Active
+M00320,Merchant 0320,North America,Hospitality,2025-07-01,Medium,312308.93,Active
+M00321,Merchant 0321,Asia Pacific,Food Services,2025-04-03,Low,33930.5,Under Review
+M00322,Merchant 0322,Latin America,Retail,2021-06-13,Low,1512498.7,Active
+M00323,Merchant 0323,Middle East & Africa,Hospitality,2022-08-10,High,132004.48,Active
+M00324,Merchant 0324,Latin America,Travel,2024-03-21,Low,65418.24,Active
+M00325,Merchant 0325,Latin America,Food Services,2025-06-13,Low,124128.41,Active
+M00326,Merchant 0326,North America,Healthcare,2023-06-15,Low,206271.51,Active
+M00327,Merchant 0327,Europe,Entertainment,2021-06-28,Low,499239.22,Active
+M00328,Merchant 0328,Asia Pacific,Food Services,2023-12-04,Low,686049.79,Active
+M00329,Merchant 0329,Asia Pacific,Entertainment,2021-02-01,Low,119782.68,Active
+M00330,Merchant 0330,Asia Pacific,Food Services,2025-01-19,Low,146499.29,Active
+M00331,Merchant 0331,Asia Pacific,Healthcare,2021-12-14,Low,178214.39,Active
+M00332,Merchant 0332,Middle East & Africa,Food Services,2024-04-24,Medium,78856.81,Active
+M00333,Merchant 0333,Latin America,Food Services,2022-10-27,Low,44963.52,Active
+M00334,Merchant 0334,Asia Pacific,Healthcare,2024-09-03,Low,181586.13,Active
+M00335,Merchant 0335,North America,Food Services,2022-02-09,Medium,138302.83,Active
+M00336,Merchant 0336,Middle East & Africa,Food Services,2021-10-05,High,896140.67,Active
+M00337,Merchant 0337,North America,Entertainment,2024-08-02,Low,354197.35,Active
+M00338,Merchant 0338,Latin America,Food Services,2023-05-12,Low,226017.56,Active
+M00339,Merchant 0339,Europe,Retail,2024-06-26,Low,55731.38,Active
+M00340,Merchant 0340,Asia Pacific,Travel,2024-11-08,Low,51529.75,Active
+M00341,Merchant 0341,Asia Pacific,Food Services,2022-05-14,Low,612403.54,Active
+M00342,Merchant 0342,Europe,Hospitality,2022-12-07,Low,19787.54,Active
+M00343,Merchant 0343,North America,Travel,2022-10-20,Low,281567.75,Active
+M00344,Merchant 0344,North America,Entertainment,2022-03-01,Low,200845.51,Under Review
+M00345,Merchant 0345,Latin America,Healthcare,2021-02-12,Low,45797.56,Active
+M00346,Merchant 0346,Middle East & Africa,Food Services,2025-06-24,High,106461.35,Active
+M00347,Merchant 0347,Latin America,Retail,2023-11-12,Low,301728.11,Active
+M00348,Merchant 0348,Asia Pacific,Food Services,2023-09-21,Medium,50775.64,Active
+M00349,Merchant 0349,North America,Food Services,2021-05-04,Low,64198.51,Active
+M00350,Merchant 0350,Middle East & Africa,Travel,2022-07-20,High,206272.91,Active
+M00351,Merchant 0351,Latin America,Entertainment,2023-02-17,Medium,72893.88,Active
+M00352,Merchant 0352,Europe,Travel,2021-12-18,Low,78877.99,Under Review
+M00353,Merchant 0353,North America,Food Services,2021-01-06,Low,78542.06,Active
+M00354,Merchant 0354,Latin America,Entertainment,2022-04-22,Medium,109969.71,Active
+M00355,Merchant 0355,Middle East & Africa,Food Services,2023-01-27,Medium,86265.66,Under Review
+M00356,Merchant 0356,Europe,Retail,2023-02-13,Low,33286.32,Active
+M00357,Merchant 0357,Latin America,Food Services,2023-11-08,Medium,38040.27,Active
+M00358,Merchant 0358,Europe,Healthcare,2023-10-26,Low,17779.7,Active
+M00359,Merchant 0359,Middle East & Africa,E-commerce,2024-08-04,Low,80573.97,Active
+M00360,Merchant 0360,Middle East & Africa,Travel,2022-10-31,Medium,417803.21,Active
+M00361,Merchant 0361,Asia Pacific,E-commerce,2024-08-26,Low,136784.54,Active
+M00362,Merchant 0362,Middle East & Africa,Travel,2023-01-12,High,224324.66,Under Review
+M00363,Merchant 0363,Middle East & Africa,Food Services,2021-06-06,Low,505189.97,Active
+M00364,Merchant 0364,Latin America,Travel,2021-11-30,Low,632933.79,Active
+M00365,Merchant 0365,Europe,Entertainment,2023-08-28,Medium,217122.95,Active
+M00366,Merchant 0366,Middle East & Africa,Travel,2021-09-01,Low,82613.51,Active
+M00367,Merchant 0367,Asia Pacific,Food Services,2024-02-12,Low,76100.48,Active
+M00368,Merchant 0368,Europe,E-commerce,2024-11-10,Medium,527290.32,Under Review
+M00369,Merchant 0369,Europe,Food Services,2021-05-11,Medium,236821.54,Active
+M00370,Merchant 0370,Europe,Retail,2024-01-20,Low,188327.6,Active
+M00371,Merchant 0371,North America,Entertainment,2021-07-10,Medium,430980.91,Active
+M00372,Merchant 0372,Latin America,Entertainment,2024-09-02,Low,269156.61,Active
+M00373,Merchant 0373,Asia Pacific,Retail,2025-11-12,Low,171692.08,Active
+M00374,Merchant 0374,Europe,Entertainment,2022-12-13,Medium,81296.76,Under Review
+M00375,Merchant 0375,Latin America,Food Services,2022-06-06,Low,128483.22,Active
+M00376,Merchant 0376,Latin America,E-commerce,2025-09-26,Medium,345171.43,Under Review
+M00377,Merchant 0377,Europe,Hospitality,2022-10-02,High,982924.61,Suspended
+M00378,Merchant 0378,Latin America,Healthcare,2023-01-13,Low,163080.52,Active
+M00379,Merchant 0379,Latin America,Hospitality,2024-01-04,Medium,186301.84,Active
+M00380,Merchant 0380,Middle East & Africa,Travel,2022-08-30,Medium,437368.72,Active
+M00381,Merchant 0381,Middle East & Africa,Retail,2023-03-31,Medium,58371.9,Active
+M00382,Merchant 0382,Europe,E-commerce,2021-04-10,Low,308727.31,Active
+M00383,Merchant 0383,Middle East & Africa,Hospitality,2023-01-20,Low,95338.47,Active
+M00384,Merchant 0384,Middle East & Africa,E-commerce,2025-04-09,Low,95618.59,Active
+M00385,Merchant 0385,Asia Pacific,Food Services,2024-12-09,Low,28632.15,Active
+M00386,Merchant 0386,Europe,E-commerce,2024-07-02,High,187478.5,Active
+M00387,Merchant 0387,North America,E-commerce,2021-08-10,Low,211041.03,Active
+M00388,Merchant 0388,Asia Pacific,Food Services,2025-01-01,High,16718.37,Active
+M00389,Merchant 0389,Europe,Entertainment,2021-11-02,Low,90791.38,Active
+M00390,Merchant 0390,Middle East & Africa,Hospitality,2022-01-17,Low,463849.44,Active
+M00391,Merchant 0391,North America,Entertainment,2021-06-07,Low,179441.4,Active
+M00392,Merchant 0392,North America,Retail,2024-10-25,Medium,168977.9,Active
+M00393,Merchant 0393,Asia Pacific,E-commerce,2025-08-17,Medium,97099.28,Active
+M00394,Merchant 0394,Latin America,Retail,2021-11-02,Low,71700.0,Active
+M00395,Merchant 0395,Latin America,Travel,2024-12-10,Low,43835.39,Active
+M00396,Merchant 0396,Middle East & Africa,Entertainment,2021-05-20,Medium,222753.05,Active
+M00397,Merchant 0397,Asia Pacific,Healthcare,2024-03-16,Low,84425.87,Active
+M00398,Merchant 0398,Middle East & Africa,Hospitality,2023-09-25,Low,899814.54,Active
+M00399,Merchant 0399,Middle East & Africa,Retail,2022-08-13,Medium,74786.61,Active
+M00400,Merchant 0400,Latin America,Food Services,2023-03-16,Low,140887.31,Active
+M00401,Merchant 0401,Europe,E-commerce,2025-02-07,Low,103633.46,Active
+M00402,Merchant 0402,Latin America,E-commerce,2023-06-18,Low,498570.7,Under Review
+M00403,Merchant 0403,Middle East & Africa,E-commerce,2024-03-01,Low,702468.1,Active
+M00404,Merchant 0404,Latin America,Healthcare,2023-05-17,Low,60875.38,Active
+M00405,Merchant 0405,Middle East & Africa,Entertainment,2023-07-13,Low,220037.29,Active
+M00406,Merchant 0406,Asia Pacific,Healthcare,2021-01-02,Low,214023.78,Active
+M00407,Merchant 0407,Latin America,Retail,2022-01-23,Medium,140354.63,Under Review
+M00408,Merchant 0408,Asia Pacific,Hospitality,2024-02-02,Low,253331.61,Active
+M00409,Merchant 0409,Europe,Food Services,2021-10-03,Low,262245.17,Active
+M00410,Merchant 0410,Europe,E-commerce,2025-03-10,Medium,23090.68,Active
+M00411,Merchant 0411,Europe,Travel,2024-05-12,Low,102526.13,Suspended
+M00412,Merchant 0412,Europe,Retail,2023-08-07,High,125388.42,Active
+M00413,Merchant 0413,Europe,Travel,2022-11-14,High,67532.05,Active
+M00414,Merchant 0414,Asia Pacific,Travel,2025-11-10,Low,67771.03,Under Review
+M00415,Merchant 0415,Middle East & Africa,Travel,2021-03-09,Medium,246376.54,Active
+M00416,Merchant 0416,Europe,Healthcare,2024-02-21,Low,125654.84,Active
+M00417,Merchant 0417,Asia Pacific,Hospitality,2023-08-08,Low,391975.27,Active
+M00418,Merchant 0418,North America,Retail,2022-02-15,Low,168164.04,Active
+M00419,Merchant 0419,Middle East & Africa,Hospitality,2021-07-21,Low,205105.96,Active
+M00420,Merchant 0420,North America,Retail,2021-04-09,Low,81476.21,Active
+M00421,Merchant 0421,North America,Travel,2023-07-24,Medium,313519.88,Active
+M00422,Merchant 0422,Latin America,E-commerce,2024-12-15,Low,217485.07,Active
+M00423,Merchant 0423,Asia Pacific,Entertainment,2022-08-30,Low,205987.32,Active
+M00424,Merchant 0424,Asia Pacific,Retail,2024-07-28,Medium,49297.79,Under Review
+M00425,Merchant 0425,Asia Pacific,Hospitality,2025-07-16,Low,676933.92,Active
+M00426,Merchant 0426,Asia Pacific,Retail,2022-09-26,Low,103072.72,Active
+M00427,Merchant 0427,Asia Pacific,Healthcare,2022-03-22,Low,198716.61,Active
+M00428,Merchant 0428,Latin America,Retail,2021-07-05,Medium,74370.91,Active
+M00429,Merchant 0429,North America,Retail,2025-04-06,Low,34509.18,Active
+M00430,Merchant 0430,Europe,Retail,2025-01-23,Low,93472.97,Active
+M00431,Merchant 0431,Asia Pacific,Retail,2022-07-01,High,50974.87,Active
+M00432,Merchant 0432,Middle East & Africa,Food Services,2025-10-13,Medium,251565.42,Suspended
+M00433,Merchant 0433,Latin America,Retail,2021-05-01,Medium,535151.79,Active
+M00434,Merchant 0434,Middle East & Africa,Healthcare,2023-10-27,Low,118505.34,Active
+M00435,Merchant 0435,Latin America,Food Services,2021-11-27,Low,503324.87,Active
+M00436,Merchant 0436,Middle East & Africa,Entertainment,2025-10-12,Low,58851.68,Active
+M00437,Merchant 0437,Europe,Travel,2024-08-03,Low,68652.6,Active
+M00438,Merchant 0438,Asia Pacific,Entertainment,2025-03-28,Low,157425.13,Active
+M00439,Merchant 0439,Asia Pacific,Healthcare,2023-05-10,Low,178943.76,Active
+M00440,Merchant 0440,Middle East & Africa,E-commerce,2021-09-29,High,26826.45,Active
+M00441,Merchant 0441,Europe,Retail,2023-01-18,Low,172199.95,Active
+M00442,Merchant 0442,Asia Pacific,Retail,2025-03-03,Low,201854.54,Active
+M00443,Merchant 0443,Middle East & Africa,Entertainment,2022-03-29,Low,90576.34,Active
+M00444,Merchant 0444,Latin America,Travel,2021-09-12,Low,128523.87,Active
+M00445,Merchant 0445,Asia Pacific,Hospitality,2023-03-30,Low,105824.96,Active
+M00446,Merchant 0446,North America,Travel,2022-05-19,Low,180717.45,Active
+M00447,Merchant 0447,Europe,Healthcare,2024-09-29,Low,202252.69,Active
+M00448,Merchant 0448,North America,Hospitality,2022-12-11,Low,92925.24,Active
+M00449,Merchant 0449,Europe,Healthcare,2021-09-18,Low,198467.6,Active
+M00450,Merchant 0450,North America,Food Services,2021-06-30,Low,240560.05,Under Review
+M00451,Merchant 0451,Middle East & Africa,Healthcare,2022-03-21,Low,240869.59,Active
+M00452,Merchant 0452,Latin America,Travel,2025-07-31,Medium,1489800.26,Active
+M00453,Merchant 0453,Middle East & Africa,E-commerce,2023-08-24,Low,39942.99,Suspended
+M00454,Merchant 0454,North America,Retail,2023-03-26,Low,534338.13,Active
+M00455,Merchant 0455,North America,Entertainment,2022-06-08,Low,161103.76,Under Review
+M00456,Merchant 0456,Asia Pacific,Food Services,2023-06-27,Low,84094.79,Active
+M00457,Merchant 0457,Latin America,E-commerce,2025-11-12,High,185336.77,Active
+M00458,Merchant 0458,Middle East & Africa,Travel,2023-03-18,Medium,286402.48,Active
+M00459,Merchant 0459,Europe,E-commerce,2025-06-30,Low,99362.67,Active
+M00460,Merchant 0460,Middle East & Africa,Hospitality,2022-12-07,Low,340046.12,Active
+M00461,Merchant 0461,Asia Pacific,Healthcare,2022-11-02,Low,409478.52,Active
+M00462,Merchant 0462,Europe,E-commerce,2023-04-20,Medium,40980.46,Active
+M00463,Merchant 0463,Europe,Travel,2021-03-17,Medium,52946.8,Active
+M00464,Merchant 0464,Middle East & Africa,E-commerce,2021-08-12,Low,2834676.62,Active
+M00465,Merchant 0465,Europe,Food Services,2025-06-20,Low,26629.81,Active
+M00466,Merchant 0466,Middle East & Africa,Healthcare,2025-11-23,Medium,911056.27,Active
+M00467,Merchant 0467,Middle East & Africa,E-commerce,2024-11-08,Low,427004.86,Active
+M00468,Merchant 0468,North America,Healthcare,2022-04-22,High,115594.9,Active
+M00469,Merchant 0469,Europe,Travel,2025-01-24,Low,91707.01,Active
+M00470,Merchant 0470,North America,Hospitality,2022-11-25,Low,18844.79,Active
+M00471,Merchant 0471,Latin America,Retail,2022-02-11,Low,190698.33,Suspended
+M00472,Merchant 0472,Europe,Retail,2023-06-27,High,101928.18,Active
+M00473,Merchant 0473,North America,Food Services,2024-08-13,Medium,185697.41,Active
+M00474,Merchant 0474,Middle East & Africa,Healthcare,2024-12-22,Medium,388800.94,Under Review
+M00475,Merchant 0475,Middle East & Africa,Entertainment,2023-03-13,Low,29305.02,Active
+M00476,Merchant 0476,Latin America,Healthcare,2024-10-18,Low,97532.27,Active
+M00477,Merchant 0477,Europe,Retail,2024-09-15,Medium,240495.09,Active
+M00478,Merchant 0478,Europe,E-commerce,2022-04-23,Low,265503.67,Active
+M00479,Merchant 0479,North America,Travel,2025-03-30,High,352406.21,Active
+M00480,Merchant 0480,Middle East & Africa,Retail,2023-01-22,Low,174149.82,Active
+M00481,Merchant 0481,Latin America,Hospitality,2024-01-01,Low,248274.19,Active
+M00482,Merchant 0482,Asia Pacific,Healthcare,2025-10-12,Low,111520.17,Under Review
+M00483,Merchant 0483,North America,Retail,2025-07-26,Medium,379383.96,Active
+M00484,Merchant 0484,Asia Pacific,Hospitality,2022-04-20,Medium,116754.82,Active
+M00485,Merchant 0485,Europe,Food Services,2022-04-14,Medium,63406.4,Active
+M00486,Merchant 0486,North America,E-commerce,2023-07-12,Low,152739.83,Active
+M00487,Merchant 0487,Europe,Entertainment,2022-04-16,Low,296843.19,Active
+M00488,Merchant 0488,Middle East & Africa,Hospitality,2024-07-16,Medium,77353.34,Active
+M00489,Merchant 0489,Latin America,Entertainment,2024-10-07,Low,597887.78,Active
+M00490,Merchant 0490,Asia Pacific,Entertainment,2021-06-07,High,2710515.1,Under Review
+M00491,Merchant 0491,Europe,Hospitality,2022-08-11,High,55404.54,Active
+M00492,Merchant 0492,Europe,E-commerce,2025-06-06,Low,171390.24,Active
+M00493,Merchant 0493,Asia Pacific,Retail,2021-07-29,Low,1357483.81,Active
+M00494,Merchant 0494,Latin America,Food Services,2025-09-06,Low,28552.42,Active
+M00495,Merchant 0495,Middle East & Africa,Hospitality,2025-08-17,Low,281808.45,Active
+M00496,Merchant 0496,Europe,E-commerce,2022-10-26,Low,168856.67,Active
+M00497,Merchant 0497,Latin America,Travel,2022-07-08,Low,131248.9,Active
+M00498,Merchant 0498,Latin America,Entertainment,2024-10-21,Low,178224.63,Active
+M00499,Merchant 0499,Europe,E-commerce,2021-08-10,High,252118.8,Active
+M00500,Merchant 0500,Middle East & Africa,Entertainment,2024-06-10,Low,433473.24,Active
+M00501,Merchant 0501,Asia Pacific,E-commerce,2021-02-24,Low,164600.68,Active
+M00502,Merchant 0502,North America,Food Services,2025-04-14,Medium,178559.91,Active
+M00503,Merchant 0503,Asia Pacific,Food Services,2023-08-03,Medium,205725.57,Active
+M00504,Merchant 0504,Middle East & Africa,Travel,2025-03-29,Low,214762.82,Active
+M00505,Merchant 0505,Middle East & Africa,Hospitality,2024-06-22,Low,64635.57,Active
+M00506,Merchant 0506,Latin America,Healthcare,2024-10-07,High,66005.51,Active
+M00507,Merchant 0507,North America,Healthcare,2023-11-23,High,417731.27,Active
+M00508,Merchant 0508,Latin America,Retail,2024-08-04,Low,77294.39,Active
+M00509,Merchant 0509,Middle East & Africa,Entertainment,2022-07-18,Medium,319702.02,Active
+M00510,Merchant 0510,Latin America,Retail,2022-08-08,Low,226838.93,Active
+M00511,Merchant 0511,Latin America,Entertainment,2024-01-18,Medium,74252.06,Active
+M00512,Merchant 0512,Middle East & Africa,Food Services,2022-09-26,Low,358386.24,Active
+M00513,Merchant 0513,Middle East & Africa,E-commerce,2024-01-13,Medium,246808.53,Active
+M00514,Merchant 0514,Middle East & Africa,Food Services,2021-05-25,Low,184769.98,Suspended
+M00515,Merchant 0515,North America,Travel,2021-08-28,Low,22378.52,Active
+M00516,Merchant 0516,Asia Pacific,Hospitality,2025-01-28,Low,214691.78,Active
+M00517,Merchant 0517,Europe,Entertainment,2025-02-07,Medium,429770.38,Active
+M00518,Merchant 0518,Europe,Healthcare,2021-05-05,Low,541826.33,Active
+M00519,Merchant 0519,North America,Retail,2025-11-18,Medium,76879.79,Active
+M00520,Merchant 0520,Middle East & Africa,Entertainment,2021-04-12,Low,66834.8,Active
+M00521,Merchant 0521,Latin America,Hospitality,2022-05-29,Low,1127350.99,Active
+M00522,Merchant 0522,Latin America,Hospitality,2021-09-28,High,371910.05,Active
+M00523,Merchant 0523,North America,Entertainment,2021-07-21,Low,234763.27,Active
+M00524,Merchant 0524,Latin America,Retail,2022-10-22,Low,124194.36,Active
+M00525,Merchant 0525,Latin America,Hospitality,2024-10-10,Low,15012.09,Active
+M00526,Merchant 0526,Europe,Travel,2023-12-20,High,192812.57,Active
+M00527,Merchant 0527,North America,Travel,2023-02-26,Medium,157376.54,Active
+M00528,Merchant 0528,North America,Travel,2025-11-12,Medium,374941.6,Active
+M00529,Merchant 0529,Middle East & Africa,Healthcare,2022-09-10,Low,20852.7,Active
+M00530,Merchant 0530,Latin America,Travel,2025-11-20,Medium,136439.16,Active
+M00531,Merchant 0531,Europe,E-commerce,2024-01-07,Low,303034.31,Active
+M00532,Merchant 0532,Asia Pacific,Hospitality,2024-12-21,High,18279.91,Active
+M00533,Merchant 0533,Middle East & Africa,Hospitality,2023-08-20,Low,782303.84,Suspended
+M00534,Merchant 0534,Middle East & Africa,Travel,2023-08-26,Low,2047038.51,Active
+M00535,Merchant 0535,Middle East & Africa,E-commerce,2021-09-04,Low,358221.89,Active
+M00536,Merchant 0536,North America,Food Services,2024-10-09,Low,800436.18,Under Review
+M00537,Merchant 0537,North America,Retail,2021-04-11,Medium,169843.21,Active
+M00538,Merchant 0538,Latin America,Entertainment,2024-07-17,Medium,35141.4,Active
+M00539,Merchant 0539,North America,Entertainment,2021-04-17,Medium,317602.33,Active
+M00540,Merchant 0540,Asia Pacific,Hospitality,2025-12-01,Medium,329710.33,Active
+M00541,Merchant 0541,Europe,E-commerce,2025-02-17,Low,104620.0,Active
+M00542,Merchant 0542,Asia Pacific,Food Services,2023-11-20,Medium,104185.75,Active
+M00543,Merchant 0543,Europe,Food Services,2024-12-08,Medium,289521.51,Active
+M00544,Merchant 0544,Latin America,Retail,2022-05-07,Low,114166.42,Active
+M00545,Merchant 0545,Europe,Retail,2022-12-19,Medium,29650.12,Active
+M00546,Merchant 0546,Asia Pacific,Hospitality,2023-12-05,Medium,77266.6,Active
+M00547,Merchant 0547,Middle East & Africa,Entertainment,2021-03-06,Low,122917.24,Active
+M00548,Merchant 0548,Latin America,Food Services,2021-09-15,Low,505745.71,Active
+M00549,Merchant 0549,Europe,E-commerce,2025-11-10,High,35518.21,Active
+M00550,Merchant 0550,Europe,Food Services,2022-11-22,Medium,127692.58,Active
+M00551,Merchant 0551,Middle East & Africa,Healthcare,2025-06-11,Low,214574.95,Active
+M00552,Merchant 0552,Middle East & Africa,Entertainment,2025-05-10,High,288132.02,Active
+M00553,Merchant 0553,Latin America,Food Services,2024-05-06,Low,111736.18,Active
+M00554,Merchant 0554,Asia Pacific,E-commerce,2025-02-01,High,95312.18,Active
+M00555,Merchant 0555,Latin America,Entertainment,2021-04-12,High,178009.6,Active
+M00556,Merchant 0556,Asia Pacific,Entertainment,2021-08-04,Low,23942.31,Active
+M00557,Merchant 0557,Europe,Travel,2021-02-07,Medium,80599.28,Active
+M00558,Merchant 0558,Europe,Hospitality,2023-10-11,Low,315510.61,Active
+M00559,Merchant 0559,Asia Pacific,Travel,2025-09-29,High,291900.73,Active
+M00560,Merchant 0560,Middle East & Africa,E-commerce,2024-01-22,Medium,201131.42,Active
+M00561,Merchant 0561,North America,Entertainment,2025-06-25,Low,202286.53,Active
+M00562,Merchant 0562,Asia Pacific,Food Services,2023-07-07,Low,181154.41,Active
+M00563,Merchant 0563,Middle East & Africa,Travel,2021-09-06,Low,162388.97,Under Review
+M00564,Merchant 0564,Asia Pacific,Healthcare,2022-07-30,Low,75963.52,Active
+M00565,Merchant 0565,North America,Healthcare,2024-09-26,Low,94082.47,Active
+M00566,Merchant 0566,Middle East & Africa,Travel,2022-04-18,Low,446265.06,Active
+M00567,Merchant 0567,Latin America,Healthcare,2021-07-27,Medium,233000.55,Active
+M00568,Merchant 0568,Latin America,E-commerce,2021-03-16,Low,896960.98,Active
+M00569,Merchant 0569,Europe,Retail,2024-03-31,High,164552.16,Active
+M00570,Merchant 0570,Asia Pacific,Travel,2024-01-21,Low,131236.4,Active
+M00571,Merchant 0571,North America,Entertainment,2022-11-17,Low,26890.31,Active
+M00572,Merchant 0572,North America,Hospitality,2021-01-08,Low,112261.05,Active
+M00573,Merchant 0573,Europe,E-commerce,2021-06-06,Low,207872.86,Active
+M00574,Merchant 0574,Asia Pacific,Entertainment,2021-08-12,Medium,68189.27,Under Review
+M00575,Merchant 0575,Europe,Hospitality,2025-08-14,Low,263087.29,Active
+M00576,Merchant 0576,Middle East & Africa,E-commerce,2023-04-03,Medium,155506.35,Active
+M00577,Merchant 0577,Asia Pacific,Healthcare,2024-12-17,Low,268280.43,Active
+M00578,Merchant 0578,Europe,Entertainment,2025-01-14,High,20231.01,Active
+M00579,Merchant 0579,North America,E-commerce,2022-06-24,Low,683516.57,Active
+M00580,Merchant 0580,North America,Hospitality,2025-04-29,High,614249.59,Active
+M00581,Merchant 0581,Middle East & Africa,E-commerce,2021-09-26,High,252588.29,Active
+M00582,Merchant 0582,Asia Pacific,Healthcare,2022-03-11,Low,308641.65,Active
+M00583,Merchant 0583,Asia Pacific,Healthcare,2024-06-12,High,71982.14,Active
+M00584,Merchant 0584,Asia Pacific,Travel,2025-01-21,Low,60409.02,Active
+M00585,Merchant 0585,Middle East & Africa,Healthcare,2022-06-01,Medium,439921.01,Active
+M00586,Merchant 0586,Middle East & Africa,Entertainment,2024-12-08,Medium,303818.05,Active
+M00587,Merchant 0587,North America,Hospitality,2022-02-26,High,32591.74,Active
+M00588,Merchant 0588,Middle East & Africa,Travel,2022-12-11,High,24009.87,Active
+M00589,Merchant 0589,Europe,Food Services,2024-05-26,Low,199726.99,Active
+M00590,Merchant 0590,Europe,E-commerce,2024-12-21,Low,133719.76,Active
+M00591,Merchant 0591,Europe,E-commerce,2022-06-28,Medium,89056.09,Active
+M00592,Merchant 0592,Latin America,Hospitality,2023-11-14,Low,161527.83,Active
+M00593,Merchant 0593,Latin America,Food Services,2021-04-29,Medium,82199.8,Active
+M00594,Merchant 0594,Europe,Retail,2023-11-15,Low,139367.12,Active
+M00595,Merchant 0595,Latin America,Healthcare,2021-11-04,Low,178110.04,Under Review
+M00596,Merchant 0596,Europe,Retail,2025-04-26,Low,509003.15,Active
+M00597,Merchant 0597,Middle East & Africa,Food Services,2023-09-05,Low,131405.98,Active
+M00598,Merchant 0598,North America,Healthcare,2023-08-17,Medium,149058.41,Active
+M00599,Merchant 0599,North America,E-commerce,2023-07-03,Medium,839325.69,Active
+M00600,Merchant 0600,Middle East & Africa,Food Services,2025-10-16,Medium,56534.89,Active
+M00601,Merchant 0601,North America,Entertainment,2025-09-27,Low,159419.38,Suspended
+M00602,Merchant 0602,Europe,Hospitality,2023-09-29,Low,135952.37,Active
+M00603,Merchant 0603,Latin America,Hospitality,2023-02-11,Low,38994.84,Active
+M00604,Merchant 0604,North America,Travel,2022-12-10,Low,124072.77,Active
+M00605,Merchant 0605,North America,E-commerce,2021-03-03,Low,102295.36,Active
+M00606,Merchant 0606,Europe,Retail,2023-08-12,Low,779010.29,Active
+M00607,Merchant 0607,Europe,Food Services,2023-08-19,Low,130405.46,Active
+M00608,Merchant 0608,North America,Travel,2022-01-07,Medium,187431.56,Active
+M00609,Merchant 0609,Middle East & Africa,Travel,2021-03-05,Low,45274.68,Active
+M00610,Merchant 0610,Latin America,Hospitality,2024-12-06,High,659433.48,Active
+M00611,Merchant 0611,Asia Pacific,E-commerce,2023-02-26,Medium,68735.26,Active
+M00612,Merchant 0612,Latin America,Retail,2021-05-11,Low,532928.48,Active
+M00613,Merchant 0613,North America,Food Services,2025-01-09,Medium,220192.67,Active
+M00614,Merchant 0614,Middle East & Africa,Travel,2021-03-29,High,151029.59,Active
+M00615,Merchant 0615,Asia Pacific,E-commerce,2021-07-02,Medium,191361.46,Active
+M00616,Merchant 0616,Europe,Retail,2024-02-23,Low,591211.85,Active
+M00617,Merchant 0617,Europe,Healthcare,2024-07-08,Medium,65853.81,Active
+M00618,Merchant 0618,Asia Pacific,Healthcare,2021-05-16,Medium,50533.41,Suspended
+M00619,Merchant 0619,North America,Healthcare,2023-08-09,Medium,108794.61,Active
+M00620,Merchant 0620,Latin America,Hospitality,2025-12-02,Medium,654790.7,Active
+M00621,Merchant 0621,Latin America,Retail,2022-05-15,Medium,451130.04,Active
+M00622,Merchant 0622,Europe,Entertainment,2021-10-26,Low,137753.93,Active
+M00623,Merchant 0623,Asia Pacific,Retail,2023-03-11,Medium,32238.87,Active
+M00624,Merchant 0624,North America,Travel,2023-02-22,Medium,308278.66,Active
+M00625,Merchant 0625,Latin America,Retail,2025-05-01,Medium,32307.05,Active
+M00626,Merchant 0626,Middle East & Africa,Travel,2022-01-31,Low,81304.5,Active
+M00627,Merchant 0627,Middle East & Africa,E-commerce,2023-09-11,Low,428362.63,Active
+M00628,Merchant 0628,Asia Pacific,Entertainment,2024-03-15,Medium,106131.66,Active
+M00629,Merchant 0629,North America,Food Services,2022-11-17,Low,59226.9,Active
+M00630,Merchant 0630,Asia Pacific,Hospitality,2023-11-25,Low,472587.23,Active
+M00631,Merchant 0631,Latin America,Hospitality,2024-01-27,Medium,91427.49,Active
+M00632,Merchant 0632,Europe,E-commerce,2024-09-26,Low,74176.58,Active
+M00633,Merchant 0633,North America,Food Services,2021-01-12,Low,285024.15,Active
+M00634,Merchant 0634,Asia Pacific,E-commerce,2021-07-07,Low,125540.79,Active
+M00635,Merchant 0635,Latin America,E-commerce,2022-06-24,Low,181443.97,Active
+M00636,Merchant 0636,Middle East & Africa,Retail,2021-02-06,Low,41107.94,Active
+M00637,Merchant 0637,North America,Hospitality,2022-08-18,Low,163932.01,Active
+M00638,Merchant 0638,Asia Pacific,Hospitality,2023-09-17,Low,345542.93,Active
+M00639,Merchant 0639,Asia Pacific,Retail,2023-06-06,Low,58034.79,Active
+M00640,Merchant 0640,Middle East & Africa,Entertainment,2025-11-02,Low,1115146.16,Active
+M00641,Merchant 0641,Latin America,Retail,2022-12-07,High,429551.96,Active
+M00642,Merchant 0642,Middle East & Africa,Retail,2022-11-23,Low,283319.36,Active
+M00643,Merchant 0643,Asia Pacific,Hospitality,2024-04-15,High,487021.83,Active
+M00644,Merchant 0644,Latin America,Hospitality,2023-10-20,High,57224.49,Active
+M00645,Merchant 0645,North America,Healthcare,2021-08-01,Low,139367.51,Active
+M00646,Merchant 0646,Asia Pacific,Entertainment,2021-03-04,Medium,71546.88,Suspended
+M00647,Merchant 0647,Middle East & Africa,Travel,2021-08-06,Low,66850.21,Active
+M00648,Merchant 0648,Latin America,Hospitality,2023-11-25,Medium,3469535.32,Active
+M00649,Merchant 0649,Asia Pacific,Travel,2025-07-02,Medium,173613.99,Active
+M00650,Merchant 0650,Asia Pacific,Food Services,2022-08-02,Low,55624.79,Active
+M00651,Merchant 0651,North America,Entertainment,2025-02-09,Low,95111.6,Active
+M00652,Merchant 0652,Europe,Food Services,2023-01-23,Low,397837.43,Active
+M00653,Merchant 0653,Latin America,Entertainment,2025-08-02,High,271444.7,Active
+M00654,Merchant 0654,North America,Food Services,2023-07-22,High,71857.6,Active
+M00655,Merchant 0655,Europe,Travel,2024-05-10,Low,83853.48,Under Review
+M00656,Merchant 0656,Middle East & Africa,Food Services,2023-12-02,Low,176066.61,Active
+M00657,Merchant 0657,Middle East & Africa,Travel,2021-10-14,Low,451902.75,Active
+M00658,Merchant 0658,Asia Pacific,Travel,2021-08-19,Medium,510215.89,Active
+M00659,Merchant 0659,North America,Healthcare,2024-05-09,Medium,1075099.71,Active
+M00660,Merchant 0660,Latin America,Food Services,2022-05-16,Medium,1137789.37,Active
+M00661,Merchant 0661,Latin America,Travel,2023-06-15,Low,79063.41,Active
+M00662,Merchant 0662,North America,Healthcare,2024-11-24,Medium,82764.4,Active
+M00663,Merchant 0663,Middle East & Africa,E-commerce,2021-03-31,Low,119176.46,Active
+M00664,Merchant 0664,Asia Pacific,Food Services,2021-06-26,High,468075.83,Active
+M00665,Merchant 0665,Europe,Food Services,2021-05-06,Low,108960.97,Active
+M00666,Merchant 0666,North America,Hospitality,2021-05-24,Low,166782.98,Active
+M00667,Merchant 0667,Asia Pacific,Food Services,2023-03-19,High,248318.49,Active
+M00668,Merchant 0668,Latin America,Travel,2021-06-14,High,346231.15,Active
+M00669,Merchant 0669,Europe,Food Services,2023-12-03,Low,58799.13,Active
+M00670,Merchant 0670,Asia Pacific,Hospitality,2022-04-26,Low,1145032.39,Active
+M00671,Merchant 0671,Asia Pacific,Food Services,2022-11-12,Low,167431.02,Active
+M00672,Merchant 0672,North America,Retail,2024-06-24,High,1240965.38,Active
+M00673,Merchant 0673,Asia Pacific,Healthcare,2025-06-05,Low,90759.7,Active
+M00674,Merchant 0674,Europe,Hospitality,2024-09-11,Low,42422.36,Active
+M00675,Merchant 0675,Latin America,Entertainment,2024-11-21,Medium,148786.73,Active
+M00676,Merchant 0676,Europe,Retail,2024-11-10,Medium,43418.28,Active
+M00677,Merchant 0677,North America,Travel,2025-02-27,Medium,203207.47,Active
+M00678,Merchant 0678,Europe,Retail,2022-03-17,Low,153423.57,Active
+M00679,Merchant 0679,Middle East & Africa,Hospitality,2024-03-18,Low,1674499.16,Active
+M00680,Merchant 0680,North America,E-commerce,2025-10-02,Low,323738.76,Active
+M00681,Merchant 0681,North America,Entertainment,2024-03-30,Medium,22613.84,Active
+M00682,Merchant 0682,Europe,Travel,2022-02-04,Low,1723335.02,Active
+M00683,Merchant 0683,Middle East & Africa,Food Services,2023-08-30,Medium,92345.01,Active
+M00684,Merchant 0684,Europe,Food Services,2025-07-13,Low,21062.97,Under Review
+M00685,Merchant 0685,Middle East & Africa,Retail,2022-04-23,Low,137254.25,Active
+M00686,Merchant 0686,North America,Entertainment,2025-09-12,Low,41845.38,Under Review
+M00687,Merchant 0687,Europe,Healthcare,2021-04-18,Medium,47595.46,Active
+M00688,Merchant 0688,Latin America,Retail,2025-08-15,Low,187046.35,Active
+M00689,Merchant 0689,Asia Pacific,Healthcare,2021-01-09,Medium,144490.85,Active
+M00690,Merchant 0690,Asia Pacific,Food Services,2022-05-03,Medium,112025.97,Active
+M00691,Merchant 0691,Middle East & Africa,Hospitality,2024-11-24,Low,440585.02,Active
+M00692,Merchant 0692,Asia Pacific,Travel,2021-08-20,Low,103655.13,Under Review
+M00693,Merchant 0693,Europe,Entertainment,2023-08-30,Low,118682.9,Active
+M00694,Merchant 0694,North America,E-commerce,2025-02-26,Medium,193012.1,Active
+M00695,Merchant 0695,North America,Hospitality,2023-12-08,Low,1298488.33,Active
+M00696,Merchant 0696,North America,Hospitality,2024-02-26,Medium,33823.2,Active
+M00697,Merchant 0697,Europe,Travel,2022-08-30,Medium,28988.25,Active
+M00698,Merchant 0698,North America,Hospitality,2021-12-02,Low,53701.54,Active
+M00699,Merchant 0699,Latin America,Entertainment,2023-04-19,Low,50933.02,Under Review
+M00700,Merchant 0700,Europe,Retail,2024-07-10,Low,561383.92,Active
+M00701,Merchant 0701,North America,Travel,2023-09-01,Low,52377.32,Suspended
+M00702,Merchant 0702,North America,Travel,2024-07-03,Medium,293995.79,Active
+M00703,Merchant 0703,North America,Entertainment,2024-08-21,Low,151643.01,Active
+M00704,Merchant 0704,Europe,Food Services,2022-04-09,High,44644.89,Active
+M00705,Merchant 0705,Middle East & Africa,Retail,2025-08-18,Low,354878.03,Active
+M00706,Merchant 0706,Latin America,Hospitality,2021-12-18,Low,139632.47,Active
+M00707,Merchant 0707,Europe,Healthcare,2024-09-29,Medium,323725.91,Active
+M00708,Merchant 0708,Europe,E-commerce,2025-08-05,Low,155954.08,Under Review
+M00709,Merchant 0709,Latin America,Healthcare,2023-08-04,High,83309.56,Active
+M00710,Merchant 0710,Middle East & Africa,Travel,2021-07-17,Low,52842.48,Active
+M00711,Merchant 0711,Middle East & Africa,Food Services,2025-10-22,Medium,134693.12,Active
+M00712,Merchant 0712,Asia Pacific,Healthcare,2021-01-24,Low,210069.43,Active
+M00713,Merchant 0713,Asia Pacific,Food Services,2021-03-02,Low,961952.01,Active
+M00714,Merchant 0714,Latin America,Entertainment,2024-05-03,Medium,247335.03,Active
+M00715,Merchant 0715,North America,E-commerce,2022-03-05,Low,125056.73,Active
+M00716,Merchant 0716,North America,Retail,2021-08-27,Low,281156.58,Active
+M00717,Merchant 0717,Latin America,Hospitality,2024-03-29,Low,67774.45,Under Review
+M00718,Merchant 0718,Middle East & Africa,Retail,2021-07-26,Low,471752.37,Active
+M00719,Merchant 0719,Latin America,Entertainment,2022-06-28,Medium,27965.04,Active
+M00720,Merchant 0720,Asia Pacific,Entertainment,2023-05-31,Low,237999.37,Active
+M00721,Merchant 0721,Middle East & Africa,Hospitality,2022-05-08,Low,324516.42,Active
+M00722,Merchant 0722,Asia Pacific,Hospitality,2021-05-10,Medium,113856.59,Active
+M00723,Merchant 0723,Asia Pacific,Travel,2025-10-28,Low,49981.37,Active
+M00724,Merchant 0724,Latin America,Hospitality,2023-12-07,High,132396.2,Active
+M00725,Merchant 0725,Asia Pacific,Food Services,2021-11-20,Medium,119826.23,Active
+M00726,Merchant 0726,Asia Pacific,Healthcare,2024-04-11,Low,262942.47,Active
+M00727,Merchant 0727,North America,Travel,2025-02-18,Low,153044.55,Active
+M00728,Merchant 0728,Latin America,Retail,2023-02-20,Low,259452.46,Active
+M00729,Merchant 0729,Asia Pacific,E-commerce,2022-03-05,Medium,678055.73,Active
+M00730,Merchant 0730,Asia Pacific,Entertainment,2023-05-13,Low,210046.04,Under Review
+M00731,Merchant 0731,Asia Pacific,Travel,2025-04-16,Low,44444.28,Active
+M00732,Merchant 0732,Middle East & Africa,Travel,2021-02-15,Low,736651.86,Active
+M00733,Merchant 0733,Middle East & Africa,Entertainment,2023-08-14,High,487637.46,Active
+M00734,Merchant 0734,Asia Pacific,Travel,2024-08-20,Low,495667.05,Active
+M00735,Merchant 0735,Europe,Retail,2025-10-17,Low,227967.12,Active
+M00736,Merchant 0736,Asia Pacific,Travel,2025-03-05,Medium,195993.07,Active
+M00737,Merchant 0737,Asia Pacific,Travel,2021-05-02,Low,112378.67,Active
+M00738,Merchant 0738,Middle East & Africa,E-commerce,2022-10-23,Low,67740.21,Active
+M00739,Merchant 0739,Middle East & Africa,Hospitality,2025-06-13,High,815788.56,Active
+M00740,Merchant 0740,Asia Pacific,Travel,2021-07-06,Low,156540.62,Active
+M00741,Merchant 0741,North America,Healthcare,2025-05-08,Medium,136287.58,Active
+M00742,Merchant 0742,Latin America,Entertainment,2021-03-11,Low,425531.17,Active
+M00743,Merchant 0743,Asia Pacific,E-commerce,2025-08-10,Low,351021.86,Active
+M00744,Merchant 0744,Asia Pacific,Travel,2022-09-16,Low,446457.64,Active
+M00745,Merchant 0745,Latin America,Hospitality,2023-11-22,Low,130987.4,Active
+M00746,Merchant 0746,Latin America,Retail,2025-05-26,Low,90853.73,Active
+M00747,Merchant 0747,Europe,E-commerce,2024-07-30,Low,189385.67,Under Review
+M00748,Merchant 0748,Asia Pacific,Hospitality,2025-09-14,Low,431917.53,Active
+M00749,Merchant 0749,Latin America,E-commerce,2023-07-21,High,59339.71,Active
+M00750,Merchant 0750,Europe,E-commerce,2023-03-02,High,136738.47,Active
+M00751,Merchant 0751,Europe,Entertainment,2024-03-15,Medium,83283.43,Under Review
+M00752,Merchant 0752,North America,Food Services,2021-07-18,Low,118996.11,Active
+M00753,Merchant 0753,Asia Pacific,Food Services,2023-03-04,Low,292215.71,Active
+M00754,Merchant 0754,Asia Pacific,Hospitality,2023-07-18,Medium,165875.23,Active
+M00755,Merchant 0755,Latin America,Healthcare,2025-12-01,Low,122839.02,Active
+M00756,Merchant 0756,North America,Healthcare,2022-02-22,Low,31950.97,Active
+M00757,Merchant 0757,North America,Food Services,2022-05-25,Low,37486.5,Active
+M00758,Merchant 0758,Middle East & Africa,Hospitality,2021-10-05,Low,279094.18,Active
+M00759,Merchant 0759,Latin America,Entertainment,2023-02-10,High,72713.46,Active
+M00760,Merchant 0760,Middle East & Africa,E-commerce,2022-03-23,High,573693.11,Active
+M00761,Merchant 0761,Asia Pacific,Hospitality,2023-03-04,Low,16996.9,Active
+M00762,Merchant 0762,North America,Retail,2021-03-14,Low,45168.21,Active
+M00763,Merchant 0763,North America,Healthcare,2024-06-12,Low,126100.67,Active
+M00764,Merchant 0764,Latin America,Food Services,2023-10-04,Medium,161412.76,Active
+M00765,Merchant 0765,Latin America,Food Services,2022-06-17,High,123241.82,Active
+M00766,Merchant 0766,Middle East & Africa,Travel,2023-03-24,Medium,83373.91,Active
+M00767,Merchant 0767,Latin America,Food Services,2021-06-15,Low,34570.04,Active
+M00768,Merchant 0768,Latin America,Food Services,2025-10-07,Low,73447.13,Active
+M00769,Merchant 0769,Asia Pacific,Hospitality,2022-11-07,Medium,125463.65,Active
+M00770,Merchant 0770,Asia Pacific,Travel,2025-08-05,High,371363.96,Active
+M00771,Merchant 0771,North America,Food Services,2025-06-15,Medium,330929.91,Active
+M00772,Merchant 0772,Asia Pacific,Hospitality,2024-09-05,Medium,266580.62,Active
+M00773,Merchant 0773,Middle East & Africa,Retail,2025-09-19,Medium,21537.54,Active
+M00774,Merchant 0774,Middle East & Africa,Travel,2024-07-14,Medium,173777.77,Active
+M00775,Merchant 0775,Middle East & Africa,Hospitality,2025-10-12,Medium,164061.07,Active
+M00776,Merchant 0776,Asia Pacific,Retail,2023-10-18,Medium,2715393.55,Active
+M00777,Merchant 0777,Asia Pacific,Travel,2023-07-24,Medium,359513.65,Suspended
+M00778,Merchant 0778,Middle East & Africa,E-commerce,2025-07-13,High,181163.47,Active
+M00779,Merchant 0779,North America,E-commerce,2024-12-28,Low,122504.25,Active
+M00780,Merchant 0780,Latin America,Healthcare,2022-11-17,Low,173507.78,Active
+M00781,Merchant 0781,Middle East & Africa,Travel,2022-11-13,Low,433043.24,Active
+M00782,Merchant 0782,Middle East & Africa,Retail,2023-05-03,Low,329124.16,Active
+M00783,Merchant 0783,Latin America,Travel,2024-07-06,Medium,206142.77,Active
+M00784,Merchant 0784,Asia Pacific,Food Services,2023-09-07,High,180199.64,Active
+M00785,Merchant 0785,Latin America,E-commerce,2023-01-30,Low,1281952.08,Active
+M00786,Merchant 0786,Asia Pacific,E-commerce,2025-04-04,Medium,415152.17,Active
+M00787,Merchant 0787,Europe,Hospitality,2021-03-13,Low,43954.27,Under Review
+M00788,Merchant 0788,Latin America,Hospitality,2023-07-15,Medium,507857.8,Active
+M00789,Merchant 0789,Middle East & Africa,Travel,2022-06-12,High,603221.47,Active
+M00790,Merchant 0790,Middle East & Africa,E-commerce,2025-02-15,Low,212251.81,Active
+M00791,Merchant 0791,Europe,Hospitality,2025-05-20,Low,122759.88,Active
+M00792,Merchant 0792,Asia Pacific,Hospitality,2022-04-08,Medium,443954.03,Active
+M00793,Merchant 0793,Latin America,Food Services,2024-02-02,Medium,610562.47,Under Review
+M00794,Merchant 0794,Asia Pacific,Entertainment,2022-12-04,Medium,845862.56,Active
+M00795,Merchant 0795,Asia Pacific,Food Services,2021-04-20,Low,271226.07,Active
+M00796,Merchant 0796,Europe,E-commerce,2025-12-01,Low,232525.76,Active
+M00797,Merchant 0797,Europe,Retail,2021-01-08,Low,313896.48,Under Review
+M00798,Merchant 0798,Asia Pacific,E-commerce,2021-09-15,Low,33336.12,Active
+M00799,Merchant 0799,Europe,Healthcare,2022-12-21,Low,34879.19,Active
+M00800,Merchant 0800,Europe,Healthcare,2024-06-04,Medium,601390.38,Active
+M00801,Merchant 0801,Europe,Entertainment,2023-07-02,Low,116432.61,Active
+M00802,Merchant 0802,Latin America,Hospitality,2024-04-18,Medium,231423.11,Active
+M00803,Merchant 0803,Middle East & Africa,Healthcare,2021-09-15,Medium,810562.22,Under Review
+M00804,Merchant 0804,North America,Food Services,2023-01-19,Medium,77444.83,Active
+M00805,Merchant 0805,North America,Travel,2022-04-19,Medium,126408.97,Active
+M00806,Merchant 0806,Middle East & Africa,Retail,2025-01-08,Low,71229.11,Active
+M00807,Merchant 0807,Europe,Hospitality,2022-03-03,Medium,647762.25,Active
+M00808,Merchant 0808,Europe,Entertainment,2022-01-14,Low,265828.57,Active
+M00809,Merchant 0809,Middle East & Africa,Retail,2023-06-23,Low,151385.93,Active
+M00810,Merchant 0810,North America,Entertainment,2025-06-24,Low,196035.85,Active
+M00811,Merchant 0811,Europe,Hospitality,2022-09-04,Low,176037.11,Active
+M00812,Merchant 0812,Europe,Entertainment,2022-10-10,Medium,58474.86,Active
+M00813,Merchant 0813,Middle East & Africa,Food Services,2024-11-12,Low,626136.23,Active
+M00814,Merchant 0814,Middle East & Africa,Entertainment,2021-04-07,Low,1968414.33,Active
+M00815,Merchant 0815,Latin America,E-commerce,2021-06-13,Low,428585.53,Active
+M00816,Merchant 0816,North America,Healthcare,2024-01-13,High,174579.5,Active
+M00817,Merchant 0817,Latin America,Retail,2024-11-19,Medium,156543.62,Active
+M00818,Merchant 0818,Asia Pacific,Healthcare,2021-03-27,Low,102391.13,Active
+M00819,Merchant 0819,North America,Travel,2023-01-29,High,535841.46,Active
+M00820,Merchant 0820,Asia Pacific,Healthcare,2022-08-20,Low,225996.31,Active
+M00821,Merchant 0821,Latin America,Entertainment,2021-11-27,Medium,1229488.7,Active
+M00822,Merchant 0822,Latin America,Entertainment,2025-02-07,Medium,305834.74,Active
+M00823,Merchant 0823,Asia Pacific,E-commerce,2021-10-25,High,137111.56,Active
+M00824,Merchant 0824,Latin America,Food Services,2025-01-15,Low,206351.87,Under Review
+M00825,Merchant 0825,Asia Pacific,Healthcare,2021-07-01,Low,85185.78,Under Review
+M00826,Merchant 0826,Latin America,Healthcare,2023-11-09,Medium,109858.35,Suspended
+M00827,Merchant 0827,Asia Pacific,Food Services,2025-09-23,Low,382021.69,Active
+M00828,Merchant 0828,Latin America,Retail,2025-03-22,Low,128946.04,Active
+M00829,Merchant 0829,Europe,Travel,2025-03-30,Medium,243394.96,Active
+M00830,Merchant 0830,Middle East & Africa,Food Services,2023-07-10,Low,33458.04,Active
+M00831,Merchant 0831,Europe,Hospitality,2023-05-17,Low,265105.55,Under Review
+M00832,Merchant 0832,Europe,Travel,2025-11-14,Low,41730.31,Active
+M00833,Merchant 0833,Middle East & Africa,Retail,2023-02-05,Low,176252.47,Active
+M00834,Merchant 0834,Latin America,Hospitality,2024-02-10,Medium,103954.67,Under Review
+M00835,Merchant 0835,Latin America,Food Services,2023-04-25,Medium,2250099.31,Active
+M00836,Merchant 0836,Latin America,Food Services,2024-09-26,Low,23417.7,Active
+M00837,Merchant 0837,Europe,Entertainment,2023-01-24,Medium,137909.03,Under Review
+M00838,Merchant 0838,Europe,E-commerce,2021-08-19,High,66734.05,Active
+M00839,Merchant 0839,Latin America,Hospitality,2021-01-17,Low,136138.5,Active
+M00840,Merchant 0840,North America,E-commerce,2024-03-14,Medium,260524.02,Active
+M00841,Merchant 0841,North America,Retail,2022-05-07,Low,68824.63,Active
+M00842,Merchant 0842,Europe,Retail,2021-10-11,Low,215529.78,Active
+M00843,Merchant 0843,Europe,Food Services,2025-08-14,High,147152.11,Active
+M00844,Merchant 0844,Asia Pacific,Food Services,2023-02-15,Low,215795.8,Active
+M00845,Merchant 0845,North America,Healthcare,2024-12-11,Low,111882.55,Active
+M00846,Merchant 0846,Middle East & Africa,E-commerce,2021-02-25,Low,762569.92,Active
+M00847,Merchant 0847,North America,Hospitality,2024-12-16,Low,29483.91,Active
+M00848,Merchant 0848,Middle East & Africa,Food Services,2023-01-15,Medium,30737.6,Active
+M00849,Merchant 0849,Latin America,Healthcare,2025-11-10,Low,86524.62,Active
+M00850,Merchant 0850,North America,Entertainment,2024-03-02,Medium,99039.62,Active
+M00851,Merchant 0851,Middle East & Africa,E-commerce,2022-11-05,High,242081.95,Active
+M00852,Merchant 0852,Latin America,E-commerce,2023-02-03,Low,220366.71,Active
+M00853,Merchant 0853,Asia Pacific,Healthcare,2022-04-19,Low,254267.21,Active
+M00854,Merchant 0854,Europe,E-commerce,2021-05-27,Medium,42450.8,Active
+M00855,Merchant 0855,North America,Hospitality,2022-02-01,Medium,65746.97,Active
+M00856,Merchant 0856,Middle East & Africa,Travel,2024-01-22,Low,236832.44,Active
+M00857,Merchant 0857,North America,Retail,2025-01-10,Low,48259.29,Active
+M00858,Merchant 0858,North America,Travel,2025-09-12,Low,99422.23,Active
+M00859,Merchant 0859,Asia Pacific,Entertainment,2023-04-22,Medium,37155.13,Suspended
+M00860,Merchant 0860,Latin America,Healthcare,2025-11-12,Low,56645.41,Under Review
+M00861,Merchant 0861,Asia Pacific,Retail,2025-02-26,Low,130528.12,Active
+M00862,Merchant 0862,Latin America,Entertainment,2024-01-22,High,70844.23,Active
+M00863,Merchant 0863,Asia Pacific,Travel,2023-02-12,Low,119986.21,Active
+M00864,Merchant 0864,North America,Retail,2022-11-05,Low,106526.61,Active
+M00865,Merchant 0865,Asia Pacific,E-commerce,2024-05-31,High,120534.55,Active
+M00866,Merchant 0866,Middle East & Africa,Travel,2022-11-27,Medium,131831.65,Active
+M00867,Merchant 0867,Middle East & Africa,E-commerce,2022-11-28,Low,205929.61,Active
+M00868,Merchant 0868,Latin America,Travel,2022-09-15,Medium,136240.13,Active
+M00869,Merchant 0869,Europe,E-commerce,2024-09-07,Medium,141768.81,Under Review
+M00870,Merchant 0870,Middle East & Africa,Food Services,2023-11-21,Low,149055.29,Active
+M00871,Merchant 0871,North America,Travel,2023-03-19,Low,148155.04,Active
+M00872,Merchant 0872,Europe,Hospitality,2021-05-12,Low,293932.82,Active
+M00873,Merchant 0873,Middle East & Africa,Travel,2022-01-19,Medium,25030.35,Active
+M00874,Merchant 0874,Middle East & Africa,Food Services,2022-06-16,High,241545.05,Under Review
+M00875,Merchant 0875,Latin America,Food Services,2021-07-21,High,29267.76,Suspended
+M00876,Merchant 0876,North America,Healthcare,2021-07-10,High,223025.87,Active
+M00877,Merchant 0877,North America,Healthcare,2025-11-18,Low,48440.44,Active
+M00878,Merchant 0878,Europe,Healthcare,2021-10-12,Low,52935.11,Active
+M00879,Merchant 0879,Asia Pacific,Travel,2025-11-19,High,664383.97,Active
+M00880,Merchant 0880,Asia Pacific,Entertainment,2021-04-09,Low,172153.77,Active
+M00881,Merchant 0881,Europe,Retail,2023-12-09,Medium,48266.7,Active
+M00882,Merchant 0882,Asia Pacific,Travel,2021-05-10,Low,304825.24,Active
+M00883,Merchant 0883,Asia Pacific,Entertainment,2025-05-06,High,224368.71,Active
+M00884,Merchant 0884,Middle East & Africa,Retail,2022-03-04,Low,129177.19,Active
+M00885,Merchant 0885,Latin America,Hospitality,2021-08-26,Low,57491.89,Active
+M00886,Merchant 0886,North America,Hospitality,2022-03-10,Medium,101138.98,Active
+M00887,Merchant 0887,Latin America,Travel,2023-01-06,Low,84855.4,Active
+M00888,Merchant 0888,North America,Travel,2025-08-01,Low,118643.1,Active
+M00889,Merchant 0889,Latin America,Travel,2025-01-02,Low,358640.42,Active
+M00890,Merchant 0890,Asia Pacific,Entertainment,2021-12-15,Low,56598.32,Under Review
+M00891,Merchant 0891,Europe,Entertainment,2023-02-23,Medium,200516.05,Active
+M00892,Merchant 0892,Latin America,Hospitality,2023-07-09,High,715296.94,Active
+M00893,Merchant 0893,Middle East & Africa,Retail,2021-04-22,Low,328740.99,Active
+M00894,Merchant 0894,Europe,Retail,2025-01-18,Low,22696.93,Active
+M00895,Merchant 0895,Latin America,Entertainment,2024-09-13,Low,152330.44,Active
+M00896,Merchant 0896,Asia Pacific,Hospitality,2022-10-23,Low,21964.58,Under Review
+M00897,Merchant 0897,North America,E-commerce,2023-06-03,Medium,602911.46,Active
+M00898,Merchant 0898,Asia Pacific,Hospitality,2025-09-13,Low,128095.19,Active
+M00899,Merchant 0899,Latin America,Healthcare,2024-09-17,High,57830.93,Active
+M00900,Merchant 0900,North America,Healthcare,2022-05-22,Medium,891617.72,Under Review
+M00901,Merchant 0901,Latin America,Hospitality,2022-12-27,Low,342605.04,Active
+M00902,Merchant 0902,Latin America,Food Services,2023-01-02,Low,113830.97,Active
+M00903,Merchant 0903,Middle East & Africa,E-commerce,2021-10-29,Low,252691.33,Active
+M00904,Merchant 0904,Europe,E-commerce,2023-08-31,Low,57866.21,Active
+M00905,Merchant 0905,North America,Retail,2024-04-24,Medium,447602.31,Active
+M00906,Merchant 0906,North America,E-commerce,2021-12-02,Medium,209652.05,Active
+M00907,Merchant 0907,North America,Healthcare,2022-08-25,Medium,119667.49,Active
+M00908,Merchant 0908,Latin America,E-commerce,2023-10-05,Medium,522451.96,Under Review
+M00909,Merchant 0909,Middle East & Africa,Healthcare,2021-04-01,Low,193098.43,Active
+M00910,Merchant 0910,Latin America,Healthcare,2025-01-29,Low,118068.49,Active
+M00911,Merchant 0911,Europe,Travel,2025-04-12,Medium,34804.97,Active
+M00912,Merchant 0912,Asia Pacific,Healthcare,2025-09-08,Low,307033.04,Active
+M00913,Merchant 0913,Asia Pacific,Entertainment,2024-01-06,Low,292803.69,Active
+M00914,Merchant 0914,North America,E-commerce,2025-06-24,Medium,1467172.82,Active
+M00915,Merchant 0915,North America,E-commerce,2021-09-15,Low,139920.77,Active
+M00916,Merchant 0916,Asia Pacific,Food Services,2024-06-30,Medium,140177.5,Active
+M00917,Merchant 0917,Latin America,Retail,2021-04-05,Low,396096.62,Active
+M00918,Merchant 0918,Europe,Retail,2024-05-27,Low,288397.7,Active
+M00919,Merchant 0919,Asia Pacific,E-commerce,2022-08-17,Low,332189.37,Active
+M00920,Merchant 0920,Asia Pacific,Hospitality,2025-06-22,Low,471422.0,Active
+M00921,Merchant 0921,Latin America,E-commerce,2024-02-23,Low,71388.6,Active
+M00922,Merchant 0922,Europe,Retail,2022-03-24,Medium,130666.82,Active
+M00923,Merchant 0923,Latin America,E-commerce,2025-05-11,Low,71351.77,Suspended
+M00924,Merchant 0924,Middle East & Africa,Healthcare,2024-11-21,Low,97735.76,Active
+M00925,Merchant 0925,Middle East & Africa,Healthcare,2024-05-07,High,454153.11,Active
+M00926,Merchant 0926,Middle East & Africa,Hospitality,2023-05-22,Medium,104682.32,Active
+M00927,Merchant 0927,Middle East & Africa,Retail,2021-10-28,Low,49763.39,Active
+M00928,Merchant 0928,North America,Entertainment,2023-09-22,Medium,368690.05,Active
+M00929,Merchant 0929,Middle East & Africa,Retail,2021-06-25,Low,74747.88,Active
+M00930,Merchant 0930,Middle East & Africa,Retail,2024-12-22,Low,14492.49,Active
+M00931,Merchant 0931,Middle East & Africa,Food Services,2022-02-20,Medium,284507.58,Active
+M00932,Merchant 0932,North America,Food Services,2024-06-12,Low,88542.95,Active
+M00933,Merchant 0933,Asia Pacific,E-commerce,2021-06-04,Low,85340.41,Active
+M00934,Merchant 0934,North America,Travel,2024-05-17,High,343467.17,Active
+M00935,Merchant 0935,Asia Pacific,Travel,2025-01-23,Low,61252.12,Active
+M00936,Merchant 0936,Europe,Entertainment,2023-09-29,Low,151551.98,Suspended
+M00937,Merchant 0937,Asia Pacific,Food Services,2022-12-17,Low,59328.77,Active
+M00938,Merchant 0938,Latin America,Food Services,2025-04-12,Low,131780.05,Active
+M00939,Merchant 0939,Middle East & Africa,Food Services,2021-08-31,Medium,178853.11,Active
+M00940,Merchant 0940,Asia Pacific,E-commerce,2025-03-19,Low,109544.05,Active
+M00941,Merchant 0941,Europe,Hospitality,2022-05-20,Medium,92994.88,Active
+M00942,Merchant 0942,North America,Healthcare,2021-05-08,Medium,256789.56,Active
+M00943,Merchant 0943,Middle East & Africa,Travel,2023-11-10,High,129888.67,Active
+M00944,Merchant 0944,Middle East & Africa,Entertainment,2024-05-19,Medium,148134.95,Active
+M00945,Merchant 0945,Asia Pacific,Food Services,2021-02-19,Medium,77173.02,Active
+M00946,Merchant 0946,Latin America,Entertainment,2021-03-17,Low,227891.22,Active
+M00947,Merchant 0947,Asia Pacific,Healthcare,2025-10-08,Low,39457.96,Active
+M00948,Merchant 0948,North America,Retail,2025-06-02,Low,242686.25,Under Review
+M00949,Merchant 0949,Asia Pacific,Entertainment,2025-06-13,Low,370251.28,Active
+M00950,Merchant 0950,Latin America,Food Services,2023-11-28,Low,70043.19,Active
+M00951,Merchant 0951,North America,Healthcare,2025-12-01,Low,72468.03,Active
+M00952,Merchant 0952,Asia Pacific,Travel,2025-12-01,Medium,653148.8,Active
+M00953,Merchant 0953,Europe,E-commerce,2021-11-20,Low,115435.16,Active
+M00954,Merchant 0954,Europe,Entertainment,2024-12-07,Low,142475.25,Active
+M00955,Merchant 0955,Asia Pacific,Healthcare,2023-03-10,Low,262343.65,Active
+M00956,Merchant 0956,Middle East & Africa,Healthcare,2025-01-23,Low,279991.76,Active
+M00957,Merchant 0957,Middle East & Africa,Travel,2025-05-22,Low,242130.97,Active
+M00958,Merchant 0958,Asia Pacific,Travel,2025-07-15,Medium,520457.24,Under Review
+M00959,Merchant 0959,Middle East & Africa,E-commerce,2021-02-18,Low,296435.38,Active
+M00960,Merchant 0960,Middle East & Africa,Food Services,2023-07-10,Low,308903.79,Active
+M00961,Merchant 0961,Latin America,E-commerce,2021-05-31,Low,57034.31,Under Review
+M00962,Merchant 0962,Europe,E-commerce,2025-04-28,Medium,201862.85,Active
+M00963,Merchant 0963,Middle East & Africa,Retail,2024-06-05,Low,105511.27,Active
+M00964,Merchant 0964,Latin America,Entertainment,2025-09-10,Medium,434118.49,Active
+M00965,Merchant 0965,Latin America,Travel,2024-09-22,Medium,217904.63,Suspended
+M00966,Merchant 0966,Asia Pacific,Healthcare,2021-08-01,Medium,387617.97,Active
+M00967,Merchant 0967,Latin America,E-commerce,2021-03-07,Low,518123.57,Active
+M00968,Merchant 0968,Europe,Entertainment,2023-11-29,Low,241493.88,Active
+M00969,Merchant 0969,Latin America,Entertainment,2022-02-12,Low,128091.66,Active
+M00970,Merchant 0970,North America,Travel,2023-04-29,Low,12846.06,Under Review
+M00971,Merchant 0971,Asia Pacific,Travel,2025-01-23,Low,79687.57,Active
+M00972,Merchant 0972,Latin America,Travel,2023-07-24,Medium,104625.67,Active
+M00973,Merchant 0973,Latin America,Travel,2023-03-07,Low,255528.0,Active
+M00974,Merchant 0974,Latin America,Food Services,2024-09-05,Medium,134835.14,Active
+M00975,Merchant 0975,Middle East & Africa,Healthcare,2023-09-18,Low,164431.06,Active
+M00976,Merchant 0976,Middle East & Africa,E-commerce,2022-10-31,Low,227805.68,Active
+M00977,Merchant 0977,Latin America,Travel,2025-08-22,Low,235749.26,Active
+M00978,Merchant 0978,Latin America,Healthcare,2023-07-09,Low,300452.28,Active
+M00979,Merchant 0979,Europe,Travel,2022-09-30,Medium,179897.57,Active
+M00980,Merchant 0980,Asia Pacific,Retail,2022-03-03,Low,104561.12,Active
+M00981,Merchant 0981,Middle East & Africa,Food Services,2021-06-30,High,1021614.9,Active
+M00982,Merchant 0982,Europe,Hospitality,2022-03-02,Medium,289912.01,Active
+M00983,Merchant 0983,Europe,Hospitality,2021-10-04,Low,126769.75,Active
+M00984,Merchant 0984,Middle East & Africa,Healthcare,2022-11-18,Low,100227.67,Active
+M00985,Merchant 0985,North America,Food Services,2023-10-23,Low,244538.93,Active
+M00986,Merchant 0986,Middle East & Africa,Travel,2022-08-25,Low,177892.65,Active
+M00987,Merchant 0987,Latin America,Food Services,2024-08-07,Low,113254.08,Active
+M00988,Merchant 0988,Asia Pacific,Healthcare,2021-11-11,High,228432.15,Active
+M00989,Merchant 0989,Middle East & Africa,Entertainment,2025-06-01,Medium,254819.24,Active
+M00990,Merchant 0990,Europe,Retail,2021-03-14,Medium,34382.05,Active
+M00991,Merchant 0991,Middle East & Africa,Travel,2024-03-09,Low,17985.25,Active
+M00992,Merchant 0992,Middle East & Africa,Entertainment,2024-11-23,Medium,43287.44,Active
+M00993,Merchant 0993,Europe,Food Services,2021-11-17,Low,335130.12,Active
+M00994,Merchant 0994,North America,Entertainment,2025-03-11,Low,31920.46,Active
+M00995,Merchant 0995,North America,Hospitality,2025-11-29,Low,64655.92,Active
+M00996,Merchant 0996,Asia Pacific,E-commerce,2021-02-03,Medium,102292.15,Active
+M00997,Merchant 0997,North America,Retail,2023-04-07,Low,81993.32,Active
+M00998,Merchant 0998,Europe,Retail,2022-08-02,Medium,95487.23,Active
+M00999,Merchant 0999,Middle East & Africa,Retail,2023-12-01,High,142179.61,Active
+M01000,Merchant 1000,North America,Healthcare,2024-10-05,Low,68401.34,Active

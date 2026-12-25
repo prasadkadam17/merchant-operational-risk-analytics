@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "merchants unique keys": true,
+    "transactions unique keys": true,
+    "incidents unique keys": true,
+    "remediation unique keys": true,
+    "risk_assessments unique keys": true,
+    "Merchant foreign keys": true,
+    "Incident foreign keys": true,
+    "One assessment per merchant": true
+  },
+  "metrics": {
+    "Merchants": 1000,
+    "Transactions": 30000,
+    "Chargebacks": 510,
+    "Chargeback rate": 0.017,
+    "Incidents": 1800,
+    "High and critical": 644,
+    "Financial impact USD": 1487685.92,
+    "High risk merchants": 128,
+    "Watchlist merchants": 204,
+    "Repeat incident merchants": 30,
+    "Remediation issues": 1476,
+    "Closed at cutoff": 744,
+    "Open at cutoff": 732,
+    "Overdue at cutoff": 611,
+    "Closure rate": 0.5040650406504065,
+    "Average resolution days": 35.998655913978496
+  },
+  "incident months": {
+    "2025-01": 132,
+    "2025-02": 121,
+    "2025-03": 140,
+    "2025-04": 158,
+    "2025-05": 142,
+    "2025-06": 166,
+    "2025-07": 157,
+    "2025-08": 168,
+    "2025-09": 136,
+    "2025-10": 156,
+    "2025-11": 156,
+    "2025-12": 168
+  },
+  "root causes": {
+    "Process Gap": 324,
+    "Human Error": 271,
+    "System Failure": 301,
+    "Data Issue": 297,
+    "Control Weakness": 305,
+    "External Threat": 302
+  },
+  "future closed records": 85
+}

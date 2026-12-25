@@ -1,0 +1,20 @@
+relationship 5dba2835-391b-5a9c-93fa-51371ace091b
+	fromColumn: transactions.merchant_id
+	toColumn: merchants.merchant_id
+
+relationship 6fd943c0-8a16-5904-a319-26df3bfe3e80
+	fromColumn: incidents.merchant_id
+	toColumn: merchants.merchant_id
+
+relationship acc1c59d-e292-5c49-a99e-43f8ad7cc8d7
+	fromColumn: remediation.incident_id
+	toColumn: incidents.incident_id
+
+relationship a45c4572-81df-55cd-812f-80adb0d0e49f
+	fromColumn: transactions.transaction_date
+	toColumn: Calendar.Date
+
+relationship 135b9984-ab09-529a-b190-8cfd07ec1063
+	fromColumn: incidents.incident_date
+	toColumn: Calendar.Date
+

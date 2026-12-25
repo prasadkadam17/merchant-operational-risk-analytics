@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Merchant Risk Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "697fd37e-a99a-4481-996a-85496cb9435e"
+  }
+}

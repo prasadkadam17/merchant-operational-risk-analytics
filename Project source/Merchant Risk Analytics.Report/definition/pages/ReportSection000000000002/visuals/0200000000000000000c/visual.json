@@ -1,0 +1,286 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.9.0/schema.json",
+  "name": "0200000000000000000c",
+  "position": {
+    "x": 24,
+    "y": 280,
+    "z": 12000,
+    "width": 1232,
+    "height": 416,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "merchant_id"
+                }
+              },
+              "queryRef": "merchants.merchant_id",
+              "nativeQueryRef": "Merchant ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "merchant_name"
+                }
+              },
+              "queryRef": "merchants.merchant_name",
+              "nativeQueryRef": "Merchant name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "risk_score"
+                }
+              },
+              "queryRef": "merchants.risk_score",
+              "nativeQueryRef": "Risk score"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "risk_level"
+                }
+              },
+              "queryRef": "merchants.risk_level",
+              "nativeQueryRef": "Risk level"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "Total Incidents"
+                }
+              },
+              "queryRef": "merchants.Total Incidents",
+              "nativeQueryRef": "Total Incidents"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "Chargeback Rate"
+                }
+              },
+              "queryRef": "merchants.Chargeback Rate",
+              "nativeQueryRef": "Chargeback Rate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "watchlist_reason"
+                }
+              },
+              "queryRef": "merchants.watchlist_reason",
+              "nativeQueryRef": "Watchlist reason"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "region"
+                }
+              },
+              "queryRef": "merchants.region",
+              "nativeQueryRef": "Region"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "industry"
+                }
+              },
+              "queryRef": "merchants.industry",
+              "nativeQueryRef": "Industry"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "assessment_id"
+                }
+              },
+              "queryRef": "merchants.assessment_id",
+              "nativeQueryRef": "Assessment ID"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "merchants"
+                    }
+                  },
+                  "Property": "assessment_method"
+                }
+              },
+              "queryRef": "merchants.assessment_method",
+              "nativeQueryRef": "Assessment method"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#DCE5EA'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Merchant assessment detail'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#12304A'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Segoe UI Semibold'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

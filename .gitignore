@@ -1,0 +1,9 @@
+# Power BI local cache and temporary files
+.pbi/
+**/.pbi/
+*.tmp
+~$*
+__pycache__/
+*.pyc
+.venv/
+.env
